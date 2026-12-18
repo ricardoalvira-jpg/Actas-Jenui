@@ -13,9 +13,18 @@
   "publisher_url": "https://aenui.org/",
   "publisher_address": "PENDIENTE: dirección postal de AENUI",
   "country": "España",
-  "languages": ["es", "ca", "en"],
+  "languages": [
+    "es",
+    "ca",
+    "en"
+  ],
   "languages_text": "Español; se aceptan también trabajos en catalán, gallego, euskera, portugués e inglés (PENDIENTE: confirmar)",
-  "subjects": ["Educación", "Informática", "Enseñanza universitaria", "Innovación docente"],
+  "subjects": [
+    "Educación",
+    "Informática",
+    "Enseñanza universitaria",
+    "Innovación docente"
+  ],
   "contact_email": "PENDIENTE: correo del equipo editorial",
   "contact_name": "PENDIENTE: nombre de la persona de contacto",
   "license": {
@@ -25,17 +34,547 @@
   },
   "doi_prefix": "",
   "apc": "La revista no cobra ninguna tasa por envío, revisión ni publicación (sin APC).",
-  "peer_review": "PENDIENTE: describir el proceso real. Propuesta: cada trabajo recibe al menos tres revisiones por pares de miembros del comité de programa, en modalidad doble ciego; el comité decide la aceptación con un plazo aproximado de dos meses.",
+  "peer_review": "Cada trabajo recibe cuatro revisiones: tres sobre el contenido, a cargo de miembros del comité de programa, y una sobre el formato. El comité directivo decide la aceptación a partir de esas revisiones. En el volumen 11 (2026) se recibieron 61 trabajos, evaluados por un comité de programa de cerca de 90 personas, y se aceptaron 51. PENDIENTE: confirmar si la revisión es doble ciego y los plazos.",
   "preservation": "PENDIENTE: indicar el servicio de preservación. Propuesta: depósito de cada volumen en el repositorio institucional RUA (Universidad de Alicante) y adhesión a PKP PN o LOCKSS.",
   "editorial_board": [
-    {"role": "Dirección / Editor jefe", "name": "PENDIENTE", "affiliation": "PENDIENTE: universidad", "country": "España", "orcid": ""},
-    {"role": "Secretaría editorial", "name": "PENDIENTE", "affiliation": "PENDIENTE: universidad", "country": "España", "orcid": ""},
-    {"role": "Consejo editorial", "name": "PENDIENTE", "affiliation": "PENDIENTE: universidad", "country": "España", "orcid": ""},
-    {"role": "Consejo asesor (miembros externos a AENUI)", "name": "PENDIENTE", "affiliation": "PENDIENTE: institución extranjera", "country": "PENDIENTE", "orcid": ""}
+    {
+      "role": "Editores del volumen 11 (2026)",
+      "name": "Mercedes Marqués Andrés",
+      "affiliation": "Universitat Jaume I de Castelló",
+      "country": "España",
+      "orcid": ""
+    },
+    {
+      "role": "Editores del volumen 11 (2026)",
+      "name": "Yania Crespo González-Carvajal",
+      "affiliation": "Universidad de Valladolid",
+      "country": "España",
+      "orcid": ""
+    },
+    {
+      "role": "Editores del volumen 11 (2026)",
+      "name": "Miguel Ángel Martínez Prieto",
+      "affiliation": "Universidad de Valladolid",
+      "country": "España",
+      "orcid": ""
+    },
+    {
+      "role": "Revisión de formato",
+      "name": "Agustín Cernuda del Río",
+      "affiliation": "Universidad de Oviedo",
+      "country": "España",
+      "orcid": ""
+    },
+    {
+      "role": "Comité directivo",
+      "name": "Mercedes Marqués Andrés",
+      "affiliation": "Universitat Jaume I de Castelló",
+      "country": "España",
+      "orcid": "",
+      "position": "Coordinadora de programa"
+    },
+    {
+      "role": "Comité directivo",
+      "name": "Miguel Ángel Martínez Prieto",
+      "affiliation": "Universidad de Valladolid",
+      "country": "España",
+      "orcid": "",
+      "position": "Coordinador de programa"
+    },
+    {
+      "role": "Comité directivo",
+      "name": "Yania Crespo González-Carvajal",
+      "affiliation": "Universidad de Valladolid",
+      "country": "España",
+      "orcid": "",
+      "position": "Coordinadora de artículos relevantes"
+    },
+    {
+      "role": "Comité directivo",
+      "name": "David López Álvarez",
+      "affiliation": "Universitat Politècnica de Catalunya",
+      "country": "España",
+      "orcid": "",
+      "position": "Coordinador de relaciones institucionales"
+    },
+    {
+      "role": "Comité directivo",
+      "name": "Juan Manuel Badía Contelles",
+      "affiliation": "Universitat Jaume I de Castelló",
+      "country": "España",
+      "orcid": "",
+      "position": "Coordinador de publicaciones"
+    },
+    {
+      "role": "Comité directivo",
+      "name": "Óscar Canovas Reverte",
+      "affiliation": "Universidad de Murcia",
+      "country": "España",
+      "orcid": "",
+      "position": "Coordinador de difusión"
+    },
+    {
+      "role": "Comité directivo",
+      "name": "Agustín Cernuda del Río",
+      "affiliation": "Universidad de Oviedo",
+      "country": "España",
+      "orcid": "",
+      "position": "Coordinador de actas"
+    },
+    {
+      "role": "Comité directivo",
+      "name": "Cristina Cachero Castro",
+      "affiliation": "Universidad de Alicante",
+      "country": "España",
+      "orcid": "",
+      "position": "Coordinadora de actas"
+    },
+    {
+      "role": "Comité directivo",
+      "name": "Marcela Genero Bocco",
+      "affiliation": "Universidad de Castilla-La Mancha",
+      "country": "España",
+      "orcid": "",
+      "position": "Coordinadora de relaciones internacionales"
+    },
+    {
+      "role": "Comité directivo: miembros internacionales",
+      "name": "Raúl Antonio Aguilar Vera",
+      "affiliation": "Universidad Autónoma de Yucatán",
+      "country": "México",
+      "orcid": ""
+    },
+    {
+      "role": "Comité directivo: miembros internacionales",
+      "name": "Marta E. Barría Martínez",
+      "affiliation": "Universidad de Valparaíso",
+      "country": "Chile",
+      "orcid": ""
+    },
+    {
+      "role": "Comité directivo: miembros internacionales",
+      "name": "César Collazos Ordóñez",
+      "affiliation": "Universidad del Cauca",
+      "country": "Colombia",
+      "orcid": ""
+    },
+    {
+      "role": "Comité directivo: miembros internacionales",
+      "name": "Ernesto Cuadros-Vargas",
+      "affiliation": "Universidad de Ingeniería y Tecnología (UTEC)",
+      "country": "Perú",
+      "orcid": ""
+    },
+    {
+      "role": "Comité directivo: miembros internacionales",
+      "name": "Oswaldo Juan Figueroa Domejean",
+      "affiliation": "Universidad Católica de San Pablo",
+      "country": "Bolivia",
+      "orcid": ""
+    },
+    {
+      "role": "Comité directivo: miembros internacionales",
+      "name": "Emilio Gutiérrez",
+      "affiliation": "Universidad Católica",
+      "country": "Paraguay",
+      "orcid": ""
+    },
+    {
+      "role": "Comité directivo: miembros internacionales",
+      "name": "Efraín Rodrigo Fonseca",
+      "affiliation": "Universidad de las Fuerzas Armadas ESPE",
+      "country": "Ecuador",
+      "orcid": ""
+    },
+    {
+      "role": "Comité directivo: miembros internacionales",
+      "name": "Martín Solari Buela",
+      "affiliation": "Universidad ORT",
+      "country": "Uruguay",
+      "orcid": ""
+    },
+    {
+      "role": "Comité directivo: miembros internacionales",
+      "name": "Cecilia Sanz",
+      "affiliation": "Universidad Nacional de La Plata",
+      "country": "Argentina",
+      "orcid": ""
+    }
   ],
   "indexed_in": [
-    {"name": "Dialnet", "url": "https://dialnet.unirioja.es/servlet/revista?codigo=27608"},
-    {"name": "Portal ISSN", "url": "https://portal.issn.org/resource/ISSN/2531-0607"},
-    {"name": "REBIUN", "url": "https://rebiun.baratz.es/"}
-  ]
+    {
+      "name": "Dialnet",
+      "url": "https://dialnet.unirioja.es/servlet/revista?codigo=27608"
+    },
+    {
+      "name": "Portal ISSN",
+      "url": "https://portal.issn.org/resource/ISSN/2531-0607"
+    },
+    {
+      "name": "REBIUN",
+      "url": "https://rebiun.baratz.es/"
+    }
+  ],
+  "program_committee": {
+    "volume": "Vol. 11 (2026)",
+    "source": "Presentación del volumen 11 (JENUI 2026)",
+    "members": [
+      {
+        "name": "Dario Álvarez",
+        "affiliation": "Universidad de Oviedo"
+      },
+      {
+        "name": "Fernando Álvarez",
+        "affiliation": "Universidad de Oviedo"
+      },
+      {
+        "name": "Pedro Álvarez",
+        "affiliation": "Universidad de Zaragoza"
+      },
+      {
+        "name": "Fidel Aznar Gregori",
+        "affiliation": "Universidad de Alicante"
+      },
+      {
+        "name": "Pilar Bachiller",
+        "affiliation": "Universidad de Extremadura"
+      },
+      {
+        "name": "José Manuel Badía",
+        "affiliation": "Universitat Jaume I de Castelló"
+      },
+      {
+        "name": "Jose Angel Bañares",
+        "affiliation": "Universidad de Zaragoza"
+      },
+      {
+        "name": "David Bañeres",
+        "affiliation": "Universitat Oberta de Catalunya"
+      },
+      {
+        "name": "Sergio Barrachina Mir",
+        "affiliation": "Universitat Jaume I de Castelló"
+      },
+      {
+        "name": "Antonio Becerra-Teron",
+        "affiliation": "Universidad de Almería"
+      },
+      {
+        "name": "Luis Bengochea",
+        "affiliation": "Universidad de Alcalá"
+      },
+      {
+        "name": "Jaime Benjumea",
+        "affiliation": "Universidad de Sevilla"
+      },
+      {
+        "name": "Carlos Blanco Bueno",
+        "affiliation": "Universidad de Cantabria"
+      },
+      {
+        "name": "Cristina Cachero",
+        "affiliation": "Universidad de Alicante"
+      },
+      {
+        "name": "Oscar Cánovas",
+        "affiliation": "Universidad de Murcia"
+      },
+      {
+        "name": "María José Casany Guerrero",
+        "affiliation": "Universitat Politècnica de Catalunya"
+      },
+      {
+        "name": "M. Asunción Castaño",
+        "affiliation": "Universitat Jaume I de Castelló"
+      },
+      {
+        "name": "Carlos Catalán",
+        "affiliation": "Universidad de Zaragoza"
+      },
+      {
+        "name": "Agustín Cernuda del Río",
+        "affiliation": "AENUI"
+      },
+      {
+        "name": "Nelly Condori-Fernández",
+        "affiliation": "Universidad Santiago de Compostela"
+      },
+      {
+        "name": "Yania Crespo González-Carvajal",
+        "affiliation": "Universidad de Valladolid"
+      },
+      {
+        "name": "José Antonio Cruz-Lemus",
+        "affiliation": "Universidad de Castilla-La Mancha"
+      },
+      {
+        "name": "Valeria De Castro",
+        "affiliation": "Universidad Rey Juan Carlos"
+      },
+      {
+        "name": "Pablo Donate",
+        "affiliation": "Universidad de Zaragoza"
+      },
+      {
+        "name": "Josuka Díaz-Labrador",
+        "affiliation": "Universidad de Deusto"
+      },
+      {
+        "name": "Juan José Escribano Otero",
+        "affiliation": "Universidad Francisco de Vitoria"
+      },
+      {
+        "name": "Jose L. Fernández Alemán",
+        "affiliation": "Universidad de Murcia"
+      },
+      {
+        "name": "Jesualdo Tomás Fernández-Breis",
+        "affiliation": "Universidad de Murcia"
+      },
+      {
+        "name": "Jesús Gallardo Casero",
+        "affiliation": "Universidad de Zaragoza"
+      },
+      {
+        "name": "Francisco J. Gallego-Durán",
+        "affiliation": "Universidad de Alicante"
+      },
+      {
+        "name": "Felix O. García",
+        "affiliation": "Universidad de Castilla-La Mancha"
+      },
+      {
+        "name": "María José García García",
+        "affiliation": "Cintana Education LLC"
+      },
+      {
+        "name": "Jesus García-Molina",
+        "affiliation": "Universidad de Murcia"
+      },
+      {
+        "name": "Rafael M. Gasca",
+        "affiliation": "Universidad de Sevilla"
+      },
+      {
+        "name": "Marcela Genero",
+        "affiliation": "Universidad de Castilla-La Mancha"
+      },
+      {
+        "name": "Consolación Gil",
+        "affiliation": "Universidad de Almería"
+      },
+      {
+        "name": "Alberto Gómez Mancha",
+        "affiliation": "Universidad de Extremadura"
+      },
+      {
+        "name": "Marco A. Gómez-Martín",
+        "affiliation": "Universidad Complutense de Madrid"
+      },
+      {
+        "name": "Julia González",
+        "affiliation": "Universidad de Extremadura"
+      },
+      {
+        "name": "José María Gutiérrez",
+        "affiliation": "Universidad de Alcalá"
+      },
+      {
+        "name": "Emilio Insfran",
+        "affiliation": "Universitat Politècnica de València"
+      },
+      {
+        "name": "Inés Jacob",
+        "affiliation": "Universidad de Deusto"
+      },
+      {
+        "name": "M. Carmen Juan",
+        "affiliation": "Universitat Politècnica de València"
+      },
+      {
+        "name": "Carmen Lacave",
+        "affiliation": "Universidad de Castilla-La Mancha"
+      },
+      {
+        "name": "Edurne Larraza Mendiluze",
+        "affiliation": "Universidad del País Vasco"
+      },
+      {
+        "name": "Martín Llamas-Nistal",
+        "affiliation": "Universidad de Vigo"
+      },
+      {
+        "name": "Faraón Llorens-Largo",
+        "affiliation": "Universidad de Alicante"
+      },
+      {
+        "name": "Silvia Llorente",
+        "affiliation": "Universitat Politècnica de Catalunya"
+      },
+      {
+        "name": "Carlos López",
+        "affiliation": "Universidad de Burgos"
+      },
+      {
+        "name": "David López Álvarez",
+        "affiliation": "Universitat Politècnica de Catalunya"
+      },
+      {
+        "name": "Gabriel López",
+        "affiliation": "Universidad de Murcia"
+      },
+      {
+        "name": "Julio Alberto López Gómez",
+        "affiliation": "Universidad de Castilla-La Mancha"
+      },
+      {
+        "name": "Adolfo Lozano-Tello",
+        "affiliation": "Universidad de Extremadura"
+      },
+      {
+        "name": "Sergio Luján-Mora",
+        "affiliation": "Universidad de Alicante"
+      },
+      {
+        "name": "María Jesús Marco-Galindo",
+        "affiliation": "Universitat Oberta de Catalunya"
+      },
+      {
+        "name": "Josep M. Marco-Simó",
+        "affiliation": "Universitat Oberta de Catalunya"
+      },
+      {
+        "name": "Mercedes Marqués Andrés",
+        "affiliation": "Universitat Jaume I de Castelló"
+      },
+      {
+        "name": "Antonio Martí",
+        "affiliation": "Universitat Politècnica de València"
+      },
+      {
+        "name": "Raúl Marticorena",
+        "affiliation": "Universidad de Burgos"
+      },
+      {
+        "name": "José Ángel Martín Baos",
+        "affiliation": "Universidad de Castilla-La Mancha"
+      },
+      {
+        "name": "Ana Isabel Molina Díaz",
+        "affiliation": "Universidad de Castilla-La Mancha"
+      },
+      {
+        "name": "Germán Moltó",
+        "affiliation": "Universitat Politècnica de València"
+      },
+      {
+        "name": "Francisco José Mora Lizán",
+        "affiliation": "Universidad de Alicante"
+      },
+      {
+        "name": "Ana Moreno",
+        "affiliation": "Universidad Politécnica de Madrid"
+      },
+      {
+        "name": "Antonio Moreno",
+        "affiliation": "Universitat Rovira i Virgili"
+      },
+      {
+        "name": "Jose Carlos Moreno",
+        "affiliation": "Universidad de Almería"
+      },
+      {
+        "name": "Joaquín Nicolás",
+        "affiliation": "Universidad de Murcia"
+      },
+      {
+        "name": "Beatriz Otero",
+        "affiliation": "Universitat Politècnica de Catalunya"
+      },
+      {
+        "name": "José Ignacio Panach Navarrete",
+        "affiliation": "Universitat de València"
+      },
+      {
+        "name": "Luisa Parody",
+        "affiliation": "Universidad Loyola Andalucía"
+      },
+      {
+        "name": "Vicente Pelechano",
+        "affiliation": "Universitat Politècnica de València"
+      },
+      {
+        "name": "Jennifer Pérez",
+        "affiliation": "Universidad Politécnica de Madrid"
+      },
+      {
+        "name": "Angel Perles",
+        "affiliation": "Universitat Politècnica de València"
+      },
+      {
+        "name": "Alvaro E. Prieto",
+        "affiliation": "Universidad de Extremadura"
+      },
+      {
+        "name": "Miguel Redondo",
+        "affiliation": "Universidad de Castilla-La Mancha"
+      },
+      {
+        "name": "M. Elena Rodríguez",
+        "affiliation": "Universitat Oberta de Catalunya"
+      },
+      {
+        "name": "Roberto Rodriguez-Echeverria",
+        "affiliation": "Universidad de Extremadura"
+      },
+      {
+        "name": "Juan Rodríguez Herrera",
+        "affiliation": "The University of Edinburgh"
+      },
+      {
+        "name": "Francisco P. Romero",
+        "affiliation": "Universidad de Castilla-La Mancha"
+      },
+      {
+        "name": "Mercedes Ruiz",
+        "affiliation": "Universidad de Cádiz"
+      },
+      {
+        "name": "Fernando Saenz-Pérez",
+        "affiliation": "Universidad Complutense de Madrid"
+      },
+      {
+        "name": "Jesus Serrano-Guerrero",
+        "affiliation": "Universidad de Castilla-La Mancha"
+      },
+      {
+        "name": "Martín Solari",
+        "affiliation": "Universidad ORT Uruguay"
+      },
+      {
+        "name": "Vicente R. Tomás López",
+        "affiliation": "Universitat Jaume I de Castelló"
+      },
+      {
+        "name": "Vicente Torres",
+        "affiliation": "Universidad de Zaragoza"
+      },
+      {
+        "name": "Jaime Urquiza-Fuentes",
+        "affiliation": "Universidad Rey Juan Carlos"
+      },
+      {
+        "name": "Mª Belen Vaquerizo",
+        "affiliation": "Universidad de Burgos"
+      },
+      {
+        "name": "Juan Manuel Vara",
+        "affiliation": "Universidad Rey Juan Carlos"
+      },
+      {
+        "name": "J. Ángel Velázquez-Iturbide",
+        "affiliation": "Universidad Rey Juan Carlos"
+      }
+    ]
+  }
 }

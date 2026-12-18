@@ -438,10 +438,16 @@ def comite():
     parts = []
     for role, ms in groups.items():
         lis = "".join(
-            f"<li><b>{txt(m['name'])}</b>, {txt(m['affiliation'])} ({txt(m['country'])})"
+            f"<li><b>{txt(m['name'])}</b>{(' · ' + E(m['position'])) if m.get('position') else ''}, {txt(m['affiliation'])} ({txt(m['country'])})"
             + (f' · <a href="https://orcid.org/{E(m["orcid"])}">ORCID</a>' if m.get("orcid") else "") + "</li>"
             for m in ms)
         parts.append(f"<h2>{E(role)}</h2><ul class=\"comite\">{lis}</ul>")
+    pcm = CFG.get("program_committee")
+    if pcm:
+        lis = "".join(f"<li>{E(x['name'])}, {E(x['affiliation'])}</li>" for x in pcm["members"])
+        parts.append(f"<h2>Comité de programa (revisores), {E(pcm['volume'])}</h2>"
+                     f"<p class=\"nota\">{len(pcm['members'])} personas. Fuente: {E(pcm['source'])}.</p>"
+                     f"<ul class=\"comite\">{lis}</ul>")
     body = f"""
 <h1>Comité editorial</h1>
 <p>El equipo editorial lo nombra la junta directiva de {E(CFG['publisher_short'])}. Para cada volumen, el comité de programa de las Jornadas actúa como cuerpo de revisores; su composición se publica en el volumen correspondiente.</p>
