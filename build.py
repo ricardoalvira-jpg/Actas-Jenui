@@ -400,6 +400,16 @@ def acerca():
 <h1>Sobre la revista</h1>
 <h2 id="enfoque">Enfoque y alcance</h2>
 <p><i>{E(CFG['title'])}</i> (<i>{E(CFG['title_en'])}</i>) publica investigación y experiencias sobre la enseñanza y el aprendizaje de la informática en la universidad. Acoge trabajos sobre metodologías docentes, evaluación, diseño curricular y planes de estudio, uso educativo de la tecnología e inteligencia artificial, igualdad y diversidad en las aulas de informática, prácticas y trabajos fin de estudios, recursos docentes y transferencia entre universidad y empresa.</p>
+<p>La revista publica las actas de las JENUI, nacidas como foro de intercambio de ideas sobre la enseñanza universitaria de la informática. Su objetivo es promover el contacto, el intercambio y la discusión de conocimientos y experiencias entre el profesorado universitario de informática y los grupos de investigación; debatir el contenido de los programas y los métodos pedagógicos, y dar a conocer temas y enfoques innovadores que mejoren la docencia de la informática en las universidades.</p>
+<p>Acepta cuatro categorías de trabajo: experiencias docentes, recursos educativos, investigación en educación y reflexiones. Las áreas temáticas de la convocatoria de 2026 fueron:</p>
+<ul>
+  <li>Innovación educativa y tecnologías emergentes.</li>
+  <li>Evaluación y calidad del aprendizaje y de la docencia.</li>
+  <li>Competencias, empleabilidad e inclusión.</li>
+  <li>Ética, sostenibilidad y compromiso social.</li>
+  <li>Estrategias institucionales y gestión académica.</li>
+  <li>Didáctica de la informática en otros contextos.</li>
+</ul>
 <p>Se dirige al profesorado universitario de informática y de disciplinas afines, a investigadores en educación en ingeniería y a responsables de la gestión académica.</p>
 <h2 id="tipos">Tipos de trabajo</h2>
 <ul>
@@ -411,6 +421,7 @@ def acerca():
 <h2 id="historia">Historia</h2>
 <p>En 1994 Pedro Blesa, profesor de la Universidad Politécnica de Valencia, organizó una reunión sobre docencia que acabó convirtiéndose en las Jornadas sobre la Enseñanza Universitaria de la Informática (JENUI). A la primera edición asistió una treintena de profesores; hoy las Jornadas reúnen a un centenar de personas, en su mayoría profesorado universitario de informática, y son un referente para la docencia de la informática en las universidades españolas. En ellas se presentan trabajos sobre innovación docente, planes de estudios y preparación del alumnado para la profesión, junto con nuevos recursos docentes.</p>
 <p>Al crecer las Jornadas se vio necesaria una entidad que velara por su celebración y su calidad. En 1999, en las JENUI de La Almunia de Doña Godina, se creó la comisión que redactó los estatutos, y en las JENUI de 2000, en Alcalá de Henares, diez socios fundadores firmaron el acta de creación de la Asociación de Enseñantes Universitarios de la Informática (AENUI). Su primera asamblea, en las JENUI de 2001, eligió como primer coordinador a Pedro Blesa. Le han sucedido Marián Díaz Fondón (hasta 2006), Gloria Martínez (hasta 2009), Juan José Escribano Otero (hasta 2013), Joe Miró (hasta 2018) y Faraón Llorens (hasta 2024). El coordinador actual es David López.</p>
+<p>AENUI vela por el mantenimiento y el desarrollo de las JENUI y confía cada año su organización a una universidad distinta, de modo que las Jornadas han recorrido toda la geografía española. Hoy son una de las citas más relevantes para el profesorado universitario de informática.</p>
 <p>Las Jornadas sobre la Enseñanza Universitaria de la Informática (JENUI) se celebran desde 1994. Desde 2016 sus actas se publican como revista con e-ISSN {CFG['issn_online']}, con un volumen por año: el volumen 1 corresponde a las XXII Jornadas (Almería, 2016). El <a href="archivo.html">archivo</a> conserva también las actas de las ediciones de 1994 a 2015.</p>
 <h2 id="datos">Datos de la revista</h2>
 <dl class="ficha-revista">
