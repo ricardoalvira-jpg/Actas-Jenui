@@ -129,6 +129,11 @@ NAV = [
 ]
 
 
+LEMA = (f"Revista anual de acceso abierto sobre la enseñanza universitaria de la informática. Publica en formato de artículo, "
+        f"las ponencias, pósteres y recursos docentes revisados por pares que se presentan en las Jornadas JENUI, "
+        f"que {CFG['publisher_short']} organiza desde 1994.")
+
+
 def page(path, title, body, head_extra="", description=None):
     depth = path.count("/")
     root = "../" * depth
@@ -137,7 +142,7 @@ def page(path, title, body, head_extra="", description=None):
         f'<li><a href="{root}{href}"{cur if href == path else ""}>{label}</a></li>'
         for href, label in NAV
     )
-    desc = description or f"{CFG['title']} (ISSN {CFG['issn_online']}), revista de acceso abierto editada por {CFG['publisher_short']}."
+    desc = description or LEMA
     lic = CFG["license"]
     doc = f"""<!DOCTYPE html>
 <html lang="es">
@@ -412,7 +417,7 @@ def home():
     body = f"""
 <section class="portada">
   <h1>{E(CFG['title'])}</h1>
-  <p class="lema">Revista anual de acceso abierto sobre la enseñanza universitaria de la informática. Publica como artículos, revisados por pares, las ponencias, pósteres y recursos docentes que se presentan en las Jornadas JENUI, que {E(CFG['publisher_short'])} organiza desde 1994.</p>
+  <p class="lema">{E(LEMA)}</p>
   <dl class="ficha-revista">
     <div><dt>e-ISSN</dt><dd>{CFG['issn_online']}</dd></div>
     <div><dt>Editor</dt><dd>{E(CFG['publisher'])}</dd></div>
