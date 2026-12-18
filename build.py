@@ -578,8 +578,8 @@ def contacto():
     body = f"""
 <h1>Contacto</h1>
 <dl class="ficha-revista">
-  <div><dt>Contacto editorial</dt><dd>{txt(CFG['contact_name'])}</dd></div>
-  <div><dt>Correo</dt><dd>{txt(CFG['contact_email'])}</dd></div>
+  <div><dt>Contacto editorial</dt><dd>{txt(CFG['contact_name'])}{f' · <a href="mailto:{E(CFG["contact_person_email"])}">{E(CFG["contact_person_email"])}</a>' if CFG.get("contact_person_email") else ''}</dd></div>
+  <div><dt>Correo de la revista (entidad editora)</dt><dd><a href="mailto:{E(CFG['contact_email'])}">{E(CFG['contact_email'])}</a></dd></div>
   <div><dt>Editor</dt><dd><a href="{CFG['publisher_url']}">{E(CFG['publisher'])}</a></dd></div>
   <div><dt>Dirección</dt><dd>{txt(CFG['publisher_address'])}</dd></div>
 </dl>
