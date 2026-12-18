@@ -349,7 +349,7 @@ def article_page(ed, a):
   <details><summary>BibTeX</summary><pre>{E(bibtex(ed, a))}</pre></details>
   <details><summary>RIS (Zotero, Mendeley, EndNote)</summary><pre>{E(ris(ed, a))}</pre></details>
   <h2>Licencia</h2>
-  <p>Este trabajo se publica en acceso abierto bajo licencia <a rel="license" href="{lic['url']}">{E(lic['name'])}</a>. Los autores conservan los derechos de autor.</p>
+  <p>Este artículo se publica en acceso abierto bajo licencia <a rel="license" href="{lic['url']}">{E(lic['name'])}</a>. Los autores conservan los derechos de autor.</p>
 </article>
 """
     desc = (a.get("abstract") or f"{a['title']}. {', '.join(author_name(x) for x in a['authors'])}. {ed_long(ed)}, {ed['year']}.")[:300]
@@ -369,7 +369,7 @@ def volume_page(ed):
         cur[1].append(a)
     parts = []
     for name, arts in sections:
-        h = f'<h2 id="{slug(name) or "trabajos"}">{E(name or "Trabajos")}</h2>'
+        h = f'<h2 id="{slug(name) or "articulos"}">{E(name or "Artículos")}</h2>'
         parts.append(h + '<ol class="sumario">' + "".join(article_line(ed, a, root) for a in arts) + "</ol>")
     full = "".join(f'<li><a href="{pdf_href(root, v["pdf"])}">{E(v["label"])}</a></li>' for v in ed["full_volume"])
     full = f'<ul class="volumen-completo">{full}</ul>' if full else ""
@@ -390,7 +390,7 @@ def volume_page(ed):
 <p class="seccion">{kind}</p>
 <h1>{E(ed_title(ed))}</h1>
 <p class="subtitulo">{E(ed_long(ed))}<br>{E(ed['place_dates'])}{'<br>' + ed_info_html(ed) if ed_info_html(ed) else ''}</p>
-<p class="nota">{len(ed['articles'])} trabajos.</p>
+<p class="nota">{len(ed['articles'])} {"artículos" if is_journal(ed) else "trabajos"}.</p>
 {full}
 {''.join(parts)}
 <nav class="paginacion" aria-label="Volúmenes">{prev} {nxt}</nav>
@@ -412,7 +412,7 @@ def home():
     body = f"""
 <section class="portada">
   <h1>{E(CFG['title'])}</h1>
-  <p class="lema">Revista anual de acceso abierto sobre la enseñanza universitaria de la informática. Publica las ponencias, pósteres y recursos docentes revisados por pares que se presentan en las Jornadas JENUI, que {E(CFG['publisher_short'])} organiza desde 1994.</p>
+  <p class="lema">Revista anual de acceso abierto sobre la enseñanza universitaria de la informática. Publica como artículos, revisados por pares, las ponencias, pósteres y recursos docentes que se presentan en las Jornadas JENUI, que {E(CFG['publisher_short'])} organiza desde 1994.</p>
   <dl class="ficha-revista">
     <div><dt>e-ISSN</dt><dd>{CFG['issn_online']}</dd></div>
     <div><dt>Editor</dt><dd>{E(CFG['publisher'])}</dd></div>
@@ -426,11 +426,11 @@ def home():
   <h2>Último volumen: <a href="volumenes/{LATEST['year']}.html">{E(ed_title(LATEST))}</a></h2>
   <p class="subtitulo">{E(ed_long(LATEST))} · {E(LATEST['place_dates'])}</p>
   <ol class="sumario">{lis}</ol>
-  <p><a class="boton" href="volumenes/{LATEST['year']}.html">Ver el sumario completo ({len(LATEST['articles'])} trabajos)</a></p>
+  <p><a class="boton" href="volumenes/{LATEST['year']}.html">Ver el sumario completo ({len(LATEST['articles'])} artículos)</a></p>
 </section>
 <section>
   <h2>En cifras</h2>
-  <p>{len(EDITIONS)} ediciones (1994–{EDITIONS[-1]['year']}), {num(len(ARTICLES))} trabajos y {num(len(author_index()))} autores, todos con texto completo en acceso abierto.</p>
+  <p>{len(EDITIONS)} ediciones (1994–{EDITIONS[-1]['year']}), {num(len(ARTICLES))} artículos y {num(len(author_index()))} autores, todos con texto completo en acceso abierto.</p>
 </section>
 """
     page("index.html", CFG["title"], body, head)
@@ -441,9 +441,9 @@ def acerca():
     body = f"""
 <h1>Sobre la revista</h1>
 <h2 id="enfoque">Enfoque y alcance</h2>
-<p><i>{E(CFG['title'])}</i> (<i>{E(CFG['title_en'])}</i>) publica investigación y experiencias sobre la enseñanza y el aprendizaje de la informática en la universidad. Acoge trabajos sobre metodologías docentes, evaluación, diseño curricular y planes de estudio, uso educativo de la tecnología e inteligencia artificial, igualdad y diversidad en las aulas de informática, prácticas y trabajos fin de estudios, recursos docentes y transferencia entre universidad y empresa.</p>
+<p><i>{E(CFG['title'])}</i> (<i>{E(CFG['title_en'])}</i>) publica investigación y experiencias sobre la enseñanza y el aprendizaje de la informática en la universidad. Acoge artículos sobre metodologías docentes, evaluación, diseño curricular y planes de estudio, uso educativo de la tecnología e inteligencia artificial, igualdad y diversidad en las aulas de informática, prácticas y trabajos fin de estudios, recursos docentes y transferencia entre universidad y empresa.</p>
 <p>La revista publica las actas de las JENUI, nacidas como foro de intercambio de ideas sobre la enseñanza universitaria de la informática. Su objetivo es promover el contacto, el intercambio y la discusión de conocimientos y experiencias entre el profesorado universitario de informática y los grupos de investigación; debatir el contenido de los programas y los métodos pedagógicos, y dar a conocer temas y enfoques innovadores que mejoren la docencia de la informática en las universidades.</p>
-<p>Acepta cuatro categorías de trabajo: experiencias docentes, recursos educativos, investigación en educación y reflexiones. Las áreas temáticas de la convocatoria de 2026 fueron:</p>
+<p>Acepta artículos de cuatro categorías: experiencias docentes, recursos educativos, investigación en educación y reflexiones. Las áreas temáticas de la convocatoria de 2026 fueron:</p>
 <ul>
   <li>Innovación educativa y tecnologías emergentes.</li>
   <li>Evaluación y calidad del aprendizaje y de la docencia.</li>
@@ -453,10 +453,10 @@ def acerca():
   <li>Didáctica de la informática en otros contextos.</li>
 </ul>
 <p>Se dirige al profesorado universitario de informática y de disciplinas afines, a investigadores en educación en ingeniería y a responsables de la gestión académica.</p>
-<h2 id="tipos">Tipos de trabajo</h2>
+<h2 id="tipos">Tipos de artículo</h2>
 <ul>
-  <li><b>Ponencias</b>: trabajos completos de investigación o de experiencia docente evaluada.</li>
-  <li><b>Pósteres</b>: trabajos breves con resultados preliminares o experiencias acotadas.</li>
+  <li><b>Ponencias</b>: artículos completos de investigación o de experiencia docente evaluada.</li>
+  <li><b>Pósteres</b>: artículos breves con resultados preliminares o experiencias acotadas.</li>
   <li><b>Recursos docentes</b>: materiales y herramientas reutilizables, con su evaluación.</li>
   <li><b>Artículos relevantes</b> y conferencias invitadas.</li>
 </ul>
@@ -481,7 +481,7 @@ def acerca():
 </dl>
 <h2 id="indexacion">Indexación y difusión</h2>
 <ul>{idx}</ul>
-<p>Los metadatos de todos los trabajos están disponibles mediante <a href="oai/static.xml">OAI-PMH</a>, en <a href="atom.xml">Atom</a> y en el <a href="sitemap.xml">mapa del sitio</a>, y cada ficha incluye metadatos Dublin Core, Highwire Press (Google Scholar) y schema.org.</p>
+<p>Los metadatos de todos los artículos están disponibles mediante <a href="oai/static.xml">OAI-PMH</a>, en <a href="atom.xml">Atom</a> y en el <a href="sitemap.xml">mapa del sitio</a>, y cada ficha incluye metadatos Dublin Core, Highwire Press (Google Scholar) y schema.org.</p>
 """
     page("acerca.html", f"Sobre la revista | {CFG['short_title']}", body)
 
@@ -544,18 +544,18 @@ def politicas():
 <h2 id="acceso">Acceso abierto</h2>
 <p>La revista ofrece acceso abierto inmediato a todo su contenido, sin periodo de embargo ni registro, conforme a la definición de la Budapest Open Access Initiative: cualquier persona puede leer, descargar, copiar, distribuir, imprimir, buscar o enlazar los textos completos.</p>
 <h2 id="licencia">Licencia y derechos de autor</h2>
-<p>Los trabajos se publican bajo licencia <a rel="license" href="{lic['url']}">{E(lic['name'])}</a>{'' if lic.get('confirmed') else ' <mark class="pendiente">PENDIENTE: confirmar la licencia</mark>'}. Los autores conservan los derechos de autor sin restricciones y conceden a la revista el derecho de primera publicación.</p>
+<p>Los artículos se publican bajo licencia <a rel="license" href="{lic['url']}">{E(lic['name'])}</a>{'' if lic.get('confirmed') else ' <mark class="pendiente">PENDIENTE: confirmar la licencia</mark>'}. Los autores conservan los derechos de autor sin restricciones y conceden a la revista el derecho de primera publicación.</p>
 <h2 id="tasas">Tasas</h2>
 <p>{E(CFG['apc'])}</p>
 <h2 id="revision">Revisión por pares</h2>
 {paras(CFG['peer_review'])}
 <p>El proceso y los criterios se detallan en la <a href="https://aenui.org/wp-content/uploads/2025/11/2026_Guia_proceso_de_revision_JENUI_2026.pdf">Guía del revisor de JENUI</a>.</p>
 <h2 id="etica">Ética de la publicación</h2>
-<p>La revista sigue las directrices del <a href="https://publicationethics.org/">Committee on Publication Ethics (COPE)</a>. Los autores garantizan que el trabajo es original, que no se ha publicado ni está en evaluación en otro medio, que todas las personas firmantes han contribuido de forma sustancial y que se han obtenido los permisos necesarios para datos de estudiantes. Las quejas, correcciones y retractaciones se gestionan según los diagramas de COPE y se publican como fe de erratas enlazada al trabajo original.</p>
+<p>La revista sigue las directrices del <a href="https://publicationethics.org/">Committee on Publication Ethics (COPE)</a>. Los autores garantizan que el artículo es original, que no se ha publicado ni está en evaluación en otro medio, que todas las personas firmantes han contribuido de forma sustancial y que se han obtenido los permisos necesarios para datos de estudiantes. Las quejas, correcciones y retractaciones se gestionan según los diagramas de COPE y se publican como fe de erratas enlazada al trabajo original.</p>
 <h2 id="plagio">Detección de plagio</h2>
-<p>Los envíos pueden someterse a herramientas de detección de similitud. Un trabajo con plagio o autoplagio no declarado se rechaza; si se detecta después de publicado, se retracta.</p>
+<p>Los envíos pueden someterse a herramientas de detección de similitud. Un artículo con plagio o autoplagio no declarado se rechaza; si se detecta después de publicado, se retracta.</p>
 <h2 id="ia">Uso de inteligencia artificial</h2>
-<p>Las herramientas de IA generativa no pueden figurar como autoras. Su uso en la redacción, el análisis de datos o la generación de materiales debe declararse en el trabajo. Las personas revisoras no deben subir los manuscritos a servicios de IA que no garanticen su confidencialidad.</p>
+<p>Las herramientas de IA generativa no pueden figurar como autoras. Su uso en la redacción, el análisis de datos o la generación de materiales debe declararse en el artículo. Las personas revisoras no deben subir los manuscritos a servicios de IA que no garanticen su confidencialidad.</p>
 <h2 id="preservacion">Preservación digital</h2>
 {paras(CFG['preservation'])}
 <h2 id="autoarchivo">Autoarchivo</h2>
@@ -585,8 +585,8 @@ def envios():
 </ul>
 <h2>Requisitos del manuscrito</h2>
 <ul>
-  <li>Trabajo original e inédito, no enviado a la vez a otro medio.</li>
-  <li>Plantilla oficial basada en la de los congresos IEEE, que fija la extensión y el formato de cada tipo de trabajo.</li>
+  <li>Artículo original e inédito, no enviado a la vez a otro medio.</li>
+  <li>Plantilla oficial basada en la de los congresos IEEE, que fija la extensión y el formato de cada tipo de artículo.</li>
   <li>Resumen y palabras clave en español, y resumen (<i>Abstract</i>) también en inglés.</li>
   <li>Para cada autor: nombre completo, departamento, universidad u organización, ciudad, país y ORCID o correo.</li>
   <li>Referencias en estilo IEEE (el de la plantilla), con DOI o URL cuando existan.</li>
@@ -602,7 +602,7 @@ def envios():
   <li>Publicación del volumen en julio, coincidiendo con las Jornadas.</li>
 </ol>
 <h2>Fechas</h2>
-<p>Cada trabajo publicado indica las fechas de recepción y aceptación. <mark class="pendiente">PENDIENTE: añadir esas fechas a los datos de los artículos.</mark></p>
+<p>Cada artículo publicado indica las fechas de recepción y aceptación. <mark class="pendiente">PENDIENTE: añadir esas fechas a los datos de los artículos.</mark></p>
 <p>{E(CFG['apc'])}</p>
 """
     page("envios.html", f"Envíos | {CFG['short_title']}", body)
@@ -646,7 +646,7 @@ def mejores():
 def archivo():
     def li(ed):
         return (f'<li><a href="volumenes/{ed["year"]}.html"><b>{E(ed_title(ed))}</b></a> · {E(ed["place_dates"])}'
-                f' <span class="nota">({len(ed["articles"])} trabajos)</span>'
+                f' <span class="nota">({len(ed["articles"])} {"artículos" if is_journal(ed) else "trabajos"})</span>'
                 + (f'<br><span class="nota">{ed_info_html(ed)}</span>' if ed_info_html(ed) else "") + "</li>")
     body = f"""
 <h1>Archivo</h1>
@@ -693,7 +693,7 @@ def autores():
     parts.append("</ul>")
     nav = " ".join(f'<a href="#l-{L}">{L}</a>' for L in letters)
     body = f"""<h1>Índice de autores</h1>
-<p class="nota">{num(len(keys))} nombres tal como figuran en las actas. Cada año enlaza a la ficha del trabajo.</p>
+<p class="nota">{num(len(keys))} nombres tal como figuran en las actas. Cada año enlaza a la ficha del artículo.</p>
 <nav class="letras" aria-label="Letras">{nav}</nav>
 {''.join(parts)}"""
     page("autores.html", f"Índice de autores | {CFG['short_title']}", body)
@@ -719,12 +719,12 @@ def buscar():
   var data=[], q=document.getElementById('q'), out=document.getElementById('resultados'), st=document.getElementById('estado');
   fetch('buscar.json').then(function(r){return r.json();}).then(function(d){
     data=d.map(function(r){r.n=norm(r.t+' '+r.a+' '+r.k+' '+r.y);return r;});
-    st.textContent=data.length+' trabajos indexados.';
+    st.textContent=data.length+' artículos indexados.';
     var p=new URLSearchParams(location.search).get('q'); if(p){q.value=p;run();}
   });
   function run(){
     var terms=norm(q.value).split(/\\s+/).filter(Boolean);
-    if(!terms.length){out.innerHTML='';st.textContent=data.length+' trabajos indexados.';return;}
+    if(!terms.length){out.innerHTML='';st.textContent=data.length+' artículos indexados.';return;}
     var hits=data.filter(function(r){return terms.every(function(t){return r.n.indexOf(t)>=0;});});
     hits.sort(function(a,b){return b.y-a.y;});
     st.textContent=hits.length+' resultados'+(hits.length>200?' (se muestran 200)':'')+'.';
@@ -772,7 +772,7 @@ def atom():
 def oai_static():
     """OAI-PMH Static Repository (https://www.openarchives.org/OAI/2.0/guidelines-static-repository.htm).
     Un servicio OAI 'Static Repository Gateway' (o la herramienta de cualquier agregador) lo expone como
-    OAI-PMH completo. Se incluyen solo los trabajos de la etapa como revista y los que tienen ficha."""
+    OAI-PMH completo. Se incluyen solo los artículos de la etapa como revista y los que tienen ficha."""
     host = re.sub(r"^https?://", "", BASE).split("/")[0]
     recs = []
     for ed, a in ARTICLES:
