@@ -91,3 +91,4 @@ pre { background: var(--papel); border: 1px solid var(--linea); padding: .75rem;
 .distintivo { font-size: .85rem; font-weight: 600; }
 .distintivo a, a.distintivo { color: #9a6700; text-decoration: none; }
 @media (prefers-color-scheme: dark) { .distintivo a, a.distintivo { color: #e3b341; } }
+.instituciones { margin: .2rem 0 .6rem; color: var(--suave); font-size: .92rem; }

@@ -218,7 +218,9 @@ def bibtex(ed, a):
     else:
         kind, venue = "inproceedings", f"  booktitle = {{{ed_long(ed)}}},\n  address   = {{{ed['place']}}},\n"
     return (f"@{kind}{{{key},\n  author    = {{{authors}}},\n  title     = {{{a['title']}}},\n{venue}"
-            f"  year      = {{{ed['year']}}},\n  publisher = {{{CFG['publisher']}}},\n"
+            f"  year      = {{{ed['year']}}},\n"
+            + (f"  pages     = {{{a['pages'][0]}--{a['pages'][1]}}},\n" if a.get("pages") else "")
+            + f"  publisher = {{{CFG['publisher']}}},\n"
             f"  url       = {{{BASE}fichas/{a['id']}.html}}\n}}")
 
 
@@ -233,6 +235,8 @@ def ris(ed, a):
     lines += [f"PB  - {CFG['publisher']}", f"UR  - {BASE}fichas/{a['id']}.html"]
     if a.get("pdf"):
         lines.append(f"L1  - {PDF_BASE}{a['pdf']}")
+    if a.get("pages"):
+        lines += [f"SP  - {a['pages'][0]}", f"EP  - {a['pages'][1]}"]
     for k in a.get("keywords", []):
         lines.append(f"KW  - {k}")
     if a.get("abstract"):
@@ -262,6 +266,8 @@ def article_page(ed, a):
           ("citation_abstract_html_url", url)]
     if pdf_url:
         m.append(("citation_pdf_url", pdf_url))
+    if a.get("pages"):
+        m += [("citation_firstpage", str(a["pages"][0])), ("citation_lastpage", str(a["pages"][1]))]
     if a.get("keywords"):
         m.append(("citation_keywords", "; ".join(a["keywords"])))
     m.append(("DC.title", a["title"]))
@@ -277,6 +283,8 @@ def article_page(ed, a):
         m.append(("DC.subject", k))
     if a.get("abstract"):
         m.append(("DC.description", a["abstract"]))
+    if a.get("abstract_en"):
+        m.append(("DC.description", a["abstract_en"]))
     meta = "".join(f'<meta name="{k}" content="{E(v)}">\n' for k, v in m)
 
     ld = {
@@ -298,6 +306,8 @@ def article_page(ed, a):
         ld["encoding"] = {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": pdf_url}
     if a.get("abstract"):
         ld["abstract"] = a["abstract"]
+    if a.get("pages"):
+        ld["pageStart"], ld["pageEnd"] = str(a["pages"][0]), str(a["pages"][1])
     if a.get("keywords"):
         ld["keywords"] = a["keywords"]
     if is_journal(ed):
@@ -313,6 +323,10 @@ def article_page(ed, a):
     kw = ""
     if a.get("keywords"):
         kw = "<h2>Palabras clave</h2><ul class=\"etiquetas\">" + "".join(f"<li>{E(k)}</li>" for k in a["keywords"]) + "</ul>"
+    if a.get("abstract_en"):
+        kw += ('<h2 lang="en">Abstract</h2><p class="resumen" lang="en">' + E(a["abstract_en"]) + "</p>")
+    if a.get("keywords_en"):
+        kw += ('<h2 lang="en">Keywords</h2><ul class="etiquetas" lang="en">' + "".join(f"<li>{E(k)}</li>" for k in a["keywords_en"]) + "</ul>")
     abstract = (f"<h2>Resumen</h2><p class=\"resumen\">{E(a['abstract'])}</p>" if a.get("abstract")
                 else '<h2>Resumen</h2><p class="nota">Resumen no disponible en los metadatos. Consulte el texto completo en PDF.</p>')
     where = (f'<a href="{root}volumenes/{ed["year"]}.html">{CFG["title"]}, Vol. {ed["volume"]} ({ed["year"]})</a>'
@@ -325,7 +339,8 @@ def article_page(ed, a):
   {f'<p class="distintivo"><a href="{root}mejores.html#a{AWARDED[a["id"]]}">★ Mejor ponencia JENUI {AWARDED[a["id"]]}</a></p>' if a["id"] in AWARDED else ""}
   <h1>{E(a['title'])}</h1>
   <ul class="lista-autores">{authors}</ul>
-  <p class="publicado">Publicado en {where}</p>
+  {('<p class="instituciones">' + E("; ".join(a["institutions"])) + "</p>") if a.get("institutions") else ""}
+  <p class="publicado">Publicado en {where}{f", págs. {a['pages'][0]}–{a['pages'][1]}" if a.get("pages") else ""}</p>
   {pdf_btn}
   {abstract}
   {kw}
@@ -750,6 +765,8 @@ def oai_static():
         dc += [f"<dc:subject>{xesc(k)}</dc:subject>" for k in a.get("keywords", [])]
         if a.get("abstract"):
             dc.append(f"<dc:description xml:lang=\"es\">{xesc(a['abstract'])}</dc:description>")
+        if a.get("abstract_en"):
+            dc.append(f"<dc:description xml:lang=\"en\">{xesc(a['abstract_en'])}</dc:description>")
         dc += [f"<dc:publisher>{xesc(CFG['publisher'])}</dc:publisher>", f"<dc:date>{ed['year']}</dc:date>",
                "<dc:type>info:eu-repo/semantics/article</dc:type>" if is_journal(ed)
                else "<dc:type>info:eu-repo/semantics/conferenceObject</dc:type>",
@@ -789,13 +806,17 @@ def doaj_xml():
                 continue
             au = "".join(f"<author><name>{xesc(author_name(x))}</name></author>" for x in a["authors"])
             ab = f'<abstract language="spa">{xesc(a["abstract"])}</abstract>' if a.get("abstract") else ""
+            if a.get("abstract_en"):
+                ab += f'<abstract language="eng">{xesc(a["abstract_en"])}</abstract>'
             kw = ("<keywords language=\"spa\">" + "".join(f"<keyword>{xesc(k)}</keyword>" for k in a["keywords"])
                   + "</keywords>") if a.get("keywords") else ""
             doi = f"<doi>{CFG['doi_prefix']}/{a['id'].lower()}</doi>" if CFG["doi_prefix"] else ""
             recs.append(
                 f"<record><language>spa</language><publisher>{xesc(CFG['publisher'])}</publisher>"
                 f"<journalTitle>{xesc(CFG['title'])}</journalTitle><eissn>{CFG['issn_online']}</eissn>"
-                f"<publicationDate>{ed['year']}-07-01</publicationDate><volume>{ed['volume']}</volume>{doi}"
+                f"<publicationDate>{ed['year']}-07-01</publicationDate><volume>{ed['volume']}</volume>"
+                + (f"<startPage>{a['pages'][0]}</startPage><endPage>{a['pages'][1]}</endPage>" if a.get("pages") else "")
+                + f"{doi}"
                 f"<publisherRecordId>{a['id']}</publisherRecordId><documentType>article</documentType>"
                 f"<title language=\"spa\">{xesc(a['title'])}</title><authors>{au}</authors>{ab}"
                 f"<fullTextUrl format=\"pdf\">{xesc(PDF_BASE + a['pdf'])}</fullTextUrl>{kw}</record>")
