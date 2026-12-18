@@ -129,9 +129,9 @@ NAV = [
 ]
 
 
-LEMA = (f"Revista anual de acceso abierto sobre la enseñanza universitaria de la informática. Publica en formato de artículo, "
-        f"las ponencias, pósteres y recursos docentes revisados por pares que se presentan en las Jornadas JENUI, "
-        f"que {CFG['publisher_short']} organiza desde 1994.")
+LEMA = ("Revista anual de acceso abierto que publica, en formato de artículo y tras revisión por pares, los trabajos "
+        "presentados en las JENUI, jornadas nacidas en 1994 como foro de intercambio de ideas sobre la enseñanza "
+        "universitaria de la informática.")
 
 
 def page(path, title, body, head_extra="", description=None):
