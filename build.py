@@ -553,11 +553,10 @@ def envios():
 <h2>Requisitos del manuscrito</h2>
 <ul>
   <li>Trabajo original e inédito, no enviado a la vez a otro medio.</li>
-  <li>Título, resumen (150–250 palabras) y entre 3 y 6 palabras clave, en español y en inglés.</li>
-  <li>Nombre completo, filiación institucional, país, correo y ORCID de cada autor.</li>
-  <li>Extensión y formato: los que fijan las plantillas oficiales de cada tipo de trabajo.</li>
-  <li>Referencias en un estilo uniforme, con DOI o URL cuando existan.</li>
-  <li>Para la revisión doble ciego, la versión enviada no debe identificar a los autores.</li>
+  <li>Plantilla oficial basada en la de los congresos IEEE, que fija la extensión y el formato de cada tipo de trabajo.</li>
+  <li>Resumen y palabras clave en español, y resumen (<i>Abstract</i>) también en inglés.</li>
+  <li>Para cada autor: nombre completo, departamento, universidad u organización, ciudad, país y ORCID o correo.</li>
+  <li>Referencias en estilo IEEE (el de la plantilla), con DOI o URL cuando existan.</li>
   <li>Declaración de uso de IA y de permisos sobre datos de estudiantes, si procede.</li>
 </ul>
 <h2>Proceso</h2>
