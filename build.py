@@ -511,6 +511,25 @@ def comite():
     page("comite.html", f"Comité editorial | {CFG['short_title']}", body)
 
 
+def paras(v):
+    """Lista de párrafos de config.json: '- ' abre un punto de lista; [[texto|ruta]] es un enlace interno."""
+    if isinstance(v, str):
+        v = [v]
+    out, items = [], []
+    def link(t):
+        return re.sub(r"\[\[(.+?)\|(.+?)\]\]", lambda m: f'<a href="{E(m.group(2))}">{m.group(1)}</a>', t)
+    for x in v + [""]:
+        if x.startswith("- "):
+            items.append(f"<li>{link(txt(x[2:]))}</li>")
+            continue
+        if items:
+            out.append("<ul>" + "".join(items) + "</ul>")
+            items = []
+        if x:
+            out.append(f"<p>{link(txt(x))}</p>")
+    return "\n".join(out)
+
+
 def politicas():
     lic = CFG["license"]
     body = f"""
@@ -529,9 +548,8 @@ def politicas():
 <h2 id="tasas">Tasas</h2>
 <p>{E(CFG['apc'])}</p>
 <h2 id="revision">Revisión por pares</h2>
-<p>{txt(CFG['peer_review'])}</p>
+{paras(CFG['peer_review'])}
 <p>El proceso y los criterios se detallan en la <a href="https://aenui.org/wp-content/uploads/2025/11/2026_Guia_proceso_de_revision_JENUI_2026.pdf">Guía del revisor de JENUI</a>.</p>
-<p>Los criterios de evaluación son la relevancia para la enseñanza universitaria de la informática, la originalidad, el rigor de la evaluación de resultados, la claridad y la utilidad para otros docentes. Las personas revisoras deben declarar cualquier conflicto de intereses y abstenerse de revisar trabajos de su propia institución.</p>
 <h2 id="etica">Ética de la publicación</h2>
 <p>La revista sigue las directrices del <a href="https://publicationethics.org/">Committee on Publication Ethics (COPE)</a>. Los autores garantizan que el trabajo es original, que no se ha publicado ni está en evaluación en otro medio, que todas las personas firmantes han contribuido de forma sustancial y que se han obtenido los permisos necesarios para datos de estudiantes. Las quejas, correcciones y retractaciones se gestionan según los diagramas de COPE y se publican como fe de erratas enlazada al trabajo original.</p>
 <h2 id="plagio">Detección de plagio</h2>
@@ -539,7 +557,7 @@ def politicas():
 <h2 id="ia">Uso de inteligencia artificial</h2>
 <p>Las herramientas de IA generativa no pueden figurar como autoras. Su uso en la redacción, el análisis de datos o la generación de materiales debe declararse en el trabajo. Las personas revisoras no deben subir los manuscritos a servicios de IA que no garanticen su confidencialidad.</p>
 <h2 id="preservacion">Preservación digital</h2>
-<p>{txt(CFG['preservation'])}</p>
+{paras(CFG['preservation'])}
 <h2 id="autoarchivo">Autoarchivo</h2>
 <p>Se permite y anima a los autores a depositar la versión publicada en repositorios institucionales o temáticos y en su web personal, citando la publicación original con su enlace.</p>
 <h2 id="privacidad">Privacidad</h2>
@@ -572,6 +590,7 @@ def envios():
   <li>Resumen y palabras clave en español, y resumen (<i>Abstract</i>) también en inglés.</li>
   <li>Para cada autor: nombre completo, departamento, universidad u organización, ciudad, país y ORCID o correo.</li>
   <li>Referencias en estilo IEEE (el de la plantilla), con DOI o URL cuando existan.</li>
+  <li>La versión enviada a revisión debe estar anonimizada: no puede identificar a los autores.</li>
   <li>Declaración de uso de IA y de permisos sobre datos de estudiantes, si procede.</li>
 </ul>
 <h2>Proceso</h2>

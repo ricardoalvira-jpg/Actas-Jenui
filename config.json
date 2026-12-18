@@ -32,8 +32,24 @@
   },
   "doi_prefix": "",
   "apc": "La revista no cobra ninguna tasa por envío, revisión ni publicación (sin APC).",
-  "peer_review": "Cada trabajo recibe cuatro revisiones: tres sobre el contenido, a cargo de miembros del comité de programa, y una sobre el formato. El comité directivo decide la aceptación a partir de esas revisiones. En el volumen 11 (2026) se recibieron 61 trabajos, evaluados por un comité de programa de cerca de 90 personas, y se aceptaron 51. PENDIENTE: confirmar si la revisión es doble ciego y los plazos.",
-  "preservation": "PENDIENTE: indicar el servicio de preservación. Propuesta: depósito de cada volumen en el repositorio institucional RUA (Universidad de Alicante) y adhesión a PKP PN o LOCKSS.",
+  "peer_review": [
+    "Todas las contribuciones remitidas a las Actas de las Jornadas sobre la Enseñanza Universitaria de la Informática (JENUI) se someten a un proceso de revisión por pares, realizado por al menos tres especialistas del Comité de Programa.",
+    "El procedimiento de evaluación garantiza el anonimato de los autores mediante la presentación de manuscritos anonimizados. La evaluación se realiza conforme a criterios previamente establecidos y publicados, atendiendo a la originalidad, relevancia, calidad científica y rigor metodológico de las contribuciones.",
+    "El proceso contempla la revisión dialogada entre evaluadores, la elaboración de una metarrevisión y, cuando procede, la comprobación de las modificaciones solicitadas antes de la aceptación definitiva del trabajo."
+  ],
+  "preservation": [
+    "Las Actas de las Jornadas sobre la Enseñanza Universitaria de la Informática (JENUI) mantienen una política de preservación digital orientada a garantizar la conservación, integridad, accesibilidad y disponibilidad a largo plazo de sus publicaciones.",
+    "La Asociación de Enseñantes Universitarios de la Informática (AENUI), como entidad editora, mantiene un repositorio digital propio que reúne la colección histórica de las actas.",
+    "La estrategia de preservación se fundamenta en los siguientes principios:",
+    "- Digitalización y recuperación de las publicaciones históricas.",
+    "- Utilización de formatos digitales estandarizados.",
+    "- Normalización de los metadatos bibliográficos.",
+    "- Facilidad de copia, mantenimiento y migración tecnológica de los contenidos.",
+    "- Independencia respecto de tecnologías y productos informáticos específicos.",
+    "- Acceso abierto y permanente a las publicaciones.",
+    "Esta estrategia se complementa con la difusión de los contenidos a través de bases de datos bibliográficas y repositorios institucionales universitarios.",
+    "La metodología de recuperación, edición y preservación digital de las actas se encuentra documentada en: Cernuda del Río, A. (2022). [[La recuperación y edición integral de las actas de JENUI|fichas/JENUI_2022_004.html]]. Actas de las JENUI, 7, 23-30."
+  ],
   "editorial_board": [
     {
       "role": "Editores del volumen 11 (2026)",
