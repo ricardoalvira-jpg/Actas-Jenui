@@ -35,7 +35,8 @@
   "peer_review": [
     "Todas las contribuciones remitidas a las Actas de las Jornadas sobre la Enseñanza Universitaria de la Informática (JENUI) se someten a un proceso de revisión por pares, realizado por al menos tres especialistas del Comité de Programa.",
     "El procedimiento de evaluación garantiza el anonimato de los autores mediante la presentación de manuscritos anonimizados. La evaluación se realiza conforme a criterios previamente establecidos y publicados, atendiendo a la originalidad, relevancia, calidad científica y rigor metodológico de las contribuciones.",
-    "El proceso contempla la revisión dialogada entre evaluadores, la elaboración de una metarrevisión y, cuando procede, la comprobación de las modificaciones solicitadas antes de la aceptación definitiva del trabajo."
+    "El proceso contempla la revisión dialogada entre evaluadores, la elaboración de una metarrevisión y, cuando procede, la comprobación de las modificaciones solicitadas antes de la aceptación definitiva del trabajo.",
+    "PENDIENTE: confirmar con el equipo editorial si la revisión es doble ciego, es decir, si los autores tampoco conocen la identidad de los revisores. En ese caso se indicará expresamente «revisión por pares mediante el sistema de doble ciego»."
   ],
   "preservation": [
     "Las Actas de las Jornadas sobre la Enseñanza Universitaria de la Informática (JENUI) mantienen una política de preservación digital orientada a garantizar la conservación, integridad, accesibilidad y disponibilidad a largo plazo de sus publicaciones.",
@@ -48,6 +49,8 @@
     "- Independencia respecto de tecnologías y productos informáticos específicos.",
     "- Acceso abierto y permanente a las publicaciones.",
     "Esta estrategia se complementa con la difusión de los contenidos a través de bases de datos bibliográficas y repositorios institucionales universitarios.",
+    "PENDIENTE: confirmar con el equipo editorial si se hacen copias de seguridad periódicas y si se guardan en ubicaciones independientes.",
+    "PENDIENTE: confirmar si la revista está adherida a LOCKSS, CLOCKSS, Portico, PKP PN o algún sistema de preservación externo equivalente.",
     "La metodología de recuperación, edición y preservación digital de las actas se encuentra documentada en: Cernuda del Río, A. (2022). [[La recuperación y edición integral de las actas de JENUI|fichas/JENUI_2022_004.html]]. Actas de las JENUI, 7, 23-30."
   ],
   "editorial_board": [
