@@ -91,6 +91,29 @@ LATEST = JOURNAL[-1]
 ARTICLES = [(ed, a) for ed in EDITIONS for a in ed["articles"]]
 
 
+def _load_optional(name, default):
+    f = os.path.join(HERE, "data", name)
+    return json.load(open(f, encoding="utf-8")) if os.path.exists(f) else default
+
+
+# Sede, universidad organizadora y web de cada edición; mejores ponencias por año.
+ED_INFO = _load_optional("ediciones.json", {"editions": {}})["editions"]
+AWARDS = _load_optional("mejores_ponencias.json", {"awards": []})["awards"]
+AWARDED = {x["id"]: x["year"] for x in AWARDS if x.get("id")}
+BY_ID = {a["id"]: (ed, a) for ed, a in ARTICLES}
+
+
+def ed_info_html(ed, sep=" · "):
+    """Universidad organizadora y enlace a la web del congreso, si se conocen."""
+    info = ED_INFO.get(str(ed["year"]))
+    if not info:
+        return ""
+    out = f"{info['ordinal']} JENUI" + sep + E(info["organizer"])
+    if info.get("website"):
+        out += sep + f'<a href="{E(info["website"])}">web del congreso</a>'
+    return out
+
+
 # ---------------------------------------------------------------- plantilla común
 NAV = [
     ("index.html", "Inicio"),
@@ -99,6 +122,7 @@ NAV = [
     ("politicas.html", "Políticas"),
     ("envios.html", "Envíos"),
     ("archivo.html", "Archivo"),
+    ("mejores.html", "Mejores ponencias"),
     ("autores.html", "Índice de autores"),
     ("buscar.html", "Buscar"),
     ("contacto.html", "Contacto"),
@@ -167,7 +191,9 @@ def article_line(ed, a, root):
         title = f'<a href="{root}fichas/{a["id"]}.html">{title}</a>'
     pdf = f' <a class="pdf" href="{pdf_href(root, a["pdf"])}" aria-label="PDF de «{E(a["title"])}»">PDF</a>' if a["pdf"] else ""
     au = f'<p class="autores">{E(authors)}</p>' if authors else ""
-    return f'<li class="articulo"><p class="titulo">{title}{pdf}</p>{au}</li>'
+    star = (f' <a class="distintivo" href="{root}mejores.html#a{AWARDED[a["id"]]}">★ Mejor ponencia</a>'
+            if a["id"] in AWARDED else "")
+    return f'<li class="articulo"><p class="titulo">{title}{pdf}{star}</p>{au}</li>'
 
 
 # ---------------------------------------------------------------- citas
@@ -296,6 +322,7 @@ def article_page(ed, a):
 <nav class="migas" aria-label="Ruta"><a href="{root}archivo.html">Archivo</a> › <a href="{root}volumenes/{ed['year']}.html">{E(ed_title(ed))}</a> › {E(a['section'] or 'Artículo')}</nav>
 <article class="ficha">
   <p class="seccion">{E(a['section'])}</p>
+  {f'<p class="distintivo"><a href="{root}mejores.html#a{AWARDED[a["id"]]}">★ Mejor ponencia JENUI {AWARDED[a["id"]]}</a></p>' if a["id"] in AWARDED else ""}
   <h1>{E(a['title'])}</h1>
   <ul class="lista-autores">{authors}</ul>
   <p class="publicado">Publicado en {where}</p>
@@ -347,7 +374,7 @@ def volume_page(ed):
 <nav class="migas" aria-label="Ruta"><a href="{root}archivo.html">Archivo</a> › {E(ed_title(ed))}</nav>
 <p class="seccion">{kind}</p>
 <h1>{E(ed_title(ed))}</h1>
-<p class="subtitulo">{E(ed_long(ed))}<br>{E(ed['place_dates'])}</p>
+<p class="subtitulo">{E(ed_long(ed))}<br>{E(ed['place_dates'])}{'<br>' + ed_info_html(ed) if ed_info_html(ed) else ''}</p>
 <p class="nota">{len(ed['articles'])} trabajos.</p>
 {full}
 {''.join(parts)}
@@ -488,6 +515,7 @@ def politicas():
 <p>{E(CFG['apc'])}</p>
 <h2 id="revision">Revisión por pares</h2>
 <p>{txt(CFG['peer_review'])}</p>
+<p>El proceso y los criterios se detallan en la <a href="https://aenui.org/wp-content/uploads/2025/11/2026_Guia_proceso_de_revision_JENUI_2026.pdf">Guía del revisor de JENUI</a>.</p>
 <p>Los criterios de evaluación son la relevancia para la enseñanza universitaria de la informática, la originalidad, el rigor de la evaluación de resultados, la claridad y la utilidad para otros docentes. Las personas revisoras deben declarar cualquier conflicto de intereses y abstenerse de revisar trabajos de su propia institución.</p>
 <h2 id="etica">Ética de la publicación</h2>
 <p>La revista sigue las directrices del <a href="https://publicationethics.org/">Committee on Publication Ethics (COPE)</a>. Los autores garantizan que el trabajo es original, que no se ha publicado ni está en evaluación en otro medio, que todas las personas firmantes han contribuido de forma sustancial y que se han obtenido los permisos necesarios para datos de estudiantes. Las quejas, correcciones y retractaciones se gestionan según los diagramas de COPE y se publican como fe de erratas enlazada al trabajo original.</p>
@@ -508,13 +536,26 @@ def politicas():
 def envios():
     body = f"""
 <h1>Envíos y normas para autores</h1>
-<p class="nota">Los envíos se hacen en la convocatoria anual de las Jornadas JENUI. <mark class="pendiente">PENDIENTE: enlazar la convocatoria y el sistema de envíos vigente.</mark></p>
+<p>Los envíos se hacen en la convocatoria anual de las Jornadas JENUI, que se publica cada noviembre en la web de la edición correspondiente y en <a href="https://aenui.org/jenui/#informacion-para-autores-y-revisores">aenui.org</a>. Se aceptan ponencias y pósteres en cuatro categorías: experiencias docentes, recursos educativos, investigación en educación y reflexiones. También se aceptan artículos de especial relevancia ya publicados en congresos o revistas de referencia, de los que las actas recogen un resumen.</p>
+<h2>Guías para autores</h2>
+<ul>
+  <li><a href="https://aenui.org/wp-content/uploads/2025/11/2026_Que_se_espera_trabajo_JENUI.pdf">¿Qué se espera de un trabajo de JENUI?</a></li>
+  <li><a href="https://aenui.org/wp-content/uploads/2025/11/2026_Que_se_espera_articulo_especial_relevancia.pdf">¿Qué se espera de un artículo de especial relevancia?</a></li>
+  <li><a href="https://aenui.org/wp-content/uploads/2025/11/2026_Recomendaciones_genero_para_trabajos_JENUI.pdf">Recomendaciones para la inclusión de la perspectiva de género en los trabajos de JENUI</a></li>
+  <li><a href="https://aenui.org/wp-content/uploads/2026/02/checklist_errores_frecuentes_formato_JENUI.pdf">Errores de formato frecuentes: lista de comprobación para autores</a></li>
+</ul>
+<h2>Plantillas</h2>
+<p>Toda contribución debe seguir rigurosamente el formato de estas plantillas; las que no lo cumplan no se aceptan.</p>
+<ul>
+  <li>Ponencias y pósteres: <a href="https://aenui.org/wp-content/uploads/2025/11/2026_EstiloJenuiPonenciaPosterLatex.zip">LaTeX</a> · <a href="https://aenui.org/wp-content/uploads/2026/11/EstiloJenuiPonenciaPosterWord_2027.zip">Microsoft Word</a></li>
+  <li>Artículos de especial relevancia: <a href="https://aenui.org/wp-content/uploads/2024/11/EstiloJenuiRelevanteLatex.zip">LaTeX</a> · <a href="https://aenui.org/wp-content/uploads/2024/11/EstiloJenuiRelevanteWord.zip">Microsoft Word</a></li>
+</ul>
 <h2>Requisitos del manuscrito</h2>
 <ul>
   <li>Trabajo original e inédito, no enviado a la vez a otro medio.</li>
   <li>Título, resumen (150–250 palabras) y entre 3 y 6 palabras clave, en español y en inglés.</li>
   <li>Nombre completo, filiación institucional, país, correo y ORCID de cada autor.</li>
-  <li>Extensión: ponencias hasta 8 páginas; pósteres y recursos docentes hasta 4 páginas, en la plantilla oficial.</li>
+  <li>Extensión y formato: los que fijan las plantillas oficiales de cada tipo de trabajo.</li>
   <li>Referencias en un estilo uniforme, con DOI o URL cuando existan.</li>
   <li>Para la revisión doble ciego, la versión enviada no debe identificar a los autores.</li>
   <li>Declaración de uso de IA y de permisos sobre datos de estudiantes, si procede.</li>
@@ -547,10 +588,33 @@ def contacto():
     page("contacto.html", f"Contacto | {CFG['short_title']}", body)
 
 
+def mejores():
+    years = {}
+    for x in AWARDS:
+        years.setdefault(x["year"], []).append(x)
+    parts = []
+    for y in sorted(years, reverse=True):
+        lis = []
+        for x in years[y]:
+            if x.get("id") in BY_ID:
+                ed, a = BY_ID[x["id"]]
+                lis.append(article_line(ed, a, ""))
+            else:
+                lis.append(f'<li class="articulo"><p class="titulo">{E(x.get("title", ""))}</p></li>')
+        parts.append(f'<h2 id="a{y}">JENUI {y}</h2><ol class="sumario">{"".join(lis)}</ol>')
+    body = f"""
+<h1>Mejores ponencias</h1>
+<p>Desde la edición de 2003, en cada edición de las Jornadas se eligen dos de las ponencias presentadas como mejores ponencias (en 2020, celebrada en formato virtual, fueron cuatro).</p>
+{''.join(parts)}
+"""
+    page("mejores.html", f"Mejores ponencias | {CFG['short_title']}", body)
+
+
 def archivo():
     def li(ed):
         return (f'<li><a href="volumenes/{ed["year"]}.html"><b>{E(ed_title(ed))}</b></a> · {E(ed["place_dates"])}'
-                f' <span class="nota">({len(ed["articles"])} trabajos)</span></li>')
+                f' <span class="nota">({len(ed["articles"])} trabajos)</span>'
+                + (f'<br><span class="nota">{ed_info_html(ed)}</span>' if ed_info_html(ed) else "") + "</li>")
     body = f"""
 <h1>Archivo</h1>
 <h2>Revista (desde {CFG['first_journal_year']}, e-ISSN {CFG['issn_online']})</h2>
@@ -646,7 +710,7 @@ def buscar():
 # ---------------------------------------------------------------- ficheros para indexadores
 def sitemap():
     urls = ["index.html", "acerca.html", "comite.html", "politicas.html", "envios.html", "archivo.html",
-            "autores.html", "contacto.html"]
+            "autores.html", "contacto.html", "mejores.html"]
     urls += [f"volumenes/{e['year']}.html" for e in EDITIONS]
     urls += [f"fichas/{a['id']}.html" for _, a in ARTICLES if a["has_landing"]]
     body = "".join(f"<url><loc>{xesc(BASE + u)}</loc></url>\n" for u in urls)
@@ -746,7 +810,7 @@ def main():
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     shutil.copytree(os.path.join(HERE, "static"), os.path.join(OUT, "static"))
-    home(); acerca(); comite(); politicas(); envios(); contacto(); archivo(); autores(); buscar()
+    home(); acerca(); comite(); politicas(); envios(); contacto(); archivo(); mejores(); autores(); buscar()
     for ed in EDITIONS:
         volume_page(ed)
     n = 0

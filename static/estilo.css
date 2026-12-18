@@ -88,3 +88,6 @@ pre { background: var(--papel); border: 1px solid var(--linea); padding: .75rem;
 
 .pie { border-top: 1px solid var(--linea); background: var(--papel); font-size: .85rem; color: var(--suave); padding: 1rem 0; }
 @media print { .cabecera nav, .pie, .saltar { display: none; } body { background: #fff; } }
+.distintivo { font-size: .85rem; font-weight: 600; }
+.distintivo a, a.distintivo { color: #9a6700; text-decoration: none; }
+@media (prefers-color-scheme: dark) { .distintivo a, a.distintivo { color: #e3b341; } }

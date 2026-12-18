@@ -1,0 +1,165 @@
+{
+ "_fuente": "Lista de ediciones de aenui.org/jenui, aportada por Ricardo (2026-12-18)",
+ "editions": {
+  "2026": {
+   "ordinal": "XXXII",
+   "organizer": "Universitat Politècnica de Catalunya",
+   "website": "https://jenui2026.fib.upc.edu/"
+  },
+  "2025": {
+   "ordinal": "XXXI",
+   "organizer": "Universidad de Valladolid",
+   "website": "https://jenui2025.infor.uva.es/"
+  },
+  "2024": {
+   "ordinal": "XXX",
+   "organizer": "Universidade da Coruña, dentro del VII Congreso Español de Informática (CEDI 2024)",
+   "website": "https://jenui2024.udc.es/"
+  },
+  "2023": {
+   "ordinal": "XXIX",
+   "organizer": "Universidad de Granada",
+   "website": "https://jenui2023.ugr.es/"
+  },
+  "2022": {
+   "ordinal": "XXVIII",
+   "organizer": "Universidade da Coruña",
+   "website": "https://jenui2022.udc.es/"
+  },
+  "2021": {
+   "ordinal": "XXVII",
+   "organizer": "Universitat de València (formato virtual)",
+   "website": "http://jenui2021.uv.es/"
+  },
+  "2020": {
+   "ordinal": "XXVI",
+   "organizer": "Universitat de València (formato virtual)",
+   "website": "http://jenui2020.uv.es/"
+  },
+  "2019": {
+   "ordinal": "XXV",
+   "organizer": "Universidad de Murcia",
+   "website": "https://jenui2019.inf.um.es/"
+  },
+  "2018": {
+   "ordinal": "XXIV",
+   "organizer": "Universitat Oberta de Catalunya",
+   "website": "http://jenui2018.uoc.edu/"
+  },
+  "2017": {
+   "ordinal": "XXIII",
+   "organizer": "Universidad de Extremadura",
+   "website": "http://jenui2017.unex.es/"
+  },
+  "2016": {
+   "ordinal": "XXII",
+   "organizer": "Universidad de Almería",
+   "website": "http://www2.ual.es/jenui2016/"
+  },
+  "2015": {
+   "ordinal": "XXI",
+   "organizer": "La Salle Open University de Andorra",
+   "website": ""
+  },
+  "2014": {
+   "ordinal": "XX",
+   "organizer": "Universidad de Oviedo",
+   "website": "http://jenui2014.uniovi.es/"
+  },
+  "2013": {
+   "ordinal": "XIX",
+   "organizer": "Universitat Jaume I",
+   "website": "http://jenui2013.uji.es/"
+  },
+  "2012": {
+   "ordinal": "XVIII",
+   "organizer": "Universidad de Castilla-La Mancha",
+   "website": "http://jenui2012.uclm.es/"
+  },
+  "2011": {
+   "ordinal": "XVII",
+   "organizer": "Universidad de Sevilla",
+   "website": "http://jenui2011.us.es/"
+  },
+  "2010": {
+   "ordinal": "XVI",
+   "organizer": "Universidad de Santiago de Compostela",
+   "website": "http://jenui2010.usc.es/"
+  },
+  "2009": {
+   "ordinal": "XV",
+   "organizer": "Universitat Politècnica de Catalunya",
+   "website": ""
+  },
+  "2008": {
+   "ordinal": "XIV",
+   "organizer": "Universidad de Granada",
+   "website": "http://jenui2008.ugr.es/"
+  },
+  "2007": {
+   "ordinal": "XIII",
+   "organizer": "Universidad de Zaragoza",
+   "website": "http://jenui2007.unizar.es/"
+  },
+  "2006": {
+   "ordinal": "XII",
+   "organizer": "Universidad de Deusto",
+   "website": "http://jenui2006.deusto.es/"
+  },
+  "2005": {
+   "ordinal": "XI",
+   "organizer": "Universidad Europea de Madrid",
+   "website": ""
+  },
+  "2004": {
+   "ordinal": "X",
+   "organizer": "Universidad de Alicante",
+   "website": "http://www.dccia.ua.es/jenui2004"
+  },
+  "2003": {
+   "ordinal": "IX",
+   "organizer": "Universidad de Cádiz",
+   "website": ""
+  },
+  "2002": {
+   "ordinal": "VIII",
+   "organizer": "Universidad de Extremadura",
+   "website": ""
+  },
+  "2001": {
+   "ordinal": "VII",
+   "organizer": "Universitat de les Illes Balears",
+   "website": ""
+  },
+  "2000": {
+   "ordinal": "VI",
+   "organizer": "Universidad de Alcalá",
+   "website": ""
+  },
+  "1999": {
+   "ordinal": "V",
+   "organizer": "Universidad de Zaragoza",
+   "website": ""
+  },
+  "1998": {
+   "ordinal": "IV",
+   "organizer": "Universitat Ramon Llull y Universitat d’Andorra",
+   "website": ""
+  },
+  "1997": {
+   "ordinal": "III",
+   "organizer": "Universidad Politécnica de Madrid",
+   "website": ""
+  },
+  "1995": {
+   "ordinal": "II",
+   "organizer": "Universitat Politècnica de Catalunya",
+   "website": ""
+  },
+  "1994": {
+   "ordinal": "I",
+   "organizer": "Universidad Politécnica de Valencia",
+   "website": ""
+  }
+ }
+}
