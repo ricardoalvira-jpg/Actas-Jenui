@@ -594,5 +594,58 @@
       }
     ]
   },
-  "contact_person_email": "guti@agustincernuda.info"
+  "contact_person_email": "guti@agustincernuda.info",
+  "en": {
+    "_nota": "Traducciones al inglés de los textos de config.json que aparecen en la versión EN de la web.",
+    "frequency": "Annual (one volume per year, published when the Conference is held in July)",
+    "country": "Spain",
+    "languages_text": "Spanish.",
+    "subjects": [
+      "Education",
+      "Computer science",
+      "Higher education",
+      "Teaching innovation"
+    ],
+    "apc": "The journal charges no fees for submission, review or publication (no APCs).",
+    "contact_name": "Agustín Cernuda del Río, editor of the complete edition of the proceedings",
+    "peer_review": [
+      "All contributions submitted to the Actas de las Jornadas sobre la Enseñanza Universitaria de la Informática (JENUI) undergo peer review by at least three specialists from the Programme Committee.",
+      "The evaluation procedure guarantees the anonymity of the authors through the submission of anonymised manuscripts. Contributions are assessed against previously established and published criteria: originality, relevance, scientific quality and methodological rigour.",
+      "The process includes a discussion among reviewers, a meta-review and, where appropriate, a check of the requested changes before the paper is finally accepted.",
+      "PENDING: confirm with the editorial team whether review is double-blind, that is, whether authors do not know the reviewers' identity either. If so, it will be stated explicitly as «double-blind peer review»."
+    ],
+    "preservation": [
+      "The Actas de las Jornadas sobre la Enseñanza Universitaria de la Informática (JENUI) follows a digital preservation policy aimed at ensuring the long-term conservation, integrity, accessibility and availability of its publications.",
+      "The Asociación de Enseñantes Universitarios de la Informática (AENUI), as publisher, maintains its own digital repository holding the historical collection of the proceedings.",
+      "The preservation strategy is based on the following principles:",
+      "- Digitisation and recovery of historical publications.",
+      "- Use of standard digital formats.",
+      "- Standardised bibliographic metadata.",
+      "- Ease of copying, maintenance and technological migration of the content.",
+      "- Independence from specific technologies and software products.",
+      "- Open and permanent access to the publications.",
+      "This strategy is complemented by the dissemination of the content through bibliographic databases and university institutional repositories.",
+      "PENDING: confirm with the editorial team whether periodic backups are made and kept in independent locations.",
+      "PENDING: confirm whether the journal belongs to LOCKSS, CLOCKSS, Portico, PKP PN or an equivalent external preservation system.",
+      "The methodology for the recovery, editing and digital preservation of the proceedings is documented in: Cernuda del Río, A. (2022). [[La recuperación y edición integral de las actas de JENUI|fichas/JENUI_2022_004.html]]. Actas de las JENUI, 7, 23-30."
+    ],
+    "roles": {
+      "Editores del volumen 11 (2026)": "Editors of volume 11 (2026)",
+      "Revisión de formato": "Format review",
+      "Comité directivo": "Steering committee",
+      "Comité directivo: miembros internacionales": "Steering committee: international members"
+    },
+    "positions": {
+      "Coordinadora de programa": "Programme coordinator",
+      "Coordinador de programa": "Programme coordinator",
+      "Coordinadora de artículos relevantes": "Coordinator of relevant articles",
+      "Coordinador de relaciones institucionales": "Coordinator of institutional relations",
+      "Coordinador de publicaciones": "Publications coordinator",
+      "Coordinador de difusión": "Outreach coordinator",
+      "Coordinador de actas": "Proceedings coordinator",
+      "Coordinadora de actas": "Proceedings coordinator",
+      "Coordinadora de relaciones internacionales": "Coordinator of international relations"
+    },
+    "program_committee_source": "Preface of volume 11 (JENUI 2026)"
+  }
 }

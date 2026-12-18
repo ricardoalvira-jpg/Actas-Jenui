@@ -92,3 +92,27 @@ pre { background: var(--papel); border: 1px solid var(--linea); padding: .75rem;
 .distintivo a, a.distintivo { color: #9a6700; text-decoration: none; }
 @media (prefers-color-scheme: dark) { .distintivo a, a.distintivo { color: #e3b341; } }
 .instituciones { margin: .2rem 0 .6rem; color: var(--suave); font-size: .92rem; }
+
+/* Cabecera: selector de idioma y menú para móvil */
+.cabecera-fila { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+.cabecera-acciones { display: flex; align-items: center; gap: .5rem; flex-shrink: 0; padding-top: .1rem; }
+.idioma { font: 600 .8rem/1 var(--sans); letter-spacing: .06em; color: var(--marca); border: 1px solid var(--linea); border-radius: 4px; padding: .4rem .55rem; text-decoration: none; background: var(--fondo); }
+.idioma:hover { border-color: var(--marca); }
+.menu-boton { display: none; font: 600 .85rem/1 var(--sans); color: var(--papel); background: var(--marca); border: 0; border-radius: 4px; padding: .5rem .7rem; cursor: pointer; }
+@media (max-width: 46rem) {
+  html { font-size: 100%; }
+  .cabecera .marco { padding-top: .9rem; }
+  .cabecera-titulo { font-size: 1.15rem; }
+  .issn { font-size: .75rem; }
+  .js .menu-boton { display: inline-block; }
+  .js .cabecera nav { display: none; }
+  .js .cabecera nav.abierto { display: block; }
+  .cabecera nav ul { flex-direction: column; gap: 0; padding-top: .25rem; padding-bottom: .5rem; }
+  .cabecera nav li a { display: block; padding: .6rem 0; border-bottom: 1px solid var(--linea); font-size: 1rem; }
+  .cabecera nav li:last-child a { border-bottom: 0; }
+  .cabecera nav a[aria-current="page"] { box-shadow: inset 3px 0 var(--acento); padding-left: .6rem; }
+  h1, .portada h1 { font-size: 1.6rem; }
+  .ficha h1 { font-size: 1.45rem; }
+  .ficha-revista { grid-template-columns: 1fr; }
+  .paginacion { flex-direction: column; gap: .5rem; }
+}
