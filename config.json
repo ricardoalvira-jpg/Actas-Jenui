@@ -1,0 +1,41 @@
+{
+  "_nota": "Todo valor que empieza por 'PENDIENTE' debe confirmarlo AENUI antes de publicar. build.py los lista al construir.",
+  "site_url": "https://aenui.org/actas/",
+  "title": "Actas de las Jornadas sobre la Enseñanza Universitaria de la Informática",
+  "title_en": "Proceedings of the Conference on University Teaching of Computer Science",
+  "short_title": "Actas de JENUI",
+  "abbrev_iso4": "Actas Jorn. Enseñ. Univ. Inform.",
+  "issn_online": "2531-0607",
+  "first_journal_year": 2016,
+  "frequency": "Anual (un volumen por año, publicado con la celebración de las Jornadas en julio)",
+  "publisher": "Asociación de Enseñantes Universitarios de la Informática (AENUI)",
+  "publisher_short": "AENUI",
+  "publisher_url": "https://aenui.org/",
+  "publisher_address": "PENDIENTE: dirección postal de AENUI",
+  "country": "España",
+  "languages": ["es", "ca", "en"],
+  "languages_text": "Español; se aceptan también trabajos en catalán, gallego, euskera, portugués e inglés (PENDIENTE: confirmar)",
+  "subjects": ["Educación", "Informática", "Enseñanza universitaria", "Innovación docente"],
+  "contact_email": "PENDIENTE: correo del equipo editorial",
+  "contact_name": "PENDIENTE: nombre de la persona de contacto",
+  "license": {
+    "name": "CC BY-NC-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es",
+    "confirmed": false
+  },
+  "doi_prefix": "",
+  "apc": "La revista no cobra ninguna tasa por envío, revisión ni publicación (sin APC).",
+  "peer_review": "PENDIENTE: describir el proceso real. Propuesta: cada trabajo recibe al menos tres revisiones por pares de miembros del comité de programa, en modalidad doble ciego; el comité decide la aceptación con un plazo aproximado de dos meses.",
+  "preservation": "PENDIENTE: indicar el servicio de preservación. Propuesta: depósito de cada volumen en el repositorio institucional RUA (Universidad de Alicante) y adhesión a PKP PN o LOCKSS.",
+  "editorial_board": [
+    {"role": "Dirección / Editor jefe", "name": "PENDIENTE", "affiliation": "PENDIENTE: universidad", "country": "España", "orcid": ""},
+    {"role": "Secretaría editorial", "name": "PENDIENTE", "affiliation": "PENDIENTE: universidad", "country": "España", "orcid": ""},
+    {"role": "Consejo editorial", "name": "PENDIENTE", "affiliation": "PENDIENTE: universidad", "country": "España", "orcid": ""},
+    {"role": "Consejo asesor (miembros externos a AENUI)", "name": "PENDIENTE", "affiliation": "PENDIENTE: institución extranjera", "country": "PENDIENTE", "orcid": ""}
+  ],
+  "indexed_in": [
+    {"name": "Dialnet", "url": "https://dialnet.unirioja.es/servlet/revista?codigo=27608"},
+    {"name": "Portal ISSN", "url": "https://portal.issn.org/resource/ISSN/2531-0607"},
+    {"name": "REBIUN", "url": "https://rebiun.baratz.es/"}
+  ]
+}
