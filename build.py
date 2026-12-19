@@ -153,6 +153,31 @@ MONTHS_EN = {"enero": "January", "febrero": "February", "marzo": "March", "abril
              "noviembre": "November", "diciembre": "December"}
 
 
+MONTHS_NUM = {m: i + 1 for i, m in enumerate(["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
+                                                  "agosto", "septiembre", "octubre", "noviembre", "diciembre"])}
+
+
+def pub_date(ed):
+    """Fecha de publicación (AAAA-MM-DD): la de data/ediciones.json ("published") o, si no la hay,
+    el primer día de las jornadas, cuando se publican las actas."""
+    info = ED_INFO.get(str(ed["year"])) or {}
+    if info.get("published"):
+        return info["published"]
+    t = ed.get("place_dates") or ""
+    d = re.search(r"\b(\d{1,2})\b", t.split(",", 1)[-1])
+    m = re.search(r"\b(" + "|".join(MONTHS_NUM) + r")\b", t.lower())
+    if d and m:
+        return f"{ed['year']}-{MONTHS_NUM[m.group(1)]:02d}-{int(d.group(1)):02d}"
+    return None
+
+
+def date_text(iso):
+    y, mo, d = iso.split("-")
+    names = list(MONTHS_NUM)
+    return (f"{int(d)} de {names[int(mo) - 1]} de {y}" if LANG == "es"
+            else f"{int(d)} {MONTHS_EN[names[int(mo) - 1]]} {y}")
+
+
 def place_dates(ed):
     s = ed["place_dates"]
     if LANG != "en":
@@ -303,8 +328,11 @@ def cite_apa(ed, a):
         au = names[0] if names else ""
     url = f"{BASE}fichas/{a['id']}.html"
     if is_journal(ed):
-        return f"{au} ({ed['year']}). {a['title']}. <i>{CFG['title']}</i>, <i>{ed['volume']}</i>. {url}"
-    return f"{au} ({ed['year']}). {a['title']}. {L('En', 'In')} <i>{ed_long(ed)}</i> ({ed['place']}). {CFG['publisher_short']}. {url}"
+        pp = f", {a['pages'][0]}–{a['pages'][1]}" if a.get("pages") else ""
+        doi = f" https://doi.org/{a['doi']}" if a.get("doi") else ""
+        return f"{au} ({ed['year']}). {a['title']}. <i>{CFG['title']}</i>, <i>{ed['volume']}</i>{pp}.{doi or ' ' + url}"
+    pp = f" (pp. {a['pages'][0]}–{a['pages'][1]})" if a.get("pages") else ""
+    return f"{au} ({ed['year']}). {a['title']}. {L('En', 'In')} <i>{ed_long(ed)}</i>{pp}. {CFG['publisher_short']}. {url}"
 
 
 def bibtex(ed, a):
@@ -361,7 +389,12 @@ def article_page(ed, a):
     m.append(("citation_title", a["title"]))
     for x in a["authors"]:
         m.append(("citation_author", author_inverted(x)))
-    m.append(("citation_publication_date", str(ed["year"])))
+        if x.get("affiliation"):
+            m.append(("citation_author_institution", x["affiliation"]))
+        if x.get("orcid"):
+            m.append(("citation_author_orcid", "https://orcid.org/" + x["orcid"]))
+    pd = pub_date(ed)
+    m.append(("citation_publication_date", pd.replace("-", "/") if pd else str(ed["year"])))
     if is_journal(ed):
         m += [("citation_journal_title", CFG["title"]), ("citation_journal_abbrev", CFG["abbrev_iso4"]),
               ("citation_issn", CFG["issn_online"]), ("citation_volume", str(ed["volume"]))]
@@ -380,7 +413,7 @@ def article_page(ed, a):
     m.append(("DC.title", a["title"]))
     for x in a["authors"]:
         m.append(("DC.creator", author_inverted(x)))
-    m += [("DC.date", str(ed["year"])), ("DC.type", "Text.Serial.Journal" if is_journal(ed) else "Text.Proceedings"),
+    m += [("DC.date", pd or str(ed["year"])), ("DC.type", "Text.Serial.Journal" if is_journal(ed) else "Text.Proceedings"),
           ("DC.format", "application/pdf"), ("DC.identifier", url), ("DC.language", "es"),
           ("DC.publisher", CFG["publisher"]), ("DC.rights", lic["url"]),
           ("DC.source", f"{CFG['title']}; Vol. {ed['volume']} ({ed['year']})" if is_journal(ed) else ed_long(ed))]
@@ -400,9 +433,11 @@ def article_page(ed, a):
         "@id": url,
         "headline": a["title"][:110],
         "name": a["title"],
-        "author": [{"@type": "Person", "name": author_name(x), "familyName": x["family"], "givenName": x["given"]}
+        "author": [dict({"@type": "Person", "name": author_name(x), "familyName": x["family"], "givenName": x["given"]},
+                        **({"affiliation": {"@type": "Organization", "name": x["affiliation"]}} if x.get("affiliation") else {}),
+                        **({"sameAs": "https://orcid.org/" + x["orcid"]} if x.get("orcid") else {}))
                    for x in a["authors"]],
-        "datePublished": str(ed["year"]),
+        "datePublished": pd or str(ed["year"]),
         "inLanguage": "es",
         "isAccessibleForFree": True,
         "license": lic["url"],
@@ -429,7 +464,12 @@ def article_page(ed, a):
     head = (meta + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n"
             if LANG == "es" else "")
 
-    authors = "".join(f"<li>{E(author_name(x))}</li>" for x in a["authors"])
+    def author_li(x):
+        orcid = (f' <a class="orcid" href="https://orcid.org/{x["orcid"]}" title="ORCID {x["orcid"]}">'
+                 f'<span aria-hidden="true">iD</span><span class="oculto">ORCID {x["orcid"]}</span></a>') if x.get("orcid") else ""
+        aff = f' <span class="afiliacion">({E(x["affiliation"])})</span>' if x.get("affiliation") else ""
+        return f"<li>{E(author_name(x))}{orcid}{aff}</li>"
+    authors = "".join(author_li(x) for x in a["authors"])
     es_abs = (f'<h2>{L("Resumen", "Abstract (Spanish)")}</h2><p class="resumen" lang="es">{E(a["abstract"])}</p>'
               if a.get("abstract") else "")
     es_kw = ""
@@ -455,7 +495,10 @@ def article_page(ed, a):
                if a["pdf"] else "")
     award = (f'<p class="distintivo"><a href="{root}mejores.html#a{AWARDED[a["id"]]}">★ '
              f'{L("Mejor ponencia JENUI", "Best paper, JENUI")} {AWARDED[a["id"]]}</a></p>' if a["id"] in AWARDED else "")
-    inst = ('<p class="instituciones">' + E("; ".join(a["institutions"])) + "</p>") if a.get("institutions") else ""
+    inst = ('<p class="instituciones">' + E("; ".join(a["institutions"])) + "</p>"
+            if a.get("institutions") and not all(x.get("affiliation") for x in a["authors"]) else "")
+    pd = pub_date(ed)
+    pub = f'<p class="fecha-pub">{L("Fecha de publicación", "Publication date")}: <time datetime="{pd}">{date_text(pd)}</time></p>' if pd else ""
     body = f"""
 <nav class="migas" aria-label="{L('Ruta', 'Breadcrumb')}"><a href="{root}archivo.html">{L('Archivo', 'Archive')}</a> › <a href="{root}volumenes/{ed['year']}.html">{E(ed_title(ed))}</a> › {E(section_name(a['section']) or L('Artículo', 'Article'))}</nav>
 <article class="ficha">
@@ -465,6 +508,7 @@ def article_page(ed, a):
   <ul class="lista-autores">{authors}</ul>
   {inst}
   <p class="publicado">{L('Publicado en', 'Published in')} {where}{pages}</p>
+  {pub}
   {pdf_btn}
   {abstracts}
   <h2>{L('Cómo citar', 'How to cite')}</h2>
@@ -654,6 +698,15 @@ def acerca():
 <h2 id="indexacion">{L('Indexación y difusión', 'Indexing and dissemination')}</h2>
 <ul>{idx}</ul>
 <p>{L('Los metadatos de todos los artículos están disponibles mediante', 'Metadata for all articles are available via')} <a href="{s}oai/static.xml">OAI-PMH</a> ({L('repositorio estático, que requiere una pasarela OAI para responder a peticiones del protocolo', 'static repository, which needs an OAI gateway to answer protocol requests')}), {L('en', 'in')} <a href="{s}atom.xml">Atom</a> {L('y en el', 'and in the')} <a href="{s}sitemap.xml">{L('mapa del sitio', 'sitemap')}</a>, {L('y cada ficha incluye metadatos Dublin Core, Highwire Press (Google Scholar) y schema.org.', 'and each article page includes Dublin Core, Highwire Press (Google Scholar) and schema.org metadata.')}</p>
+<h2 id="creditos">{L('Créditos de la edición integral', 'Credits for the complete edition')}</h2>
+<p>{L('El archivo de esta web parte de la <a href="https://aenui.org/actas/indice_e.html">edición integral de las actas de JENUI</a>, que reúne todas las ediciones desde 1994.', 'The archive on this website is based on the <a href="https://aenui.org/actas/indice_e.html">complete edition of the JENUI proceedings</a> (in Spanish), which brings together every edition since 1994.')}</p>
+<ul>
+<li>{L('Edición a cargo de', 'Edited by')} Agustín Cernuda del Río.</li>
+<li>{L('Compilación de', 'Compiled by')} Joe Miró Julià {L('y', 'and')} Agustín Cernuda del Río.</li>
+<li>{L('Digitalización, tratamiento de imágenes, programación y desarrollo', 'Digitisation, image processing, programming and development')}: Agustín Cernuda del Río.</li>
+<li>{L('Agradecimientos', 'Acknowledgements')}: Elena Latorre Castillo, {L('de la', 'of the')} <span lang="es">Escuela Universitaria Politécnica de La Almunia</span>.</li>
+</ul>
+<p>{L('Hecho en Asturies (España) en el verano de 2021 y siguientes.', 'Made in Asturies (Spain) in the summer of 2021 and after.')}</p>
 """
     page("acerca.html", f"{L('Sobre la revista', 'About the journal')} | {CFG['short_title']}", body)
 
@@ -711,70 +764,102 @@ def paras(v):
 def politicas():
     lic = CFG["license"]
     guide = '<a href="https://aenui.org/wp-content/uploads/2025/11/2026_Guia_proceso_de_revision_JENUI_2026.pdf">'
-    if LANG == "en":
-        body = f"""
-<h1>Editorial policies</h1>
-<nav class="indice-local" aria-label="On this page"><ul>
-<li><a href="#acceso">Open access</a></li><li><a href="#licencia">Licence and copyright</a></li>
-<li><a href="#tasas">Fees</a></li><li><a href="#revision">Peer review</a></li>
-<li><a href="#etica">Publication ethics</a></li><li><a href="#plagio">Plagiarism</a></li>
-<li><a href="#ia">Use of artificial intelligence</a></li><li><a href="#preservacion">Preservation</a></li>
-<li><a href="#autoarchivo">Self-archiving</a></li><li><a href="#privacidad">Privacy</a></li>
-</ul></nav>
-<h2 id="acceso">Open access</h2>
-<p>The journal provides immediate open access to all its content, with no embargo and no registration, in line with the Budapest Open Access Initiative definition: anyone may read, download, copy, distribute, print, search or link to the full texts.</p>
-<h2 id="licencia">Licence and copyright</h2>
-<p>Articles are published under a <a rel="license" href="{lic['url']}">{E(lic['name'])}</a> licence. Authors retain copyright without restrictions and grant the journal the right of first publication.</p>
-<h2 id="tasas">Fees</h2>
-<p>{E(C('apc'))}</p>
-<h2 id="revision">Peer review</h2>
-{paras(C('peer_review'))}
-<p>The process and criteria are described in detail in the {guide}JENUI reviewer guide</a> (in Spanish).</p>
-<h2 id="etica">Publication ethics</h2>
-<p>The journal follows the guidelines of the <a href="https://publicationethics.org/">Committee on Publication Ethics (COPE)</a>. Authors guarantee that the article is original, has not been published and is not under review elsewhere, that all authors have contributed substantially, and that the necessary permissions for student data have been obtained. Complaints, corrections and retractions are handled following the COPE flowcharts and are published as an erratum linked to the original paper.</p>
-<h2 id="plagio">Plagiarism detection</h2>
-<p>Submissions may be checked with similarity detection tools. An article with undeclared plagiarism or self-plagiarism is rejected; if it is detected after publication, the article is retracted.</p>
-<h2 id="ia">Use of artificial intelligence</h2>
-<p>Generative AI tools cannot be listed as authors. Their use in writing, data analysis or producing materials must be declared in the article. Reviewers must not upload manuscripts to AI services that do not guarantee confidentiality.</p>
-<h2 id="preservacion">Digital preservation</h2>
-{paras(C('preservation'))}
-<h2 id="autoarchivo">Self-archiving</h2>
-<p>Authors are allowed and encouraged to deposit the published version in institutional or subject repositories and on their personal website, citing the original publication with its link.</p>
-<h2 id="privacidad">Privacy</h2>
-<p>Names and email addresses provided to the journal are used only for the stated purposes of editorial management and are not shared with third parties.</p>
-"""
-    else:
-        body = f"""
-<h1>Políticas editoriales</h1>
-<nav class="indice-local" aria-label="En esta página"><ul>
-<li><a href="#acceso">Acceso abierto</a></li><li><a href="#licencia">Licencia y derechos de autor</a></li>
-<li><a href="#tasas">Tasas</a></li><li><a href="#revision">Revisión por pares</a></li>
-<li><a href="#etica">Ética de la publicación</a></li><li><a href="#plagio">Plagio</a></li>
-<li><a href="#ia">Uso de inteligencia artificial</a></li><li><a href="#preservacion">Preservación</a></li>
-<li><a href="#autoarchivo">Autoarchivo</a></li><li><a href="#privacidad">Privacidad</a></li>
-</ul></nav>
-<h2 id="acceso">Acceso abierto</h2>
-<p>La revista ofrece acceso abierto inmediato a todo su contenido, sin periodo de embargo ni registro, conforme a la definición de la Budapest Open Access Initiative: cualquier persona puede leer, descargar, copiar, distribuir, imprimir, buscar o enlazar los textos completos.</p>
-<h2 id="licencia">Licencia y derechos de autor</h2>
-<p>Los artículos se publican bajo licencia <a rel="license" href="{lic['url']}">{E(lic['name'])}</a>{'' if lic.get('confirmed') else ' <mark class="pendiente">PENDIENTE: confirmar la licencia</mark>'}. Los autores conservan los derechos de autor sin restricciones y conceden a la revista el derecho de primera publicación.</p>
-<h2 id="tasas">Tasas</h2>
-<p>{E(CFG['apc'])}</p>
-<h2 id="revision">Revisión por pares</h2>
-{paras(CFG['peer_review'])}
-<p>El proceso y los criterios se detallan en la {guide}Guía del revisor de JENUI</a>.</p>
-<h2 id="etica">Ética de la publicación</h2>
-<p>La revista sigue las directrices del <a href="https://publicationethics.org/">Committee on Publication Ethics (COPE)</a>. Los autores garantizan que el artículo es original, que no se ha publicado ni está en evaluación en otro medio, que todas las personas firmantes han contribuido de forma sustancial y que se han obtenido los permisos necesarios para datos de estudiantes. Las quejas, correcciones y retractaciones se gestionan según los diagramas de COPE y se publican como fe de erratas enlazada al trabajo original.</p>
-<h2 id="plagio">Detección de plagio</h2>
-<p>Los envíos pueden someterse a herramientas de detección de similitud. Un artículo con plagio o autoplagio no declarado se rechaza; si se detecta después de publicado, se retracta.</p>
-<h2 id="ia">Uso de inteligencia artificial</h2>
-<p>Las herramientas de IA generativa no pueden figurar como autoras. Su uso en la redacción, el análisis de datos o la generación de materiales debe declararse en el artículo. Las personas revisoras no deben subir los manuscritos a servicios de IA que no garanticen su confidencialidad.</p>
-<h2 id="preservacion">Preservación digital</h2>
-{paras(CFG['preservation'])}
-<h2 id="autoarchivo">Autoarchivo</h2>
-<p>Se permite y anima a los autores a depositar la versión publicada en repositorios institucionales o temáticos y en su web personal, citando la publicación original con su enlace.</p>
-<h2 id="privacidad">Privacidad</h2>
-<p>Los nombres y direcciones de correo electrónico que se facilitan a la revista se usan solo para los fines declarados de la gestión editorial y no se ceden a terceros.</p>
-"""
+    cope = '<a href="https://publicationethics.org/">Committee on Publication Ethics (COPE)</a>'
+    credit = '<a href="https://credit.niso.org/">CRediT</a>'
+    def P(t):
+        return f'<mark class="pendiente">{L("PENDIENTE", "PENDING")}: {t}</mark>'
+    contact = f'<a href="mailto:{CFG["contact_email"]}">{CFG["contact_email"]}</a>' if CFG.get("contact_email") else "secretaria@aenui.org"
+    # (id, título ES, título EN, estado, html ES, html EN). Estado: "a" aplicada, "p" propuesta, "m" mixta
+    S = [
+        ("acceso", "Acceso abierto", "Open access", "a",
+         "<p>La revista ofrece acceso abierto inmediato a todo su contenido, sin periodo de embargo ni registro, conforme a la definición de la Budapest Open Access Initiative: cualquier persona puede leer, descargar, copiar, distribuir, imprimir, buscar o enlazar los textos completos.</p>",
+         "<p>The journal provides immediate open access to all its content, with no embargo and no registration, in line with the Budapest Open Access Initiative definition: anyone may read, download, copy, distribute, print, search or link to the full texts.</p>"),
+        ("licencia", "Licencia y derechos de autor", "Licence and copyright", "m",
+         f'<p>Los artículos se publican bajo licencia <a rel="license" href="{lic["url"]}">{E(lic["name"])}</a>, como figura en la página de créditos de cada volumen.</p>'
+         f'<p>Los autores conservan los derechos de autor y conceden a la revista el derecho de primera publicación. {P("confirmar con AENUI quién conserva los derechos de autor y si los autores firman alguna cesión.")}</p>',
+         f'<p>Articles are published under a <a rel="license" href="{lic["url"]}">{E(lic["name"])}</a> licence, as stated on the credits page of each volume.</p>'
+         f'<p>Authors retain copyright and grant the journal the right of first publication. {P("confirm with AENUI who holds copyright and whether authors sign any transfer.")}</p>'),
+        ("tasas", "Tasas", "Fees", "p",
+         f'<p>{E(CFG["apc"])} {P("confirmar con AENUI si la publicación exige que al menos una persona autora se inscriba en las jornadas; en ese caso, la cuota de inscripción debe indicarse aquí.")}</p>',
+         f'<p>{E(CFG["en"]["apc"])} {P("confirm with AENUI whether publication requires at least one author to register for the conference; if so, the registration fee must be stated here.")}</p>'),
+        ("revision", "Revisión por pares", "Peer review", "m",
+         paras(CFG["peer_review"]) + f'<p>El proceso y los criterios se detallan en la {guide}Guía del revisor de JENUI</a>.</p>',
+         paras(CFG["en"]["peer_review"]) + f'<p>The process and criteria are described in detail in the {guide}JENUI reviewer guide</a> (in Spanish).</p>'),
+        ("independencia", "Independencia editorial", "Editorial independence", "p",
+         "<p>Las decisiones de aceptación se basan solo en la calidad científica y docente del trabajo y en su adecuación a la revista. La junta directiva de AENUI, las universidades organizadoras y las entidades que apoyan las jornadas no intervienen en esas decisiones.</p>",
+         "<p>Acceptance decisions are based solely on the scientific and teaching quality of the work and its fit with the journal. The AENUI board, the organising universities and the bodies that support the conference do not take part in those decisions.</p>"),
+        ("conflictos", "Conflictos de intereses", "Conflicts of interest", "p",
+         "<p>Autores: deben declarar en el artículo cualquier relación económica, profesional o personal que pueda influir en el trabajo, incluidas las herramientas o productos propios que evalúen.</p>"
+         "<p>Revisores: deben rechazar la revisión de un trabajo cuando tengan un conflicto de intereses (por ejemplo, misma institución, colaboración reciente o relación personal con los autores) y comunicarlo al comité.</p>"
+         "<p>Editores: un miembro del comité que firme un trabajo no participa en su asignación de revisores ni en la decisión sobre él.</p>",
+         "<p>Authors must declare in the article any financial, professional or personal relationship that could influence the work, including their own tools or products being evaluated.</p>"
+         "<p>Reviewers must decline to review a paper when they have a conflict of interest (for example, same institution, recent collaboration or a personal relationship with the authors) and inform the committee.</p>"
+         "<p>Editors: a committee member who authors a paper takes no part in assigning its reviewers or in the decision on it.</p>"),
+        ("autoria", "Autoría y contribuciones", "Authorship and contributions", "p",
+         f"<p>Solo deben firmar quienes hayan contribuido de forma sustancial al trabajo y aprueben la versión final. Se recomienda describir la contribución de cada persona con la taxonomía {credit} (conceptualización, metodología, análisis, redacción, etc.). Las demás contribuciones se recogen en los agradecimientos. Cualquier cambio de autoría tras el envío requiere el acuerdo escrito de todas las personas firmantes.</p>",
+         f"<p>Only those who have made a substantial contribution to the work and approve the final version should be authors. Describing each person's contribution with the {credit} taxonomy (conceptualisation, methodology, analysis, writing, etc.) is recommended. Other contributions go in the acknowledgements. Any change of authorship after submission requires the written agreement of all authors.</p>"),
+        ("etica", "Ética de la publicación", "Publication ethics", "p",
+         f"<p>La revista sigue las directrices del {cope}. Los autores garantizan que el artículo es original, que no se ha publicado ni está en evaluación en otro medio y que se han obtenido los permisos necesarios para usar datos de estudiantes. Las correcciones y retractaciones se gestionan según los diagramas de COPE y se publican como fe de erratas enlazada al trabajo original.</p>",
+         f"<p>The journal follows the guidelines of the {cope}. Authors guarantee that the article is original, has not been published and is not under review elsewhere, and that the necessary permissions to use student data have been obtained. Corrections and retractions are handled following the COPE flowcharts and are published as an erratum linked to the original paper.</p>"),
+        ("plagio", "Detección de plagio", "Plagiarism detection", "p",
+         "<p>Antes de la revisión, cada envío se comprueba con una herramienta de detección de similitud. El porcentaje de coincidencia no decide por sí solo: el comité examina el informe y distingue entre citas correctas, texto reutilizado de trabajos propios y copia sin atribución.</p>"
+         "<ul><li>La reutilización de texto propio debe citarse y declararse; la publicación duplicada de un mismo trabajo no se admite.</li>"
+         "<li>Si se detecta plagio antes de la publicación, el envío se rechaza y se informa a los autores.</li>"
+         "<li>Si se detecta después, se actúa según los diagramas de COPE y, si procede, se publica una retractación.</li></ul>"
+         f'<p>{P("confirmar con AENUI si ya se comprueba la similitud y con qué herramienta (por ejemplo, la que ofrezca la universidad organizadora o Crossref Similarity Check si se contratan DOI).")}</p>',
+         "<p>Before review, every submission is checked with a similarity detection tool. The similarity percentage does not decide on its own: the committee examines the report and distinguishes between proper quotation, reuse of the authors' own text and copying without attribution.</p>"
+         "<ul><li>Reuse of one's own text must be cited and declared; duplicate publication of the same work is not accepted.</li>"
+         "<li>If plagiarism is found before publication, the submission is rejected and the authors are informed.</li>"
+         "<li>If it is found afterwards, the COPE flowcharts are followed and, where appropriate, a retraction is published.</li></ul>"
+         f'<p>{P("confirm with AENUI whether similarity is already checked and with which tool (for example, one provided by the organising university, or Crossref Similarity Check if DOIs are taken up).")}</p>'),
+        ("ia", "Uso de inteligencia artificial", "Use of artificial intelligence", "p",
+         "<p>Las herramientas de IA generativa no pueden figurar como autoras. Su uso en la redacción, el análisis de datos o la generación de materiales debe declararse en el artículo. Las personas revisoras no deben subir los manuscritos a servicios de IA que no garanticen su confidencialidad.</p>",
+         "<p>Generative AI tools cannot be listed as authors. Their use in writing, data analysis or producing materials must be declared in the article. Reviewers must not upload manuscripts to AI services that do not guarantee confidentiality.</p>"),
+        ("datos", "Datos de investigación y materiales", "Research data and materials", "p",
+         "<p>Se anima a los autores a publicar en abierto los datos, instrumentos (cuestionarios, rúbricas), código y materiales docentes en que se basa el trabajo, en un repositorio que les asigne un identificador persistente (por ejemplo, Zenodo o el repositorio de su universidad), y a citarlos en el artículo. Los datos de estudiantes solo se comparten anonimizados y con las autorizaciones necesarias. Si los datos no pueden compartirse, el artículo debe indicarlo.</p>",
+         "<p>Authors are encouraged to share openly the data, instruments (questionnaires, rubrics), code and teaching materials on which the work is based, in a repository that assigns a persistent identifier (for example, Zenodo or their university repository), and to cite them in the article. Student data are shared only anonymised and with the necessary permissions. If the data cannot be shared, the article should say so.</p>"),
+        ("reclamaciones", "Reclamaciones y recursos", "Complaints and appeals", "p",
+         f"<p>Los autores pueden recurrir una decisión editorial escribiendo a {contact} en un plazo de 30 días, con una explicación razonada. El recurso lo estudia una persona del comité que no haya intervenido en la decisión, que puede pedir una revisión adicional. Las quejas sobre el proceso, la conducta de autores, revisores o editores, o sobre un artículo publicado se tramitan por la misma vía y siguiendo los diagramas de COPE.</p>"
+         f'<p>{P("confirmar con AENUI la dirección de contacto, el plazo y quién resuelve los recursos.")}</p>',
+         f"<p>Authors may appeal an editorial decision by writing to {contact} within 30 days, with a reasoned explanation. The appeal is examined by a committee member who was not involved in the decision, who may request an additional review. Complaints about the process, about the conduct of authors, reviewers or editors, or about a published article follow the same route and the COPE flowcharts.</p>"
+         f'<p>{P("confirm with AENUI the contact address, the deadline and who decides on appeals.")}</p>'),
+        ("financiacion", "Financiación", "Funding", "p",
+         f'<p>La revista la edita AENUI y no incluye publicidad. {P("confirmar con AENUI las fuentes de financiación de la revista (por ejemplo, cuotas de socios, inscripciones a las jornadas o apoyo de la universidad organizadora).")}</p>',
+         f'<p>The journal is published by AENUI and carries no advertising. {P("confirm with AENUI the journal’s funding sources (for example, membership fees, conference registrations or support from the organising university).")}</p>'),
+        ("preservacion", "Preservación digital", "Digital preservation", "m",
+         paras(CFG["preservation"]), paras(CFG["en"]["preservation"])),
+        ("autoarchivo", "Autoarchivo", "Self-archiving", "p",
+         "<p>Se permite y anima a los autores a depositar la versión publicada en repositorios institucionales o temáticos y en su web personal, citando la publicación original con su enlace. La licencia de la revista ya lo permite.</p>",
+         "<p>Authors are allowed and encouraged to deposit the published version in institutional or subject repositories and on their personal website, citing the original publication with its link. The journal’s licence already allows this.</p>"),
+        ("privacidad", "Privacidad y protección de datos", "Privacy and data protection", "p",
+         f"<p>El responsable del tratamiento es {E(CFG['publisher'])}. Los datos personales que se facilitan en el envío y la revisión (nombre, filiación, correo electrónico) se usan solo para gestionar la revisión y la publicación, conforme al Reglamento General de Protección de Datos (RGPD) y a la Ley Orgánica 3/2018.</p>"
+         "<ul><li>Se publican, como parte del artículo, el nombre y la filiación de los autores y, si así figura en el PDF, su correo electrónico.</li>"
+         "<li>Los datos de las personas revisoras no se publican junto a los artículos que han revisado.</li>"
+         "<li>Los datos no se ceden a terceros salvo a los servicios necesarios para la edición y la indexación (por ejemplo, la plataforma de envíos).</li>"
+         f"<li>Cualquier persona puede ejercer sus derechos de acceso, rectificación, supresión y oposición escribiendo a {contact}.</li></ul>"
+         "<p>Esta web no usa cookies ni herramientas de seguimiento.</p>"
+         f'<p>{P("confirmar con AENUI el texto legal, la plataforma de envíos que se usa y el plazo de conservación de los datos.")}</p>',
+         f"<p>The data controller is {E(CFG['publisher'])}. Personal data provided during submission and review (name, affiliation, email) are used only to manage review and publication, in accordance with the General Data Protection Regulation (GDPR) and Spanish Organic Law 3/2018.</p>"
+         "<ul><li>The authors’ names and affiliations, and their email if it appears in the PDF, are published as part of the article.</li>"
+         "<li>Reviewers’ data are not published alongside the articles they reviewed.</li>"
+         "<li>Data are not passed on to third parties except to services needed for publishing and indexing (for example, the submission platform).</li>"
+         f"<li>Anyone may exercise their rights of access, rectification, erasure and objection by writing to {contact}.</li></ul>"
+         "<p>This website uses no cookies or tracking tools.</p>"
+         f'<p>{P("confirm with AENUI the legal text, the submission platform used and the data retention period.")}</p>'),
+    ]
+    tag = {"a": L("Aplicada por AENUI", "Applied by AENUI"),
+           "m": L("Aplicada en parte; ver puntos pendientes", "Partly applied; see pending points"),
+           "p": L("Propuesta, pendiente de aprobación por AENUI", "Proposal, pending approval by AENUI")}
+    intro = L("<p>Cada política indica si AENUI ya la aplica o si es una propuesta de esta nueva web que el equipo editorial aún debe aprobar. Una política no se considera implantada solo por figurar aquí. Los puntos marcados como pendientes requieren una confirmación concreta.</p>",
+              "<p>Each policy states whether AENUI already applies it or whether it is a proposal of this new website that the editorial team has yet to approve. A policy is not considered in force merely because it appears here. Points marked as pending need specific confirmation.</p>")
+    nav = "".join(f'<li><a href="#{i}">{L(es, en)}</a></li>' for i, es, en, *_ in S)
+    secs = "".join(f'<h2 id="{i}">{L(es, en)}</h2>\n<p class="estado estado-{st}">{tag[st]}</p>\n{L(hes, hen)}\n'
+                   for i, es, en, st, hes, hen in S)
+    body = f"""
+<h1>{L('Políticas editoriales', 'Editorial policies')}</h1>
+{intro}
+<nav class="indice-local" aria-label="{L('En esta página', 'On this page')}"><ul>{nav}</ul></nav>
+{secs}"""
     page("politicas.html", f"{L('Políticas editoriales', 'Editorial policies')} | {CFG['short_title']}", body)
 
 
@@ -802,7 +887,7 @@ def envios():
 <ul>
   <li>Original, unpublished article, not submitted elsewhere at the same time.</li>
   <li>Official template based on the IEEE conference template, which sets the length and format of each article type.</li>
-  <li>Abstract and keywords in Spanish, and an abstract in English as well.</li>
+  <li>Abstract and keywords in Spanish, and an abstract in English as well. <mark class="pendiente">PENDING: proposal to also require keywords in English (<i>Keywords</i>), which indexing databases use; to be approved by AENUI and added to the template.</mark></li>
   <li>For each author: full name, department, university or organisation, city, country and ORCID or email.</li>
   <li>References in IEEE style (the one in the template), with DOI or URL where available.</li>
   <li>The version submitted for review must be anonymised: it must not identify the authors.</li>
@@ -829,7 +914,7 @@ def envios():
 <ul>
   <li>Artículo original e inédito, no enviado a la vez a otro medio.</li>
   <li>Plantilla oficial basada en la de los congresos IEEE, que fija la extensión y el formato de cada tipo de artículo.</li>
-  <li>Resumen y palabras clave en español, y resumen (<i>Abstract</i>) también en inglés.</li>
+  <li>Resumen y palabras clave en español, y resumen (<i>Abstract</i>) también en inglés. <mark class="pendiente">PENDIENTE: propuesta de exigir también palabras clave en inglés (<i>Keywords</i>), que usan las bases de indexación; debe aprobarla AENUI e incorporarse a la plantilla.</mark></li>
   <li>Para cada autor: nombre completo, departamento, universidad u organización, ciudad, país y ORCID o correo.</li>
   <li>Referencias en estilo IEEE (el de la plantilla), con DOI o URL cuando existan.</li>
   <li>La versión enviada a revisión debe estar anonimizada: no puede identificar a los autores.</li>

@@ -120,3 +120,12 @@ pre { background: var(--papel); border: 1px solid var(--linea); padding: .75rem;
 .aviso-demo a { color: #3d2f00; text-decoration: underline; }
 .letras a { display: inline-block; min-width: 1.75rem; min-height: 1.75rem; line-height: 1.75rem; text-align: center; }
 .descargas-cita { font-size: .95rem; }
+.estado { display: inline-block; font-size: .8rem; font-weight: 600; letter-spacing: .02em; padding: .1rem .55rem; border-radius: 999px; margin: -.4rem 0 .6rem; }
+.estado-a { background: #dcefe0; color: #164d26; }
+.estado-m { background: #e6edf7; color: #1b3a63; }
+.estado-p { background: #fdecd8; color: #6b3600; }
+@media (prefers-color-scheme: dark) { .estado-a { background: #1d3a25; color: #c9ecd3; } .estado-m { background: #1f2c40; color: #d2e0f4; } .estado-p { background: #44290f; color: #f7d9b8; } }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.orcid { display: inline-block; min-width: 24px; min-height: 24px; line-height: 24px; text-align: center; font-size: .7rem; font-weight: 700; background: #a6ce39; color: #1d2a00; border-radius: 50%; text-decoration: none; vertical-align: middle; }
+.afiliacion { font-weight: 400; color: var(--suave, #5b6472); }
+.fecha-pub { margin-top: -.25rem; }
