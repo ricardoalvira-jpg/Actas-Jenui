@@ -32910,7 +32910,21 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_009.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "This paper presents the usefulness of the Electronic Commerce subject in the curriculum of the Degree in Computer Engineering from two different perspectives. The first is one that focuses on what it could provide to the professional future of a graduate in computer science into a field that is expected to be very important in the future. The second is one that allows to develop and implement entrepreneurial projects or give technical support to them.",
+     "abstract": "En este trabajo se argumentará, desde dos perspectivas diferentes, la utilidad de la inclusión de la materia de Comercio Electrónico en los planes de estudio del Grado en Ingeniería Informática. La primera es aquella que se centra en lo que puede aportar al futuro profesional de un graduado en informática, ya que aporta conocimientos sobre un campo desconocido que se prevé que va a ser muy importante en el futuro y con muchas profesiones asociadas. La segunda es aquella que permite desarrollar y poner en marcha proyectos de emprendimiento o dar el soporte tecnológico a los mismos.",
+     "keywords": [
+      "Comercio Electrónico",
+      "Negocio Electrónico",
+      "Aprendizaje Basado en Proyectos"
+     ],
+     "institutions": [
+      "Universidad de Castilla-La Mancha"
+     ],
+     "pages": [
+      3,
+      10
+     ]
     },
     {
      "id": "JENUI_2016_010",
@@ -32929,7 +32943,21 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_010.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "In relation to Project-based Learning, we consider that both technical and behavioral skills are equally important. In fact, there are some constraining factors of the teamwork that makes difficult the development of the projects if they are not anticipated or identified just in time. This is valid for any subject following a PBL approach. In this work we introduce the methodology we applied throughout two consecutive years to prevent and supervise those factors that might constrain the right development of the different stages of the projects. As we will show, we make use of a rich set of tools oriented to identify discrepancies or difficulties over the different stages of PBL. Our conclusions show the importance of adopting this kind of steps in order to improve the learning process.",
+     "abstract": "En el marco del aprendizaje basado en proyectos (ABP) son tan importantes las competencias técnicas que se van adquiriendo como otras de comportamiento o contextuales. De hecho existen algunos factores limitantes del trabajo en equipo, o piedras en las que es frecuente tropezar, que pueden condicionar el desarrollo de los proyectos si no se previenen o se identifican a tiempo, y esto es aplicable para cualquier materia que utilice la metodología ABP. En este trabajo presentamos cuál ha sido nuestro enfoque durante dos cursos académicos consecutivos a la hora de prever y supervisar cuáles podían ser esos factores que limitarían, cuando no estaban ya limitando, el correcto desarrollo de los proyectos en sus distintas fases. Como veremos, proponemos una serie de medidas destinadas a comunicar a los alumnos con anticipación cuáles son las posibles limitaciones con las que se podrán encontrar durante el proceso de ABP. Además hemos hecho uso de diversas herramientas orientadas a la identificación justo a tiempo de posibles conflictos o desajustes del trabajo en equipo. Nuestros resultados muestran la importancia de tomar esta serie de medidas concretas con el fin de desarrollar el proceso de aprendizaje satisfactoriamente.",
+     "keywords": [
+      "ABP",
+      "seguimiento",
+      "factores limitantes"
+     ],
+     "institutions": [
+      "Universidad de Murcia"
+     ],
+     "pages": [
+      11,
+      18
+     ]
     },
     {
      "id": "JENUI_2016_011",
@@ -32944,7 +32972,22 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_011.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "This paper presents an experience of an introductory course on Parallel Programming. The course is dedicated to parallel programming tools and environments, and in particular to the analysis, development and optimization of parallel algorithms. It has a practical orientation and is guided with the use of problems from the Spanish Parallel Programming Contest. The different units are presented in the traditional lecture format, and a practical session accompanies each unit, with problems to work with in the tools or algorithmic paradigms presented in the previous lecture. The students work in the practical sessions on problems and using the system of the contest, which facilitates online and real time validation of their implementations. The practical approach of the course and the continuous evaluation used led to an important increase in the marks.",
+     "abstract": "En este trabajo se presenta una experiencia de un curso de Introducción a la Programación Paralela. El curso está dedicado a herramientas y entornos de programación paralela, y principalmente al análisis, desarrollo y optimización de algoritmos paralelos. Tiene una orientación práctica, para lo que se utilizan problemas del Concurso Español de Programación Paralela. Los diferentes temas del curso se presentan en clases con la estructura tradicional, y para cada tema se organiza una sesión práctica, en la que se trabaja con problemas del concurso con los que se practica con los entornos de paralelismo y los paradigmas algorítmicos tratados en la clase anterior. En las sesiones prácticas los alumnos trabajan con problemas y con el entorno computacional del concurso, lo que facilita el seguimiento y la validación en tiempo real de su trabajo, así como la atención personalizada y el tomar acciones correctoras de la organización de la docencia y las prácticas. De esta forma se realiza una evaluación continua que ha permitido reducir la tasa de abandono e incrementar la tasa de éxito en la asignatura.",
+     "keywords": [
+      "Enseñanza de la programación paralela",
+      "docencia centrada en las prácticas",
+      "aprendizaje basado en problemas",
+      "concurso de programación paralela"
+     ],
+     "institutions": [
+      "Universidad de Murcia"
+     ],
+     "pages": [
+      19,
+      26
+     ]
     },
     {
      "id": "JENUI_2016_012",
@@ -32967,7 +33010,23 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_012.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "The present work proposes a continuous integration environment and the teaching experience implementing it with Java EE in the subjects of a software development speciality inside a Software Engineering Master's Degree. We propose a working environment similar to those found in software development companies that not only brings students closer to industry, but also eases the implementation project-based learning via collaborative software development, given that it tries to solve typical problems, such as low integration frequency, problems to maintain a common code base, equitable distribution of tasks, task interdependencies, etc.",
+     "abstract": "El presente trabajo propone un entorno de trabajo basado en integración continua y describe la experiencia docente de su implementación con herramientas Java EE en las asignaturas de un itinerario de desarrollo de software implantado en un Máster Universitario en Ingeniería Informática. Se propone un entorno lo más cercano posible a la práctica real en las empresas de desarrollo software que no sólo acerca al alumno a la industria, sino que facilita la implementación de la metodología de aprendizaje basado en proyectos software colaborativos, ya que trata de resolver los problemas típicos, como son una baja frecuencia en las integraciones, problemas en el mantenimiento de un código fuente común, reparto de tareas equitativas, interdependencias entre las tareas, etc.",
+     "keywords": [
+      "Integración continua",
+      "Gestión de la configuración de software",
+      "Java EE",
+      "Scrum",
+      "Aprendizaje basado en proyectos"
+     ],
+     "institutions": [
+      "Universidad de Vigo"
+     ],
+     "pages": [
+      27,
+      34
+     ]
     },
     {
      "id": "JENUI_2016_013",
@@ -32990,7 +33049,21 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_013.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "This paper describes how a group of teachers, each one assigned as responsible of a different subject in the master of teachers for the specialty of computer science, decided jointly to implement problem-based learning. The experience was implemented in the 2010- 2011 and 2011-2012 seasons. There are three subjects involved each one has six credits: Computer applications applied to problems of everyday life, Learn to teach computer science, and Practical tools for the development of computer curricula. As a result, we have deﬁned a practical framework for the implementation of the method that has been positively assessed by both the teachers and the students. The main problem had been the lack of students in the following years to establish and formalize our experience.",
+     "abstract": "Este trabajo tiene por objetivo describir cómo un grupo de docentes, cada uno profesor de una asignatura en los estudios del máster en profesorado de Educación Secundaria en la especialidad de informática, nos decidimos a implementar el Aprendizaje Basado en Problemas conjuntamente. La experiencia se desarrolló en los cursos 2010-2011 y 2011-2012. Hay involucradas tres asignaturas de seis créditos: Aplicaciones informáticas a problemas de la vida cotidiana, Aprender a enseñar informática y Herramientas prácticas para el desarrollo del currículo de informática. Como resultado hemos deﬁnido un marco práctico de referencia para la aplicación de esta metodología que ha sido evaluado positivamente tanto por los docentes como por los alumnos, siendo el principal problema la falta de un número mayor de alumnos en años posteriores para hacer más exitosa la experiencia.",
+     "keywords": [
+      "Aprendizaje colaborativo",
+      "formación de formadores",
+      "experiencias docentes coordinadas"
+     ],
+     "institutions": [
+      "Universidad de Almería"
+     ],
+     "pages": [
+      35,
+      42
+     ]
     },
     {
      "id": "JENUI_2016_014",
@@ -33025,7 +33098,22 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_014.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "In this work is presented the teaching experience we have had in the subject ”Intelligent Systems. Applications” using the project-based learning methodology. The projects were developed using the Moway mobile robot. The different steps of the project, the results and the conclusions reached after a two-year experience are described.",
+     "abstract": "En este trabajo se presenta la experiencia docente desarrollada en la asignatura ”Sistemas Inteligentes. Aplicaciones” mediante la metodología de aprendizaje basado en proyectos. Para el desarrollo del proyecto se ha utilizado el robot móvil Moway. Se describen las fases del proyecto, los resultados y las conclusiones obtenidas tras una experiencia de dos años.",
+     "keywords": [
+      "Aprendizaje Basado en Proyectos",
+      "Robot",
+      "Inteligencia Artiﬁcial",
+      "Sistemas Inteligentes"
+     ],
+     "institutions": [
+      "Universidad Pública de Navarra"
+     ],
+     "pages": [
+      43,
+      49
+     ]
     },
     {
      "id": "JENUI_2016_015",
@@ -33056,7 +33144,21 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_015.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Since the introduction of the Master in Computer Engineering in the University of Alicante in 2011, a strategy of continuous improvement has been developed, that culminated in its conversion to a blended learning (bLearning) course in 2015-2016. This conversion is a significant challenge that requires a complete redesign of existing courses combining the best of classroom teaching and online learning. Although the student should always be the center of the learning process, in the case of bLearning courses this is even more important. Proposed bLearning design is based on an instructional model, which is built on a set of basic principles and a number of strategies based on these principles. This general proposal, that is set to serve as a starting point for other similar experiences, has resulted in the practical application in three cases: three subjects with different characteristics. After the implementation, it is necessary to validate the result of the experience. To do this, an opinion poll among students has been done. The results are positive, concluding that the proposed blended learning design is suitable for the specific case, but also provides a practical guide for converting or creating courses in bLearning format.",
+     "abstract": "Desde la implantación del Máster Universitario en Ingeniería Informática de la Universidad de Alicante en 2011, se ha desarrollado una estrategia de mejora continua que ha culminado con su conversión a un formato semipresencial en el curso 2015-2016. Esta conversión supone un importante reto que requiere de un rediseño completo de las asignaturas existentes combinando lo mejor de la docencia presencial y la formación online. Aunque el estudiante debe ser siempre el centro del proceso de aprendizaje, en el caso de titulaciones con formación no presencial esto es incluso más importante. El diseño de la semipresencialidad que se propone se basa en un modelo instruccional, en el que se parte de un conjunto de principios básicos y se propone una serie de estrategias basadas en estos principios. Esta propuesta general, que tiene vocación de servir de punto de partida para otras experiencias similares, se ha concretado con su aplicación en tres supuestos prácticos, correspondientes a tres asignaturas con características dispares. Tras la implantación es necesario validar el resultado de la experiencia. Para ello, se ha realizado una encuesta de opinión entre los estudiantes. Los resultados son positivos, concluyendo que el diseño de la semipresencialidad propuesto se muestra adecuado para el caso concreto estudiado pero también proporciona una guía práctica para la conversión o la creación de títulos en formato semipresencial.",
+     "keywords": [
+      "Diseño",
+      "implantación",
+      "semipresencial"
+     ],
+     "institutions": [
+      "Universidad de Alicante"
+     ],
+     "pages": [
+      53,
+      60
+     ]
     },
     {
      "id": "JENUI_2016_016",
@@ -33075,7 +33177,21 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_016.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Disadvantages of traditional exams have been long time discussed. In particular, exams have been criticized for promoting surface learning. But, if we want to avoid exams, which activities can replace the traditional exam? Some experiences on the elimination of exams have been pointed out, but most of them have been criticized for been implemented with small groups. Our work analyses some strategies and activities oriented to eliminate exams while achieving a deep learn. These activities have been tested in one subject of the Informatics Engineering degree with a small number of students enrolled, but we analyse the scalability of the activities with the aim of maintaining the good educative experience without increasing the teachers’ workload.",
+     "abstract": "Se ha discutido mucho sobre los inconvenientes de los exámenes, siendo criticados en ocasiones por fomentar el aprendizaje superficial. Aunque muchos profesores estemos de acuerdo, nos preguntamos ¿por qué actividades se pueden substituir? Existen experiencias para eliminar el uso de exámenes, pero la mayoría son criticadas por realizarse sobre grupos pequeños con muchas actividades evaluadoras. Este trabajo presenta diversas estrategias y actividades realizadas en una asignatura del grado de Informática para poder eliminar los exámenes manteniendo un buen aprendizaje. La experiencia se ha realizado sobre un grupo pequeño, pero ante la presión de nuestro centro por aumentar la matrícula, se están diseñando las actividades para seguir garantizando una buena experiencia educativa sin incrementar el trabajo del profesor.",
+     "keywords": [
+      "Evaluación y aprendizaje",
+      "trabajo del profesor",
+      "aprendizaje profundo"
+     ],
+     "institutions": [
+      "Universitat Politècnica de Catalunya"
+     ],
+     "pages": [
+      61,
+      68
+     ]
     },
     {
      "id": "JENUI_2016_017",
@@ -33102,7 +33218,21 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_017.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Several papers have been published in JENUI in recent years about the convenience of removing the final examination as a way to promote student’s work along all the course. We are convinced about the appropriateness of the measure, so we have decided to remove the final exam in the subject we teach. Students may pass the course by continuous assessment, but students who failed had a second chance to pass through a final exam. We have found that the possibility to attend this final exam caused some students to desist of working regularly in the last stretch of the course. According to our data, before removing the final exam 51.7% of students passed by continuous assessment, and after the final exam pass rate ascended to 72.8%. When two years ago we decided to remove the final exam, we debated between the fear to stay with 51.7% pass rate by continuous assessment and the hope that the fact of being forced to work throughout the course would compensate, at least in part, the percentage of students who passed thanks to the final exam. Academic results since then exceed our expectations and show that not only the pass rate has improved, but also it looks like students learn better.",
+     "abstract": "Desde hace algún tiempo se publican en JENUI artículos donde se argumenta sobre la conveniencia de eliminar el examen final como forma de fomentar el trabajo del estudiante durante todo el curso. Convencidos de lo apropiado de la medida, los autores de este trabajo hemos decidido eliminar el examen final de la asignatura que compartimos. La asignatura se podía aprobar por evaluación continua, pero los estudiantes que no aprobaban tenían una segunda oportunidad de aprobar mediante un examen final. Hemos constatado que la posibilidad de asistir al examen final hacía que algunos estudiantes desistiesen de trabajar regularmente en el último tramo del curso. Según nuestros datos, antes de eliminar el examen final el 51,7% de los estudiantes aprobaba por evaluación continua y después del examen final el porcentaje de aprobados ha ascendido al 72,8%. Cuando hace dos años decidimos eliminar el examen final, nos debatíamos entre el miedo a quedarnos con el 51,7% de aprobados por evaluación continua y la esperanza de que los resultados de trabajar de forma continua durante todo el curso compensasen, al menos en parte, el porcentaje de estudiantes que aprobaban gracias al examen final. Los resultados académicos obtenidos desde entonces superan nuestras expectativas y muestran que no sólo la tasa de aprobados ha mejorado, sino que parece que los estudiantes aprenden mejor.",
+     "keywords": [
+      "Examen final",
+      "evaluación continua",
+      "evaluación"
+     ],
+     "institutions": [
+      "Universitat Politècnica de Catalunya"
+     ],
+     "pages": [
+      69,
+      76
+     ]
     },
     {
      "id": "JENUI_2016_018",
@@ -33117,7 +33247,21 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_018.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Nowadays, we know that learning takes place more due to what the student does than due to what the teacher does. This involves incorporating active methodologies in teaching and therefore, new ways to occupy class time. The flipped classroom is one of these methodologies, where class time is devoted for students to work on high-level cognitive tasks such as problem solving, case studies or projects, among others, while the lower-level cognitive tasks (reading, listening, watching) are moved out of the classroom. Flipping the classroom is a radical change for students and for teachers, who must leave their comfort zone to achieve a change in the way of learning and teaching. Teachers who want to change to this methodology have doubts and fears. They also need to learn new strategies and tools they can use. This paper explains the flipped classroom methodology and how it contributes to enhance the learning process. A set of guidelines are also established which are key issues that must be kept in mind in order to be successful. Finally, a few other strategies are presented that can help to improve the flipped classroom.",
+     "abstract": "Actualmente se sabe que el aprendizaje se produce gracias a lo que hace el alumno y no tanto a lo que hace el profesor. Esto conlleva la incorporación de metodologías activas en la enseñanza y, con ello, nuevas maneras de ocupar el tiempo del aula. La clase al revés (flipped classroom) es una de estas metodologías. Las sesiones presenciales se dedican a que los estudiantes trabajen en tareas cognitivas de alto nivel —como resolver problemas, analizar casos o desarrollar proyectos, entre otras— mientras que las tareas cognitivas de menor nivel (leer, escuchar, ver) se mueven fuera del aula. Dar la vuelta a la clase supone un cambio radical para estudiantes y profesores, que han de salir de su zona de confort para lograr un cambio en la manera de aprender y de enseñar. Los profesores que se animan a cambiar a esta metodología tienen dudas y miedos, y necesitan aprender nuevas estrategias y herramientas que puedan usar como recursos. En este trabajo se presenta en qué consiste esta metodología y por qué favorece el aprendizaje. Además, se establecen unas pautas a seguir para que la metodología funcione y cómo mejorar su puesta en práctica mediante el uso de otras estrategias adicionales.",
+     "keywords": [
+      "Clase al revés",
+      "flipped classroom",
+      "metodologías activas"
+     ],
+     "institutions": [
+      "Universitat Jaume I"
+     ],
+     "pages": [
+      77,
+      84
+     ]
     },
     {
      "id": "JENUI_2016_019",
@@ -33144,7 +33288,23 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_019.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Student dropout is a problem that affects all universities although it is more significant in Engineering and Architecture. Since we are teachers of the Degree of Informatics at University of Castilla-La Mancha, our interest is to analyse the profile of the student who abandons these studies in order to define actions to reduce the dropout rate. In previous editions of JENUI this problem has been analysed from the point of view of traditional statistics and data mining techniques based on decision trees and multivariate regression; in this work we use learning algorithms for Bayesian networks because these have a rich semantic and are easily interpretable. The conclusions of the study are limited because of the database used but the article reflects the interest of the technique applied and lays the foundations for improving the scope of the investigation in future works related to the extraction of profiles of different types of students.",
+     "abstract": "El abandono de los estudiantes es un problema que afecta a todas las universidades siendo más acusado en las titulaciones de las ramas de Ingeniería y Arquitectura. Como docentes del Grado de Ingeniería Informática de la Universidad de Castilla-La Mancha nuestro interés se centra en analizar el perfil del estudiante que abandona estos estudios, con el fin de definir acciones orientadas a reducir la actual tasa de abandono. En ediciones anteriores de las JENUI se ha analizado esta problemática desde el punto de vista de la estadística tradicional y de la minería de datos, mediante árboles de decisión y regresión multivariante; en este trabajo lo abordamos mediante algoritmos de aprendizaje de redes bayesianas, ya que éstas tienen una semántica muy rica y son fácilmente interpretables. Los resultados del trabajo no son concluyentes debido a las restricciones de la base de datos utilizada, pero la descripción del estudio realizado pone en valor el interés de la técnica empleada y sienta las bases para mejorar el alcance de la investigación en trabajos futuros relacionados con la extracción de perfiles de estudiantes.",
+     "keywords": [
+      "Minería de datos",
+      "perfiles de estudiante",
+      "abandono",
+      "estudios Informática",
+      "redes bayesianas"
+     ],
+     "institutions": [
+      "Universidad de Castilla-La Mancha"
+     ],
+     "pages": [
+      85,
+      92
+     ]
     },
     {
      "id": "JENUI_2016_020",
@@ -33163,7 +33323,25 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_020.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Service-Learning is one of the most effective learning methodologies, where technical and professional skills are developed while the work performed has a direct and real impact on society. When the developed project is framed in a local or international cooperation activity, then students discover a brand new and unknown world. The UPC-ReuTIlitza program is a Service-Learning initiative that mainly consists in repairing and updating computers donated by companies, which will be received by social service entities. Doing so, these computers have a longest life, promoting circular economy and contributing to the students’ acquisition of Sustainability and Social Commitment Skill. From the moment this project started, more than 1600 computers have been donated to 181 different organizations in 28 countries, and more than 3000 students have participated.",
+     "abstract": "El Aprendizaje-Servicio (ApS) ha demostrado ser una de las metodologías de aprendizaje más efectivas al combinar el desarrollo de las competencias técnicas de los estudiantes con su aplicación a un proyecto real y útil para la comunidad. Cuando dicho proyecto se enmarca en una actividad de cooperación, ya sea con una entidad local o en un país del sur, los estudiantes descubren un mundo nuevo y desconocido para la mayoría de ellos. El programa UPC-ReuTIlitza es una forma de canalizar el ApS a través de actividades de cooperación. El programa consiste, fundamentalmente, en poner a punto ordenadores procedentes de donaciones de empresas para ser donados a entidades que tienen fines sociales. Se consigue así dar una nueva vida a ordenadores que de otra forma serían reciclados, en el mejor de los casos, se fomenta la economía circular y se contribuye a la formación de los estudiantes en la competencia “Sostenibilidad y compromiso social”. Desde que el programa comenzó su andadura se han entregado más de 1600 ordenadores a 181 entidades en 28 países, y han participado casi 3000 estudiantes.",
+     "keywords": [
+      "Sostenibilidad",
+      "compromiso social",
+      "cooperación",
+      "economía circular",
+      "reutilización de ordenadores",
+      "aprendizaje-servicio",
+      "programa UPC-ReuTIlitza"
+     ],
+     "institutions": [
+      "Universitat Politècnica de Catalunya"
+     ],
+     "pages": [
+      93,
+      100
+     ]
     },
     {
      "id": "JENUI_2016_021",
@@ -33182,7 +33360,22 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_021.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Ethics and Professional Conduct is one of the crosscurricular skills that all graduates in Computer Engineering must master. This paper describes a teaching activity developed in a course entitled “Social values, Ethics and Computer Profession”, which is mandatory in the second year of the degree and uses debate as a teaching tool to develop this competence while other general and not less important skills are also taught, such as the construction of logical arguments, the justification of decisions, teamwork and efficient oral and written communication. The article explains how this activity was planned and developed along the term and discusses the assessment made by both, the students and teachers involved. Some suggestions for the improvement of this activity are also included. The learning activity was very satisfactory for all participants.",
+     "abstract": "Entre las competencias que todos los egresados de los grados en Ingeniería Informática deben tener se encuentra la ética en el ejercicio de la profesión informática. En este trabajo se presenta una experiencia docente desarrollada en la asignatura de Valores, Ética y Profesión Informática, que se imparte en segundo curso y de carácter obligatorio, que utiliza el debate como un instrumento docente para desarrollar esta competencia al tiempo que se trabajan otras generales, y no menos importantes, como argumentar y justificar lógicamente las opiniones y las decisiones tomadas, trabajar en equipo y la capacidad de comunicarse eficazmente tanto de forma oral como por escrito. En el artículo se describe detalladamente cómo se planificó y desarrolló esta actividad durante el cuatrimestre y se comenta la valoración que alumnos y profesores hicieron de la misma, incidiendo también en aspectos de mejora. La experiencia docente resultó muy satisfactoria para todos.",
+     "keywords": [
+      "Debate",
+      "competencias transversales",
+      "ética y profesión informática",
+      "aprendizaje cooperativo"
+     ],
+     "institutions": [
+      "Universidad de Cantabria"
+     ],
+     "pages": [
+      103,
+      110
+     ]
     },
     {
      "id": "JENUI_2016_022",
@@ -33221,7 +33414,23 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_022.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "This paper presents a guide to help engineers to design and develop sustainable projects. The guide is the culmination of previous studies published over the last seven years in JENUI. The guide has been designed to introduce and evaluate the sustainability of engineering projects in general, but here we present how it can be applied to the final project of an engineering degree. This tool is a guide for students to introduce and estimate the sustainability of their projects, but it also helps teachers to assess them. The guide is based on the Socratic Methodology and consists of a matrix where each cell contains several questions that students must consider during the project development and which they must answer in their project report. A positive or negative mark is assigned to every cell, and the sum of all marks states the project sustainability. However, the result is not as simplistic as a final number, but a descriptive sustainability analysis where all questions are answered and every mark justified. A pilot test with some students has obtained good results, but the first Final Degree Project using the proposed methodology will be read in July 2016.",
+     "abstract": "Este artículo presenta una guía para ayudar a los ingenieros a diseñar y desarrollar proyectos sostenibles. Esta guía es la culminación de siete años de trabajos publicados en JENUI. La guía ha sido diseñada para introducir y evaluar la sostenibilidad de los proyectos de ingeniería en general, pero en este trabajo se presenta su aplicación al Trabajo Final de Grado. Esta herramienta no es simplemente una guía para ayudar a los estudiantes a introducir y estimar la sostenibilidad de sus proyectos, sino que también es útil para ayudar a los profesores a realizar la evaluación. La guía se basa en el método socrático y consiste en una matriz en la que cada celda contiene varias preguntas que los estudiantes deben considerar durante el desarrollo del proyecto, y a las que deben responder en el informe final. A cada celda de la matriz se le otorga una valoración, y la suma de todos los valores refleja la sostenibilidad del proyecto. El resultado no es simplemente un número, ya que el estudiante debe escribir un análisis de sostenibilidad en el que responde a todas las preguntas de la matriz de forma justificada. Se ha realizado una prueba piloto con algunos estudiantes y se han obtenido buenos resultados, pero el primer Trabajo Final de Grado que usará la metodología propuesta se leerá en julio de 2016.",
+     "keywords": [
+      "Sostenibilidad",
+      "Trabajo Final de Grado",
+      "Guía del estudiante",
+      "Matriz de sostenibilidad",
+      "Método Socrático"
+     ],
+     "institutions": [
+      "Universitat Politècnica de Catalunya"
+     ],
+     "pages": [
+      111,
+      118
+     ]
     },
     {
      "id": "JENUI_2016_023",
@@ -33236,7 +33445,23 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_023.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "One of the main novelties of the Degree and Master’s Degree studies is the fact that the learning process is stablished according to some skills the students must reach. Apart from technical issues, these skills include transverse or generic elements, which are common to all the students, regardless the degree under deployment. In this paper, we present a case about how to develop the teamwork transverse skill in a more complete fashion that the way it uses to be worked with a typical subject assignment. In this manner, we propose the students to develop a global class project, but in which each team must focus on a subproject from this project. In this paper we introduce the horizontal, vertical and deep coordination issues that arises from this approach.",
+     "abstract": "Una de las principales novedades de los estudios de Grado y Postgrado es que el aprendizaje se establece en función de unas competencias que los alumnos deben alcanzar. Estas competencias, aparte de aspectos técnicos, incluyen también elementos genéricos o transversales a todos los estudiantes, independientemente de los estudios cursados. En este artículo exponemos un ejemplo sobre cómo trabajar la competencia transversal de trabajo en equipo de manera más completa que como suele hacerse mediante el clásico trabajo de asignatura. De esta forma, proponemos que los alumnos desarrollen un proyecto común, en el que cada equipo se debe centrar en una parte (o subproyecto) de este proyecto. En el artículo se presentan las diversas coordinaciones horizontales, verticales y en profundidad que surgen con este planteamiento.",
+     "keywords": [
+      "Competencias transversales",
+      "trabajo en grupo",
+      "trabajo en equipo",
+      "roles",
+      "JPEG"
+     ],
+     "institutions": [
+      "Universitat Politècnica de València"
+     ],
+     "pages": [
+      119,
+      126
+     ]
     },
     {
      "id": "JENUI_2016_024",
@@ -33271,7 +33496,23 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_024.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "This paper describes the implementation of an agreement. This project aims to strengthen the employability skills of our students enrolled in the Computer Science Engineering Degree by bringing them to companies through an approach oriented towards the specific needs of the companies. It also describes the process and results after the two first editions (2014 and 2015) and the different tasks performed for reaching agreements, selecting and preparing students, teachers and companies, as well as the acceptance level by the different roles involved.",
+     "abstract": "Este artículo describe la implantación real de un convenio llamado convenio FORTE, que persigue el fortalecimiento de las competencias de empleabilidad de los graduados en Ingeniería Informática. El objetivo del convenio es acercar los graduados a las empresas mediante un enfoque orientado a las necesidades específicas de las compañías participantes. El artículo describe los resultados y pasos seguidos durante dos convocatorias (2014 y 2015) y cómo se han ido llevando las diferentes tareas, acuerdos, selección y preparación tanto de alumnos, profesores y empresas para la realización de los convenios FORTE y cuál ha sido la aceptación por parte de todos los implicados.",
+     "keywords": [
+      "Fortalecimiento",
+      "Competencias de Empleabilidad",
+      "Prácticas en Empresas",
+      "Inserción y Perfil laboral",
+      "TFG"
+     ],
+     "institutions": [
+      "Universidad de Castilla-La Mancha"
+     ],
+     "pages": [
+      127,
+      134
+     ]
     },
     {
      "id": "JENUI_2016_025",
@@ -33306,7 +33547,26 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_025.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "In this work we analyze the experience of the subject Introduction to Computer Science at the Public University of Navarra (UPNa). This subject is compulsory and common to the eight engineering degrees offered at the UPNa. Students from diferent degrees can share the same class group. In all the eight degrees the subject is programmed at the ﬁrst semester of the ﬁrst year, but students can also study it during the second semester if they failed it in the ﬁrst semester. Besides, the subject is taught in three different languages: Spanish, Basque and English. Due to the magnitude of the subject, in this work we analyze the coordination mechanisms we use to avoid biased teaching and evaluation methods. We also study the results obtained during the ﬁve years that the subject has been offered, focusing on performance, success and evaluation rates depending on the degree and the language used, as well as the reasons for the differences found.",
+     "abstract": "En este trabajo analizamos la experiencia de la asignatura Informática en la Universidad Pública de Navarra (UPNa). Esta asignatura es obligatoria y común para los ocho grados en ingeniería que se imparten en la UPNa. Los alumnos de los diferentes grados pueden compartir grupo. En todos los grados, la asignatura está programada en el primer semestre del primer curso, aunque existe la posibilidad de cursarla también en el segundo semestre en caso de no haber superado la asignatura. Además, la asignatura se imparte en tres idiomas: castellano, euskera e inglés. Dada la envergadura de la asignatura, en este trabajo analizamos los mecanismos de coordinación que utilizamos para que, tanto la docencia como la evaluación de los diferentes grupos, sea lo más ecuánime posible. También estudiamos las estadísticas de los resultados obtenidos en los cinco cursos que se ha impartido la asignatura, centrándonos en las tasas de rendimiento, éxito y evaluación por grados y por idiomas, así como en las causas que pueden originar las diferencias encontradas.",
+     "keywords": [
+      "Experiencias",
+      "Coordinación docente",
+      "Transversalidad",
+      "Evaluación de resultados",
+      "Asignatura multilingüe",
+      "Informática básica"
+     ],
+     "institutions": [
+      "Universidad Pública de Navarra",
+      "Institute of Smart Cities",
+      "Universidad Publica de Navarra"
+     ],
+     "pages": [
+      137,
+      144
+     ]
     },
     {
      "id": "JENUI_2016_026",
@@ -33325,7 +33585,23 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_026.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "A survey conducted a few years ago concluded that higher education teachers should have the following skills: interpersonal, methodological, communicative, planning and management, teamwork and innovation. In this work we raise the following research question: Do computer science teachers perceive those skills in the same way as other teachers do? And, do they perceive them differently from the remaining engineering teachers? Our goal is to find those competences that are worst perceived, in order to state improvements in the teachers training program. The results we present herein come from a survey which was sent to the overall 15.209 teachers from public universities of our community, having received a total of 2.347 valid answers.",
+     "abstract": "Un estudio realizado hace unos años concluía que los profesores universitarios deberían poseer seis competencias: interpersonal, metodológica, comunicativa, de planificación y gestión de la docencia, trabajo en equipo e innovación. Los autores de este trabajo nos preguntamos: ¿Perciben los profesores de informática las competencias de manera distinta que el resto de los profesores? ¿Y que los profesores del resto de las ingenierías? Nuestro objetivo es encontrar las competencias peor valoradas para poder plantear mejoras en la formación del profesorado. Los resultados presentados provienen de una encuesta que se envió a la totalidad de los 15.209 profesores de las universidades públicas de nuestra comunidad, habiendo recibido un total de 2.347 respuestas válidas.",
+     "keywords": [
+      "Competencias del profesorado",
+      "formación para la profesión",
+      "creencias del profesorado",
+      "investigación educativa"
+     ],
+     "institutions": [
+      "Institut de Ciències de l’Educació",
+      "Universitat Politècnica de Catalunya"
+     ],
+     "pages": [
+      145,
+      152
+     ]
     },
     {
      "id": "JENUI_2016_027",
@@ -33356,7 +33632,23 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_027.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "This paper analyzes quantitatively the different measures taken in the continuous assessment of the CS1 course at the Facultat d’Informàtica de Barcelona of the Universitat Politècnica de Catalunya since 2010, when the new degree in Informatics Engineering began. The effect of those measures on the marks obtained by the students is analyzed with respect to the increment of the course load for the faculty members. These two values are compared along time through a classical marginal cost-beneﬁt approach. Using tools commonly accepted in the social sciences, this study is complemented with a preliminary analysis of inequality. Both approaches aim at introducing new techniques for an objective analysis on the impact of teaching measures. *Trabajo parcialmente ﬁnanciado por la mención de la Generalitat de Catalunya a ALBCOM como grupo de investigación consolidado (ref. SGR 2014:1034), por los fondos FEDER de la Unión Europea, y por los proyectos TIN2013-46181-C2-1-R y TIN2012- 37930-C02-02 del Ministerio de Economía y Competitividad.",
+     "abstract": "Este trabajo analiza cuantitativamente las diferentes medidas adoptadas en la evaluación contínua del curso de Programación-1 de la Facultat d’Informàtica de Barcelona de la Universitat Politècnica de Catalunya desde 2010, año en que comienza la impartición del nuevo grado en Ingeniería Informática. Se analiza el efecto de dichas medidas sobre las categorías de caliﬁcaciones obtenidas por los estudiantes en relación al incremento de carga docente del profesorado. El estudio de la evolución de estos dos valores a lo largo del tiempo usa una aproximación de coste-beneﬁcio marginal, clásica en ámbitos de economía. Usando herramientas provenientes de las ciencias sociales, este estudio se complementa con un análisis preliminar de desigualdad. Ambos enfoques pretenden introducir nuevas técnicas para el análisis objetivo del impacto de medidas docentes.",
+     "keywords": [
+      "Programación-1",
+      "evaluación continua",
+      "productividad",
+      "desigualdad",
+      "coeﬁciente de Gini"
+     ],
+     "institutions": [
+      "Universitat Politècnica de Catalunya"
+     ],
+     "pages": [
+      153,
+      160
+     ]
     },
     {
      "id": "JENUI_2016_028",
@@ -33383,7 +33675,22 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_028.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "The phenomenon of globalization has, in recent years, forced companies to change their business model. Software development companies are no exception, and have attempted to join the global market so as to be able to hire labor in other countries in an attempt to reduce costs, increase productivity and gain competitive advantages. This is known as Global Software Development (GSD). Those companies that wish to carry out this practice require developers who possess the knowledge and skills required to solve problems that arise as a result of geographical, temporal and cultural distance. Traditional methods for teaching students or employees how to work in GSD environments are usually expensive, and require much effort. Serious games could, therefore, play a key role in this process, as they are educational games that allow the acquisition of knowledge and skills at a low cost. This paper presents a serious game with which some of the competencies needed in GSD can be acquired. The game simulates scenarios that usually occur in the overall development of a software project, thus enabling the user to become aware of the problems concerning GSD and gain some experience in solving these problems.",
+     "abstract": "En los últimos años, las empresas se han visto obligadas a cambiar su modelo de negocio debido al fenómeno de la globalización. Las empresas de desarrollo de software no son una excepción e intentan unirse al mercado global con el fin de poder contratar mano de obra en otros países, buscando reducir los costes, aumentar la productividad y así obtener ventajas competitivas. Esto es lo que se conoce como Desarrollo Global del Software (DGS o GSD, por sus siglas en inglés: Global Software Development). Para realizar esta práctica las empresas requieren desarrolladores que posean conocimientos y habilidades para solventar los problemas que surgen a causa de la distancia geográfica, temporal y cultural. Los métodos tradicionales para enseñar a los estudiantes o empleados como trabajar en entornos DGS suelen ser costosos, además de requerir un gran esfuerzo. Es aquí donde los juegos serios pueden jugar un papel importante, ya que se trata de juegos educativos que permiten adquirir conocimientos y habilidades con un bajo coste. En este artículo se describe un juego serio con el cual se puedan adquirir algunas de las competencias necesarias en el DGS. El juego simula escenarios que suelen presentarse durante el desarrollo global de un proyecto software, de manera que el usuario pueda tomar conciencia de los problemas referentes al DGS y adquirir una cierta experiencia a la hora de solventar estos problemas.",
+     "keywords": [
+      "Juego serio",
+      "serious game",
+      "desarrollo global del software"
+     ],
+     "institutions": [
+      "Universidad de Castilla-La Mancha",
+      "Universidad de Sonora"
+     ],
+     "pages": [
+      161,
+      167
+     ]
     },
     {
      "id": "JENUI_2016_029",
@@ -33410,7 +33717,13 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_029.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "The courses offered by the new university degrees that have resulted from the implementation of the European Higher Education Area (EHEA) are like isolated entities. Coordination between courses, if there is any, is limited to avoiding overlapping of contents. However, there are some interesting proposals for coordination between courses in order to work towards a common project. As a result, students do not perceive the courses as independent entities and the outcome of their work is to evaluate the acquisition of both speciﬁc and general skills. One of the main keys to the success of these proposals is to choose complementary courses and propose a suitable, common project to be carried out in conjunction with the other courses. In this paper we present an educational experience in which the courses are not chosen for their complementarity and then the proposed project is carried out. The link in our case deﬁnes an objective, and the courses that we have considered would be best suited to lead the students toward this objective are then chosen. This goal consists of the planning and development of a business idea that will later become a computer project that after planning can be implemented. To achieve this we have selected three courses in the Computer Engineering Degree at the Universitat Jaume I: Entrepreneurship, in which a Business Plan is developed; Agile Methods, in which the Scrum Manager Methodology is applied for planning and controlling the project emerged from the mentioned plan; and Workshop on Software Engineering, in which the resulting web application is implemented and tested. Furthermore, we believe that one of the keys to the success of the experience is to have other actors involved in the coordination process, such as the companies and the Science, Technology and Business Park at the Universitat Jaume I, thus applying the Triple Helix Model in an educational context.",
+     "abstract": "Las asignaturas de los nuevos grados universitarios surgidos de la implantación del Espacio Europeo de Educación Superior (EEES) funcionan en la mayoría de casos como islas de conocimiento. La coordinación entre asignaturas, si existe, se limita a evitar el solapamiento de contenidos. A pesar de ello, existen interesantes propuestas de coordinación entre asignaturas en las que se suele trabajar sobre un proyecto común. Como consecuencia, el alumnado no percibe las asignaturas como entes independientes y el resultado de su trabajo sirve para evaluar la adquisición de competencias tanto especíﬁcas como genéricas. Una de las principales claves del éxito de estas propuestas es elegir asignaturas claramente complementarias y proponer un proyecto adecuado a realizar en común. En este trabajo presentamos una experiencia docente en la que las asignaturas no se eligen tanto por su complementariedad y después se propone un proyecto, sino que el nexo de unión en nuestro caso lo deﬁne un objetivo y a partir del mismo se eligen las asignaturas que hemos creído más adecuadas para guiar al alumno hacia él. Este objetivo consiste en el planteamiento y desarrollo de una idea de negocio que luego se convertirá en un proyecto informático que tras su planiﬁcación pueda ser implementado. Para conseguirlo se han elegido tres asignaturas del Grado en Ingeniería Informática de la Universitat Jaume I: Iniciativa Empresarial, en la cual se plantea un plan de negocio; Métodos Ágiles, en la cual se aplica la metodología Scrum Manager en la planiﬁcación y seguimiento del proyecto surgido de dicho plan; y Taller de Ingeniería del Software, en la cual se implementa y prueba la aplicación web resultante. Además creemos que una de las claves del éxito de la experiencia es el haber implicado a otros actores dentro del proceso de coordinación, tales como las empresas y el Parque Cientíﬁco, Tecnológico y Empresarial de la Universitat Jaume I. Aplicando así el Modelo de la Triple Hélice en un contexto educativo.",
+     "pages": [
+      169,
+      176
+     ]
     },
     {
      "id": "JENUI_2016_030",
@@ -33425,7 +33738,21 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_030.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "This work is a thinking about the process of shifting a traditional classroom course into a MOOC (Massive Open Online Course). We analyze the new demands of students, the differences in terms of the necessary resources and the adaptation effort required to the teacher. We will use a metaphor comparing the teacher with the theater actor, as opposed to the demand for the filmmaker or TV director with very different skills. Similarly, an adaptation of the teaching role is required to spread education in new environments as provided by MOOCs. Therefore, the change means new possibilities for the viewer, but also entails a knowledge of the new medium, adapting the content to be transmitted and the adoption of new techniques of interpretation. Taking these three levels of change is not easy, so that the issues that we must work to prevent the failure of traditional teaching environments applied into new MOOCs are analyzed.",
+     "abstract": "Este trabajo es una reflexión sobre el proceso de transformación del curso tradicional presencial a un MOOC (Massive Open Online Course - Curso en línea, masivo y abierto). Se analizan las nuevas demandas del alumnado, las diferencias en función de los medios necesarios y el esfuerzo de adaptación que ello requiere por parte del profesor. Se utiliza como símil la comparación del profesor con un actor teatral, y la exigencia de nuevas técnicas interpretativas para actuar en otros medios, como el cine o la TV. Del mismo modo, se requiere una adaptación del papel docente para difundir la educación en nuevos entornos, como los que proporcionan los MOOCs. Por tanto, el cambio de medio abre nuevas expectativas al espectador, pero lleva también consigo el conocimiento de esos medios, la adaptación del contenido a transmitir y la adopción de nuevas técnicas interpretativas de los actores. Asumir estos tres niveles de cambio no es sencillo, por lo que se analizan los aspectos que debemos trabajar para evitar el fracaso del docente tradicional en entornos de tipo MOOC.",
+     "keywords": [
+      "MOOCs",
+      "cambio de clase presencial a online",
+      "vídeos docentes"
+     ],
+     "institutions": [
+      "Universidad de Extremadura"
+     ],
+     "pages": [
+      177,
+      184
+     ]
     },
     {
      "id": "JENUI_2016_031",
@@ -33448,7 +33775,22 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_031.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Detection of plagiarism in students’ homework is a problem that already existed when they were submited in paper form. In recent years, it has increased due to the large amount of information available on the Internet, to the ease of use of search engines to ﬁnd information, and to the electronic submission (cyberplagiarism). There are even Internet platforms that prepare and offer free homework to be downloaded. This article proposes several strategies to implement a program for personal use to detect one of the currently most widespread types of plagiarism as is copying and pasting fragments of texts from the Internet. These proposals are targeted to detect plagiarism in papers of different type, including reports, slides and web pages. This system returns an matching index for each delivery, thus teachers can clearly identify copies and focus efforts on reviewing only original works.",
+     "abstract": "La detección de plagios en los trabajos entregados por los alumnos es un problema que ha existido tradicionalmente cuando se entregaban en formato papel pero que en los últimos años se ha incrementado debido a la gran cantidad de información que existe en Internet, a la facilidad para encontrarla usando buscadores y a la entrega electrónica de los trabajos o actividades (ciberplagio). Incluso existen plataformas en Internet que estructuran y ofrecen gratuitamente los trabajos para que se puedan descargar. En este artículo se proponen varias estrategias orientadas a implementar un programa para uso personal que detecte uno de los tipos de plagio más extendidos actualmente como es copiar y pegar fragmentos de textos de Internet. Estas propuestas se estudian para la detección de plagio en trabajos de diferente índole, incluyendo memorias, diapositivas y páginas web. El sistema devuelve un índice de coincidencia por entrega, de esta forma el profesor puede identiﬁcar claramente las copias y centrar su esfuerzos en revisar solamente el contenido de las tareas originales.",
+     "keywords": [
+      "Detección de plagio",
+      "memorias",
+      "diapositivas",
+      "páginas web"
+     ],
+     "institutions": [
+      "Universidad de Alicante"
+     ],
+     "pages": [
+      187,
+      194
+     ]
     },
     {
      "id": "JENUI_2016_032",
@@ -33467,7 +33809,23 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_032.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Teachers usually create educational resources in order to help students in their learning process. In this experience, we propose students’ involvement in the tasks of creating their learning objects and evaluating the objects shared by their classmates. This evaluation provides a set of quality indicators that will be used for students to improve the original version of their objects. Collaborative techniques and a service-oriented system, called M-eRoDes, have been combined to achieve the previous objectives. From the point of view of the results, this experience attempts to increase student’s motivation and the interest in their own learning process, to improve the understanding of the subject’s contents, and to develop different cross curricula skills of the Degree of a Computer Engineering. Moreover, the technologies used in the development of the software tool should contribute to increase computer science students’ motivation and allow the dissemination of the new learning objects.",
+     "abstract": "Habitualmente los profesores elaboramos el material docente que guía y ayuda a nuestros estudiantes en su proceso de aprendizaje. En esta experiencia docente proponemos que sean los estudiantes quienes elaboren sus propios objetos de aprendizaje, dispongan de indicadores acerca de la calidad y utilidad de estos objetos, y participen en la evaluación de los compartidos por otros compañeros. Estos objetivos se consiguen gracias al uso combinado de técnicas de aprendizaje colaborativo e intergrupal y un sistema software, llamado M-eRoDes, que asiste a los estudiantes en la realización de las distintas tareas. Desde una perspectiva de resultados, esta experiencia pretende que los estudiantes se involucren directamente en su propio proceso de aprendizaje, asimilen mejor los contenidos especíﬁcos de la asignatura y potencien competencias transversales claves para su formación. Además, las tecnologías usadas deberían aumentar la motivación de los estudiantes de informática y facilitar la divulgación de los objetos de aprendizaje elaborados.",
+     "keywords": [
+      "Aprendizaje colaborativo",
+      "evaluación formativa",
+      "metodologías activas",
+      "objetos de aprendizaje",
+      "tecnologías semánticas"
+     ],
+     "institutions": [
+      "Universidad de Zaragoza"
+     ],
+     "pages": [
+      195,
+      202
+     ]
     },
     {
      "id": "JENUI_2016_033",
@@ -33494,7 +33852,22 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_033.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "An alternative or complement to classic assessment methodologies is the use of self-grading or selfassessment, which is a process where the own student judges and evaluates his/her achievements with regards to particular tasks or activities. However, it is necessary to evaluate the reliability of the process before considering it in a learning program, and to compare it with traditional methods that teachers apply at the moment. According to this idea, this work proposes a methodology based on data-mining and self-assessment with the aim of validating the mark that students propose. Our objective is to predict whether the teacher might or might not accept these marks. Our empirical experience on 53 university students suggests that it is needed 1) a distinction between the type of errors of the possible built classiﬁer, given that it is usually preferable not to accept the mark proposed by a student that can get it, than to accept the mark proposed by a student that can not get it; 2) an inspection on particular cases where students might deceive the system; and 3) to consider student performance measures along the course, by which predictions have shown to be strongly determined.",
+     "abstract": "Una posible alternativa o complemento a las técnicas clásicas de evaluación es la utilización de técnicas de autoevaluación (self-grading o self-assessment) que es un proceso en el que es el propio estudiante el que juzga los logros conseguidos respecto a una tarea o actividad determinada. Sin embargo, antes de poder incluirla en un programa educativo, es necesario evaluar la ﬁabilidad del proceso y compararlo con los métodos tradicionales que actualmente utiliza el profesorado. Siguiendo esta idea, el presente trabajo propone una metodología basada en la minería de datos y la autoevaluación con el ﬁn de validar la auto-caliﬁcación de los estudiantes. Nuestro objetivo es predecir si el instructor podría aceptar o no las caliﬁcaciones propuestas por los estudiantes en un curso. Nuestra experiencia empírica sobre 53 estudiantes universitarios de informática sugiere que son necesarios 1) una distinción en el tipo de errores que puede cometer el clasiﬁcador, pues no es lo mismo no aceptar la nota propuesta de un estudiante que realmente puede sacar dicha nota, que aceptar la de otro que no estaría capacitado para obtenerla; 2) una vigilancia sobre dichos errores; y 3) considerar medidas de rendimiento del estudiante durante el curso, sobre las cuales las predicciones parecen tener una gran dependencia.",
+     "keywords": [
+      "Autoevaluación",
+      "auto-caliﬁcación",
+      "clasiﬁcación sensible al coste",
+      "discretización de atributos"
+     ],
+     "institutions": [
+      "Universidad de Córdoba"
+     ],
+     "pages": [
+      203,
+      210
+     ]
     },
     {
      "id": "JENUI_2016_034",
@@ -33517,7 +33890,23 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_034.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "In this work, an innovative teaching experience of basic concepts on programming is presented, which includes the use of a digital educative material with Augmented Reality (AR) activities for Computer Science first year students. Augmented Reality comprises the technology that is able to support the perception and interaction with the real world, giving the user a real scenario, augmented with additional information generated by a computer. Firstly, the phases that have been carried out to develop the experience are described, that is: planning, development and evaluation; these phases include the working sessions with students and educators. Then, the design of the digital material used in the experience is briefly discussed, and finally, the first results obtained with the evaluation are detailed. It is shown, from the first evaluations, that Augmented Reality has motivated students and professors to deal with the selected subject, and there are signs of improvement in the comprehension of control structures that are tackled as part of the digital material.",
+     "abstract": "En este trabajo se presenta una experiencia innovadora realizada para la enseñanza de conceptos básicos de programación utilizando un material educativo que incluye actividades de Realidad Aumentada (RA), con alumnos de primer año de las carreras de Informática. La Realidad Aumentada comprende aquella tecnología capaz de complementar la percepción e interacción con el mundo real, brindando al usuario un escenario real, aumentado con información adicional generada por una computadora. En primer lugar, se describen las etapas realizadas para llevar adelante la experiencia, esto es: la planificación, el desarrollo y la evaluación, que incluyen las sesiones de trabajo con los alumnos y docentes. Luego se explica brevemente el diseño del material educativo desarrollado y utilizado en el marco de la experiencia, y finalmente se presentan los primeros resultados obtenidos en la evaluación. A partir de las primeras evaluaciones realizadas se observa que la Realidad Aumentada ha logrado la motivación de los alumnos y docentes para el tratamiento del tema seleccionado, y se vislumbra una mejora en la comprensión de las estructuras de control que se abordan como parte del material desarrollado.",
+     "keywords": [
+      "Realidad Aumentada",
+      "enseñanza de programación",
+      "material educativo digital",
+      "mejora de la motivación"
+     ],
+     "institutions": [
+      "Instituto de Investigación en Informática LIDI",
+      "Universidad Nacional de La Plata"
+     ],
+     "pages": [
+      213,
+      220
+     ]
     },
     {
      "id": "JENUI_2016_035",
@@ -33540,7 +33929,22 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_035.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "During season 2014-2015, an interesting experience of Flipped-Teaching methodology was applied in all subjects of second grade of Computer Engineering Degree at Universitat Politècnica de València. *Este trabajo ha sido parcialmente financiado por la Escola Tècnica Superior d’Enginyeria Informàtica de la Universitat Politècnica de València The Flipped-Teaching methodology inverts the traditional model of teaching, so now students can take an initial contact with each unit through a series of videos and readings, whereas classroom sessions are mainly focused on resolving exercises, solving doubts, and discussing those aspects that require clarification. In this work, we present the scheduling and methods used, as well as the evaluation of the experience in the subject \"Concurrency and Distributed Systems\" of Computer Engineering Degree. The Flipped-Teaching methodology has helped us to increase student motivation and involvement as well as to improve student self-learning process. All this has been clearly shown in student active participation in class and in the good results of their exams.",
+     "abstract": "En el Grado de Ingeniería Informática de la Universitat Politècnica de València se llevó a cabo durante el curso 2014-15 una experiencia piloto de aplicación de la metodología Flipped-Teaching en todas las asignaturas obligatorias de segundo curso del grado. La metodología Flipped-Teaching (o clase inversa) consiste en invertir el modelo tradicional de docencia, de modo que la lección magistral habitual de aula se sustituye por un conjunto de materiales en línea (vídeos, lecturas, etc.) que el alumno debe revisar previa a su asistencia a clase. Por su parte, las sesiones de aula se transforman en sesiones fundamentalmente prácticas, con actividades individuales o en grupo, pensadas principalmente para la resolución de ejercicios y problemas, la aclaración de dudas y la discusión sobre aspectos relevantes. En este trabajo se presenta la organización de la docencia, los métodos utilizados, así como la evaluación de la experiencia y los resultados obtenidos para una de las asignaturas del Grado de Ingeniería Informática en las que se aplicó esta metodología, en concreto \"Concurrencia y Sistemas Distribuidos\". La metodología Flipped-Teaching nos ha permitido aumentar la motivación y participación de los estudiantes así como mejorar su proceso de autoaprendizaje. La motivación de los alumnos ha sido enorme, reflejándose claramente tanto en su participación activa en la clase como por los buenos resultados de evaluación obtenidos.",
+     "keywords": [
+      "flipped teaching",
+      "docencia inversa",
+      "motivación",
+      "aprendizaje activo"
+     ],
+     "institutions": [
+      "Universitat Politècnica de València"
+     ],
+     "pages": [
+      221,
+      228
+     ]
     },
     {
      "id": "JENUI_2016_036",
@@ -33567,7 +33971,16 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_036.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "In academical subjects whose grading involves a number of deliverable projects or exercises, students usually ﬂood the lecturers mailboxes with messages that request an appointment for a tutorial session, ask for an feedback on their exercise, or expose some questions and concerns about either their exercise or the subject in general, amongst other reasons. We have noticed that the majority of those messages have an informal tone, and that their composition does not display the critical thinking skills that a professional should internalise and apply, such as analysis and synthesis. As an example, in messages that formulate a question, the authors do not always suggest a list of alternative solutions for that question, and they rarely analyse the pros and cons of each possible solution. In that scenario, the lecturer has to choose between answering the questions, incidentally providing the solution for the evaluable exercise, or answering with a number of questions for the students, that allows them to ﬁnd and evaluate their own alternative solutions. The second choice is better from a didactic perspective, but it signiﬁcantly slows down the interaction between lecturer and student, which accelerates the saturation of the lecturer’s mailbox. In this paper, we describe a teaching experience that is based on composing a document with certain instructions that the students must follow when asking for a lecturer’s feedback. These instructions include using a formal and professional language, clearly describing the context of the question, proposing several alternative solutions for the question, analysing the pros and cons of each alternative solution, and ﬁnally, taking an informed decision based on the former analysis. We have noticed that publishing these instructions has brought clear beneﬁts both for the students, who increase their autonomy, and for the lecturers, who experience a reduction on their workload, avoiding the saturation of their mailboxes.",
+     "abstract": "En asignaturas en las que hay proyectos o entregables evaluables, los estudiantes suelen saturar los buzones de correo de los profesores con mensajes para solicitar una tutoría presencial, o una validación de su entregable, o para exponer dudas sobre el mismo, entre otros motivos. Nosotros hemos observado además que gran parte de esos mensajes se redactan de una manera informal y sin la capacidad de análisis y síntesis que se espera de un profesional. Por ejemplo, los mensajes que exponen dudas no siempre plantean alternativas de solución y en muy pocos casos se incluye un análisis de pros y contras. En estas situaciones, el docente debe decidir entre resolver las dudas, proporcionando una solución al entregable, o responder al estudiante con cuestiones a analizar que le incentiven a proponer alternativas y valorarlas. Esta segunda opción puede ser muy didáctica, pero ralentiza considerablemente la interacción entre ambos e incrementa la saturación del correo. En este artículo presentamos una experiencia docente que se basa en elaborar un documento con ciertas instrucciones que los estudiantes deben seguir para solicitar orientación por parte de los profesores. Las instrucciones incluyen el uso de un lenguaje formal y profesional, la descripción del contexto y del problema a resolver de forma clara y precisa, la propuesta de varias alternativas de solución con un análisis de pros y contras para cada una de ellas y, ﬁnalmente, la toma de decisión en base al análisis previo. Hemos comprobado que publicar estas instrucciones reporta beneﬁcios tanto para los estudiantes, que adquieren una mayor autonomía de cara a su futuro profesional como para los profesores, que ven reducida su carga de trabajo docente y una menor saturación en sus buzones de correo.",
+     "institutions": [
+      "Universidad de Sevilla"
+     ],
+     "pages": [
+      229,
+      236
+     ]
     },
     {
      "id": "JENUI_2016_037",
@@ -33590,7 +34003,21 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_037.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "In this paper we present our experience in teaching the subject “Fundamentals of Computers” at Granada University (Spain) using the methodology Flipped Classroom. Our goal is to improve our students’ academic outcomes. We describe the main features of the Flipped Classroom, showing the methodology and tools used, as well as the conclusions drawn from academic results and the surveys of our students.",
+     "abstract": "En este trabajo presentamos nuestra experiencia en la impartición de la asignatura Fundamentos de Informática de la Universidad de Granada utilizando la metodología de Clase Invertida (Flipped Classroom), realizada con el objetivo de mejorar los resultados académicos de nuestros alumnos. Describimos las características más destacadas de la enseñanza invertida, la metodología docente y las herramientas utilizadas, así como las conclusiones obtenidas de los resultados académicos y de la evaluación de encuestas a los alumnos.",
+     "keywords": [
+      "Clase invertida",
+      "Enseñanza semipresencial",
+      "Docencia aprendida"
+     ],
+     "institutions": [
+      "Universidad de Granada"
+     ],
+     "pages": [
+      237,
+      244
+     ]
     },
     {
      "id": "JENUI_2016_038",
@@ -33637,7 +34064,21 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_038.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Learning programming is a complex task that requires the development of various skills. Students who are new to programming encounter serious difﬁculties in learning the subject. Nowadays degrees in the new study system have introduced subjects related to information technology, where students make their ﬁrst contact with programming. In this paper we present the work done to develop a methodology for teaching programming based on the use of active methodologies and gamiﬁcation, to encourage student participation and increase motivation. We discuss the implementation of this methodology in an introductory course to programming in the Degree in Computer Science and present some results.",
+     "abstract": "Aprender a programar es una tarea compleja que requiere del desarrollo de diversas habilidades. Los estudiantes que se inician en la programación se encuentran con serias diﬁcultadas en el aprendizaje de esta materia. Actualmente en los nuevos Grados se han introducido asignaturas relacionadas con las tecnologías de la información, en donde se realiza un primer contacto con la programación. En esta comunicación presentamos el trabajo realizado para el desarrollo de una metodología docente para la enseñanza de programación, basada en el uso de metodologías activas y el empleo de gamiﬁcación para incentivar la participación del alumnado y aumentar su motivación. Comentamos la implantación de esta metodología en un curso de iniciación a la programación del Grado en Ingeniería Informática y exponemos los resultados obtenidos.",
+     "keywords": [
+      "Programación",
+      "Metodologías Activas",
+      "Gamiﬁcación"
+     ],
+     "institutions": [
+      "Universidad de Granada"
+     ],
+     "pages": [
+      245,
+      252
+     ]
     },
     {
      "id": "JENUI_2016_039",
@@ -33711,7 +34152,25 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_040.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "One of the goals of educational research during the last decades has been the search for more effective methods of learning than the traditional master classes. Teaching based on active learning has been pointed out by numerous papers as an alternative teaching method. This strategy has been proved to be effective by using audience response systems that allow the design of active participation processes in the classroom with little effort and at a minimal implementation cost, since most students carry some type of mobile device (smartphones, tablets, laptops, etc.). While these tools might become a source of distraction, it is clear that they also offer a major improvement in the teaching-learning process due to the wide range of opportunities for innovation that they bring, such as the introduction of gamification activities that aim at increasing the motivation, interest and curiosity of the student. This paper explores and analyzes some of these audience response systems within an educational environment. Several activities developed throughout different subjects, degrees and universities are described in order to get a first contact with two of these tools: Kahoot and Socrative. From the results obtained by means of student satisfaction surveys and the teachers' experiences, we propose a set of good practice guidelines regarding the use of audience response systems in the classroom.",
+     "abstract": "Uno de los objetivos de la investigación educativa en las últimas décadas ha sido la búsqueda de métodos de aprendizaje más efectivos a la tradicional clase magistral. De hecho, numerosas publicaciones señalan como alternativa la enseñanza basada en el aprendizaje activo por parte del alumnado. Existen evidencias de su eficacia a través del empleo de herramientas de respuesta de audiencia (HRA) que permiten introducir procesos de participación activa en el aula de manera sencilla y con un coste de implementación mínimo, dado que muchos alumnos acuden a las clases con algún tipo de dispositivo móvil (teléfonos inteligentes, tabletas, portátiles, etc.). Si bien estas herramientas pueden convertirse en un motivo de distracción, es indiscutible la mejora en el proceso de enseñanza-aprendizaje debido a que se abre una amplia gama de posibilidades para la innovación en el aula pudiéndose introducir mecánicas de juego o gamificación que aumentan la motivación y la participación del alumno, incentivando su interés y curiosidad. El presente trabajo explora y analiza algunas HRA dentro del ámbito educativo. Así mismo, se describen las actividades realizadas en diferentes asignaturas, titulaciones y universidades para tener un primer contacto con dos de estas herramientas: Kahoot y Socrative. A partir de los resultados de las encuestas de satisfacción de los estudiantes y de la experiencia de los profesores se propone un manual de buenas prácticas para el uso de HRA en el aula.",
+     "keywords": [
+      "Herramientas de respuesta de audiencia",
+      "Dispositivos móviles",
+      "Motivación",
+      "Participación",
+      "Aprendizaje"
+     ],
+     "institutions": [
+      "Universidad de Valencia",
+      "Universidad Católica de Valencia",
+      "Universitat Jaume I"
+     ],
+     "pages": [
+      261,
+      268
+     ]
     },
     {
      "id": "JENUI_2016_041",
@@ -33726,7 +34185,21 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_041.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "The high drop-out on initial courses in engineering degrees is a critical problem. Therefore, in recent years, multiple approaches to increase the engagement of students have appeared. In this paper, a teaching experience is described related to a fundamental course of digital systems. A game-based methodology has been designed to increase the engagement in the continuous assessment. The paper presents its design and experimental results after the instructional period.",
+     "abstract": "El problema del abandono en asignaturas de primer curso de las ingenierías, hace que en los últimos años se haya puesto un cierto énfasis en estudiar nuevas metodologías para incentivar a los alumnos a seguir las asignaturas. En este artículo describimos una experiencia docente en una asignatura de fundamentos de sistemas digitales donde metodologías relacionadas con la gamificación se han puesto en marcha para aumentar el seguimiento de la evaluación continua. El artículo muestra su diseño y los resultados obtenidos después de su aplicación.",
+     "keywords": [
+      "Sistemas digitales",
+      "docencia virtual",
+      "gamificación"
+     ],
+     "institutions": [
+      "Universitat Oberta de Catalunya"
+     ],
+     "pages": [
+      269,
+      276
+     ]
     },
     {
      "id": "JENUI_2016_042",
@@ -33745,7 +34218,22 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_042.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Gamification is a teaching strategy which is characterized by using the techniques, elements and dynamics of gaming in situations which are not related to playing. There are no reliable standard operating procedures for its use in an educational setting. There are parameters such as curricula, the profile of students and teachers and the economic resources available which have to be merged in order to create a gamification application suitable for each different academic environment. This campus has applied gamification techniques with students for over five years. This allows us to draw relevant conclusions on academic performance and student perceptions. Given the strong digital skills of students in computer science, we have been able to introduce new technology platforms (such as social networks and web environments) which have increased student satisfaction and made learning an activity which is not only present in the classroom but anywhere and at any time. This paper provides results which demonstrate that motivation, learning outcomes and satisfaction have significantly increased when gamification techniques are used.",
+     "abstract": "La ludificación es una estrategia pedagógica que se caracteriza por utilizar las técnicas, elementos y dinámicas de los juegos en actividades ajenas a estos. Para utilizarla en un entorno educativo no existen procedimientos estándar que funcionen siempre. Hay parámetros como los currículos, el perfil de los alumnos, los profesores o los recursos económicos disponibles que hacen que la aplicación de la ludificación deba adaptarse a cada entorno académico. En este campus universitario se han aplicado a largo de cinco años técnicas ludificadoras con estudiantes en una misma asignatura. Esto permite poder extraer conclusiones relevantes sobre el rendimiento académico y la percepción de los estudiantes. Dado el buen nivel en competencias digitales de los alumnos de ingeniería informática, se han podido introducir nuevas plataformas tecnológicas (cómo redes sociales y entornos web) que han aumentado la satisfacción del alumnado y han conseguido que el aprendizaje no esté únicamente dentro del aula sino que sea constante en el tiempo. En esta comunicación se muestran resultados que constatan que la motivación, los resultados de aprendizaje y la satisfacción han aumentado significativamente.",
+     "keywords": [
+      "ludificación",
+      "motivación",
+      "rendimiento",
+      "satisfacción"
+     ],
+     "institutions": [
+      "Universitat Ramon Llull"
+     ],
+     "pages": [
+      279,
+      284
+     ]
     },
     {
      "id": "JENUI_2016_043",
@@ -33772,7 +34260,22 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_043.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "The classic model of university teaching is based on the learning schedules of subjects prepared by the teacher. This programming is made available to students and then is put into practice as closely as possible. With the educational reform under the EHEA, the issue of prior educational planning classes and the necessary publication has been taken to the extreme, for the sake of public availability of information. From our point of view, this has greatly limited the later work of the teacher and their adaptation to the reality of the classroom. Several years ago, in our intention of teaching innovation, a group of teachers launched on a Project- Based Learning model, characterized not only by focusing on a project approach but also to give prominence to the student in the learning process and allow full autonomy both in the statement of the problem and finding solutions. In a first approach we decided to give students complete freedom to make their learner proposal, embodied in what we call Preliminary report in the style of a professional document describing the project to be developed. The experience has been challenging and very rewarding. However, we have found some difficulties, particularly due to the “blank page syndrome”. After this experience we have updated the proposal, posing for first time a fixed structure for the preliminary report and more specific guidelines on the design and development of the project. We present the results of this update, in what we call a pendulum motion, as an analogy with the idea of a pendulum that moves between two extremes trying to find a balance.",
+     "abstract": "El modelo clásico de docencia universitaria se basa en las programaciones docentes de asignatura que elabora el profesor. Esta programación se facilita a los alumnos y posteriormente se trata de llevar a la práctica con la mayor fidelidad posible. Con la renovación pedagógica al amparo del EEES, se ha llevado al extremo el tema de la planificación docente previa a las clases y su necesaria publicación, en aras de la disponibilidad pública de la información. Desde nuestro punto de vista, esto ha limitado mucho la labor posterior del profesor y su adaptación a la realidad del aula. Un grupo de profesores, en nuestra intención de innovación docente, nos embarcamos hace unos años en un modelo de Aprendizaje Basado en Proyectos, caracterizado no sólo por un planteamiento centrado en un proyecto sino también por dar el protagonismo al estudiante en el proceso de aprendizaje y permitir una total autonomía tanto en el planteamiento del problema como en la búsqueda de soluciones. En una primera aproximación decidimos otorgar libertad total al alumno para hacer su propuesta discente, plasmada en lo que denominamos Informe previo, al estilo de un documento profesional de descripción del proyecto a realizar. La experiencia ha resultado todo un reto y muy enriquecedora. Sin embargo, hemos encontrado algunas dificultades, particularmente debidas al “síndrome de la hoja en blanco” de los estudiantes. Tras esta experiencia hemos actualizado la propuesta, planteando por primera vez una estructura fija para el informe previo y unas directrices más concretas sobre el diseño y desarrollo del proyecto. En este trabajo presentamos los resultados de esta actualización, en lo que hemos denominado un movimiento pendular de ajuste, como analogía con la idea de un péndulo que se va desplazando entre dos extremos tratando de encontrar un punto de equilibrio.",
+     "keywords": [
+      "ABP",
+      "informe previo",
+      "fichas asignaturas",
+      "autonomía. 285"
+     ],
+     "institutions": [
+      "Universidad de Alicante"
+     ],
+     "pages": [
+      285,
+      291
+     ]
     },
     {
      "id": "JENUI_2016_044",
@@ -33799,7 +34302,21 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_044.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Teamwork skills are developed and accredited only in situations where teamwork is needed, but, unlike others competences, they cannot be practiced or demonstrated outside a context of collaboration with others. It is for this reason that, in a job or situation, the chances of progress in these skills will depend, not only on the working methods used and the organizational context, but also, and in a determinant way, of teammates. In this work different methods and processes used to form teams are analyzed. After that, we propose as a useful approach that teachers lead composition processes of the teams and the initial stages of formation thereof. Finally, a method that has been proven feasible, after an experience of five courses is presented. In this method, teachers of the subject form teams and provide guides to them through the first steps of its life cycle.",
+     "abstract": "Como muchas otras competencias, la de trabajo en equipo sólo se desarrolla y acredita en situaciones donde es necesaria. Sin embargo, ésta no se puede practicar y demostrar fuera de un contexto de colaboración con otras personas. Es por este motivo que, en un trabajo o momento dado, las posibilidades de avance en esta competencia dependerán no sólo de la adecuación del encargo a abordar, de los métodos de trabajo a utilizar y del contexto organizativo, sino también –y de una forma determinante– de los compañeros de equipo. En este trabajo se analizan diferentes métodos y procesos utilizados para conformar equipos, y se reflexiona sobre sus características. Tras el análisis se plantea la conveniencia, en contextos donde el desarrollo del trabajo en equipo sea un objetivo significativo, de que el profesorado lidere los procesos de composición de los equipos y las etapas iniciales de formación de los mismos. Finalmente, se presenta un método que se ha demostrado viable, después de una experiencia de cinco cursos, en que el profesorado de la asignatura forma y orienta a los equipos durante los primeros pasos de su ciclo de vida.",
+     "keywords": [
+      "Trabajo en equipo",
+      "Equipo de proyecto",
+      "Gestión de proyectos"
+     ],
+     "institutions": [
+      "Universidad de la Rioja"
+     ],
+     "pages": [
+      293,
+      300
+     ]
     },
     {
      "id": "JENUI_2016_045",
@@ -33818,7 +34335,23 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_045.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Paradigms such as Cyber-Physical Systems (CPS) and Internet of Things (IoT) have increased the importance of embedded systems. In many cases these require complete computers instead of simple microcontrollerbased computers. This increases the complexity level of the subjects on the matter, especially for students with lower programming skills. This paper presents a programming model based on the Arduino for Raspberry Pi platform that it has been used this year, in order to hide some of this complexity.",
+     "abstract": "Paradigmas como Cyber-physical Systems (CPS) e Internet of Things (IoT) han aumentado la importancia de los sistemas empotrados. En muchos casos estos requieren el uso de completos computadores en vez de sencillos computadores basados en microcontroladores. Esto aumenta el nivel de complejidad de las asignaturas que imparten dicha materia, especialmente para alumnos con menores conocimientos de programación. En este trabajo se propone un modelo de programación para Raspberry Pi basado en Arduino, que ha empezado a utilizarse durante este curso, con el ﬁn de disminuir en parte la indicada complejidad.",
+     "keywords": [
+      "Sistemas empotrados",
+      "Cyber-physical Systems",
+      "Internet of Things",
+      "Arduino",
+      "Raspberry Pi"
+     ],
+     "institutions": [
+      "Universidad de Zaragoza"
+     ],
+     "pages": [
+      351,
+      354
+     ]
     },
     {
      "id": "JENUI_2016_046",
@@ -33857,7 +34390,16 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_046.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "This manuscript presents a practical laboratory session imparted using a project-based learning methodology (PBL) to provide the capacity of designing and developing a computer status monitoring device, integrated in an embedded system that communicates with a desktop software tool, to our students in the Computer Engineering Master’s Degree. This practice session encompasses Hardware/Software communication between a microcontroller with a Cortex-M4 kernel and a desktop software application through virtual COM ports (VCP) written in C# using Visual Studio Community 2015. This lab session is focused as a project that students must be making from scratch by achieving and completing some milestones to obtain a final functional system. The project is divided into two different parts. First, we have a Windows PC where a visual software application that gathers information from the system and sends it periodically to the microcontroller (USB or Bluetooth) has to be built using Windows Forms. On the other hand, we have a microcontroller from the STM32 family that has a 2.4’ LCD display executing .NET Micro Framework that receives the information obtained from the PC through the serial port and displays it in the screen. This way, students create a computer status monitoring tool that does not need to be connected physically to it to receive the information. The development of this project is added to the need of using different tools for firmware and software development, focused to very different fields of use. This practice has been well received by the students, because it has served as an example of the firmware development for a microcontroller using the .NET MF platform as well as the communication",
+     "abstract": "Este artículo presenta una práctica laboratorio impartida mediante una metodología de aprendizaje basado en proyectos (ABP) [1] para dotar de la capacidad de diseñar y desarrollar un monitor del estado de un ordenador, integrado en un sistema empotrado que se comunica con una aplicación de escritorio, a nuestros alumnos de la asignatura de Diseño de Microcontroladores (DM) en el contexto del Máster en Ingeniería de Computadores y Redes. Esta práctica abarca la comunicación Hardware/Software entre un microcontrolador con un núcleo Cortex-M4 y una aplicación software escrita en lenguaje C# usando el entorno Visual Studio Community 2015 a través de puertos series virtuales (VCP). Esta práctica está enfocada como un proyecto que los alumnos han de ir realizando desde cero, avanzando mediante la consecución de hitos, hasta conseguir obtener un sistema final. El sistema a desarrollar se divide en dos partes, por un lado tenemos un PC con un sistema operativo de la familia Windows, en el que se construye una aplicación visual mediante Windows Forms, la cual obtiene información del sistema de forma periódica y la envía al microcontrolador mediante comandos usando el puerto serie (USB o comunicación Bluetooth). Por otro lado tenemos un microcontrolador de la familia STM32 que dispone de un display LCD ejecutando una plataforma completamente libre, .NET Micro Framework, la cual recibe a través del puerto serie la información obtenida gracias a la aplicación software del PC y la muestra en la pantalla, obteniendo así una herramienta de monitorización del PC sin tener que estar conectado físicamente a éste. El desarrollo de este tipo de proyectos se añade la dificultad de la necesidad del uso de diferentes herramientas para el desarrollo del firmware y del software en paralelo, de manera incremental, y enfocadas para ámbitos de uso muy distintos. Esta práctica ha tenido una gran acogida por parte de los alumnos, ya que les ha servido de ejemplo del desarrollo de firmware para un microcontrolador usando la plataforma .NET MF y de su comunicación con el PC por medio de una aplicación visual.",
+     "institutions": [
+      "Universidad de Sevilla"
+     ],
+     "pages": [
+      355,
+      358
+     ]
     },
     {
      "id": "JENUI_2016_047",
@@ -33888,7 +34430,16 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_047.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "This paper presents a laboratory session of embedded systems imparted in the Computer Science degree using Kanban, a project management methodology. In the laboratory session different microcontroller families are used for reading several sensor types, wireless communications and motor control. This session is focused like a project in which the students have to complete the task previously described using Kanban. The project consist on implementing a mobile robot that is handled using a wireless controller. The system is divided in three parts: the controller device that is designed using an Arduino microcontroller to read two analogical joysticks used by the user, the mobile robot that uses a STM32 microcontroller with a RTOS (Real Time Operating System) to read the sensors attached to the robot and to handle the motor controller for a DC motor to control the velocity and, finally, a servo motor to change the robot direction. Some 2.4GHz radio modules of the XBee Pro Serie Z2B are used to implement the wireless communication. Finally a C# WPF Windows application is implemented using .NET framework, which collects the information from on-board sensors. An XBee module is plugged in the computer where the application runs using a virtual communication port (VCP). To plan the project under the Kanban methodology, an online free tool called Trello is used. Trello lets the",
+     "abstract": "En el presente artículo se describe una práctica de laboratorio multitarea en el ámbito de las asignaturas de sistemas empotrados en los grados de Ingeniería Informática, mediante una metodología de gestión de proyectos basada en Kanban. La práctica abarca diferentes familias de microcontroladores de distintos niveles de dificultad de programación, lectura de diferentes tipos de sensores con distintas interfaces, comunicación inalámbrica y control de motores. Esta práctica se enfoca como la elaboración de un proyecto en el que los alumnos han de ir realizando mediante tareas que inicialmente se planifican utilizando la metodología Kanban. En concreto, el desarrollo de la práctica se basa en la elaboración de un robot móvil controlado remotamente y de forma inalámbrica. El sistema de divide en tres partes: el dispositivo de control que cuenta con un microcontrolador tipo Arduino y dos joysticks analógicos como interfaz de usuario, el robot móvil que utiliza un microcontrolador STM32 con un RTOS (Real Time Operating System) con el que se realiza la lectura de los diferentes sensores que irán embarcados en el robot además de manejar el controlador de motores para un motor DC para la velocidad y un servo para el control de la dirección. Para la comunicación inalámbrica se utilizan módulos de radio de 2.4GHz de la familia XBee Pro Serie Z2B. Por último, se diseñará una aplicación software de escritorio bajo un sistema operativo Windows escrita en lenguaje C# utilizando .NET Framework y WPF (Windows Presentation Foundation), que mostrará la información que el robot envía de cada uno de sus sensores. El PC donde está alojada la aplicación tiene conectado un módulo XBee, anteriormente mencionado, con el que se comunica mediante una conexión serie virtual (VCP). Para implementar la metodología Kanban se hará uso de una herramienta online y gratuita llamada Trello que permite la creación de diferentes tableros en el que ir añadiendo tareas (mediante tarjetas) e irlas moviendo entre las diferentes columnas según el estado de ésta. A cada tarea se le puede añadir uno o más participantes además de ponerle una fecha de vencimiento entre otras opciones. En el desarrollo de este tipo de prácticas se añade la dificultad del manejo de diferentes entornos de desarrollo, uno por cada tipo de microcontrolador y el de la aplicación software. Esta práctica se ha dividido en varias sesiones y ha presentado un gran atractivo para el alumnado ya que se consigue un sistema funcional y muy ampliable al final de estas.",
+     "institutions": [
+      "Universidad de Sevilla"
+     ],
+     "pages": [
+      359,
+      362
+     ]
     },
     {
      "id": "JENUI_2016_048",
@@ -33927,7 +34478,16 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_048.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Society progresses very quickly, and that progress favors the emergence of new needs. These needs are provided, mostly, by experts in specific fields, such as doctors, engineers, teachers, etc. But increasingly, these new \"problems\" require complex and multidisciplinary solutions, involving different fields of knowledge. This is the main reason why, in recent years, new degrees have appeared, educating future experts in these fields to be able to face these new challenges. This is the case of Health Engineering Degree, which has multidisciplinary contents, combining biomedical knowledge applied to computer science and engineering. The students in this degree can be differentiated into two different categories, depending the high school studies selection: those from the scientifictechnological area and those from the health science area. Since the subjects of the first course of this degree are divided almost 50% from one area and 50% of the other, according to previous studies, the student may find more difficulty in subjects that are not in the their knowledge field. In the academic year 14/15, the development of a project in working groups whose members were combined between students of scientifictechnological education and students of health science was proposed. This work required knowledge of both fields, so they had to collaborate. The purpose of this project was that the students assimilated the theoretical concepts that were new to them applying the new concepts to a real situation supporting on the",
+     "abstract": "La sociedad avanza, y este avance favorece la aparición de nuevas necesidades, las cuales son cubiertas por profesionales especializados en campos específicos, como médicos, ingenieros, profesores, etc. Pero cada vez más, estos nuevos “problemas” requieren soluciones complejas y multidisciplinares, haciendo uso de varios campos de conocimiento. Es por esto que, en los últimos años, se hayan creado nuevas titulaciones en el ámbito universitario para formar a profesionales que posean los conocimientos necesarios para afrontar estos nuevos retos. Este es el caso del grado en Ingeniería de la Salud, el cual tiene un carácter multidisciplinar, combinando conocimientos biomédicos aplicados a la ingeniería informática e ingeniería en general. Los alumnos que eligen esta titulación se pueden catalogar en dos perfiles diferenciados: los procedentes de la rama científica-tecnológica y los de ciencias de la salud del bachillerato. Dado que las asignaturas de la titulación en los primeros años son de formación básica y se dividen prácticamente en 50% de una rama y 50% de la otra, según la procedencia del alumno puede que encuentre mayor dificultad en las asignaturas que no son de la suya en concreto. En el curso académico 14/15, propusimos la realización de un proyecto en grupo cuyos integrantes estaban combinados entre alumnos de la rama científica-tecnológica y de la salud, y cuyo tema requería conocimientos de ambos campos, de forma que hubiera una colaboración entre ambas partes. La finalidad de este proyecto era que los alumnos asimilaran los conceptos teóricos que eran nuevos para ellos aplicándolos a una situación real apoyándose en el resto de los miembros del grupo. El proyecto se desarrolló siguiendo la metodología de aprendizaje ABP aplicada en las sesiones prácticas de la asignatura, marcándose en cada una de estas sesiones una serie de hitos que los alumnos deberán ir completando. Se midió el grado de satisfacción de los alumnos mediante un cuestionario, obteniendo como resultado un alto grado de satisfacción.",
+     "institutions": [
+      "Universidad de Sevilla"
+     ],
+     "pages": [
+      363,
+      366
+     ]
     },
     {
      "id": "JENUI_2016_049",
@@ -33946,7 +34506,23 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_049.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "In most conferences, poster sessions have limited success because the different approach of the presented works and a lack of integration of these with the contributions made in other papers. In turn, there are many occasions that the poster sessions are not used as they should, either for lack of enthusiasm of the participants or their lack of questions. This paper reflects different issues regarding the poster sessions. They are analyzed and a new dynamic based on the gamification of the session is introduced, which was tested in JENUI 2015. The aim was to improve the quality of the conference getting a better participation of the people attending this event. The actors involved in the session, the key factors and the dynamics of the session using this strategy are presented as well as the successful results of this experience.",
+     "abstract": "En la mayoría de congresos, las sesiones de pósteres que se organizan acostumbran a tener un éxito bastante limitado debido normalmente al enfoque claramente distinto de sus trabajos y a la falta de integración de los mismos con las aportaciones realizadas en los otros trabajos. A su vez, muchas son las ocasiones en las que en las sesiones de pósteres no se consigue sacar de ellas todo el jugo que se debería, ya sea por falta de entusiasmo de los asistentes o por su escasez de preguntas. En este trabajo se reflexiona sobre este hecho, se analizan los diferentes problemas referentes a las sesiones de pósteres y se presenta una nueva dinámica basada en la ludificación de la sesión, la cual fue implantada en las JENUI 2015. El objetivo fue mejorar la calidad de las Jornadas y conseguir una alta participación de los asistentes a este evento. Se presentan cuáles son los actores que intervienen en dicha sesión, los factores clave, la dinámica de la sesión usando esta estrategia, así como los resultados exitosos obtenidos de dicha experiencia.",
+     "keywords": [
+      "Pósteres",
+      "JENUI",
+      "reflexión",
+      "ludificación",
+      "gamificación"
+     ],
+     "institutions": [
+      "Universitat Ramon Llull"
+     ],
+     "pages": [
+      367,
+      370
+     ]
     },
     {
      "id": "JENUI_2016_050",
@@ -33985,7 +34561,22 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_050.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "The teaching of subjects in the informatics field is undergoing a drastic change. Student motivation is experimenting a recession. Motivation historically has been associated to students, but that statement is not entirely correct. The obligation of providing arguments in order to motivate students is a part of the teachers work too. This paper delves into this discussion, focusing on the possible causes of these problems. As a practical matter, it delves into the teaching methodology implemented in a subject taught in two different centers (and cities), but with the same content. This subject is imparted in an engineering degree that is part of a joint project between the University of Seville and other one, so it is imparted in both sites equally and with an identical agenda. While this subject has a more classical approach at most universities, from the University of Seville its teachers have modified the teaching methodology. This content update, the project-based learning and the obtained results are detailed here.",
+     "abstract": "La enseñanza de asignaturas del ámbito de la informática está experimentando un gran cambio. La motivación del alumnado se encuentra en proceso de una recesión. Ésta, históricamente, se ha relacionado con el alumnado, pero no es del todo correcto. Es obligación del profesor aportar argumentos en la docencia para facilitar esta motivación. En este trabajo se ahonda acerca de esta discusión, incidiendo en las posibles causas. Como caso práctico, se explica la metodología implementada en una asignatura impartida en dos centros (y ciudades) diferentes y con idéntico contenido. Esta asignatura pertenece a un grado compartido entre Universidad de Sevilla y otra universidad, impartiéndose en ambas sedes por igual y con un temario idéntico. Mientras ésta asignatura posee históricamente un enfoque más clásico, desde la Universidad de Sevilla se ha dado un giro en su metodología de docencia. Esta actualización de contenidos y aprendizaje basado en proyectos se detalla aquí, así como los resultados obtenidos.",
+     "keywords": [
+      "Herramienta Maker",
+      "Microcontrolador",
+      "Motivación",
+      "Actualización de contenido"
+     ],
+     "institutions": [
+      "Universidad de Sevilla"
+     ],
+     "pages": [
+      371,
+      374
+     ]
     },
     {
      "id": "JENUI_2016_051",
@@ -34020,7 +34611,22 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_051.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Service-learning, an educational methodology that combines the acquisition of skills and values with community service, is an ideal framework to return to society part of their investment in public education. This poster presents the UPC’s ICT-volunteer program, whose pilot phase started the year 2015-2016. Six bodies for social purposes, and 13 undergraduate students of engineering in computing and telecommunications, have participated in this initiative. The program has received a grant from the Barcelona City Council through the call for funding of the Education for Development 2015. Once the mechanisms for monitoring and evaluating the program have been established, the next goal is to consolidate it over the next year, increasing the number of partnerships with social organizations and analysing its possible extension to other fields of technological volunteering.",
+     "abstract": "El aprendizaje-servicio, una metodología educativa que combina la adquisición de competencias y valores con el servicio comunitario, es un marco idóneo para devolver a la sociedad parte de su inversión en educación pública. Este póster presenta el Programa UPC de Voluntariado TIC, cuya fase piloto se ha puesto en marcha durante el curso 2015-2016. Han participado 6 entidades con fines sociales y 13 estudiantes de grado de las ingenierías de informática y telecomunicaciones. El programa ha recibido una subvención del Ayuntamiento de Barcelona a través de la convocatoria de financiación del Programa de Educación para el Desarrollo 2015. Una vez establecidos los mecanismos de seguimiento y evaluación, el próximo objetivo es consolidar el programa durante el próximo curso, ampliar el número de entidades sociales colaboradoras y analizar su posible extensión a otras disciplinas de voluntariado tecnológico.",
+     "keywords": [
+      "Sostenibilidad",
+      "Compromiso Social",
+      "Voluntariado TIC",
+      "Aprendizaje-Servicio"
+     ],
+     "institutions": [
+      "Universitat Politècnica de Catalunya"
+     ],
+     "pages": [
+      375,
+      378
+     ]
     },
     {
      "id": "JENUI_2016_052",
@@ -34047,7 +34653,22 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_052.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "This work presents the results of a project consisting of developing a web platform for proposing, doing and correcting exercises about three-dimensional concepts of Computer Graphics in an interactive and visual way. The professor uses the web platform to interactively configure and propose exercises about the basic 3D concepts studied in the subject. The students access the exercises through the web platform and propose a solution by using the web application in a visual and interactive way too. The professor can visualize the solutions of the students and compare them with the correct solution in a 3D environment. The web platform also provides an automatic pre-evaluation of the student exercises. This preevaluation can be adopted by the professor or can be modified according to the 3D visual inspection of the solution provided by the student. The web platform has already been used in the classroom and in this work we present the first results of our experience. The web platform is available through this link: https://exercises-computergraphics.rhcloud.com.",
+     "abstract": "En este trabajo se presentan los resultados de un proyecto de innovación docente consistente en el desarrollo de una plataforma web para la propuesta, realización y corrección interactiva y de forma visual de ejercicios relativos a conceptos tridimensionales del campo de la informática gráfica. A través de la plataforma web el profesor configura y plantea de forma interactiva ejercicios relativos a los principales conceptos 3D estudiados en la asignatura. El alumno accede a los ejercicios propuestos a través de la aplicación web y propone una solución también de forma visual e interactiva utilizando la propia herramienta. El profesor puede visualizar las soluciones propuestas por los alumnos, comparándolas en un entorno 3D con la solución correcta. Adicionalmente, la plataforma proporciona una pre-evaluación automática de los ejercicios, la cual puede ser adoptada por el profesor o modificarse en base a la evaluación visual. La herramienta ya se ha utilizado en clase y en este trabajo se presentan los primeros resultados de la experiencia. La aplicación está accesible a través del enlace: https://exercises-computergraphics.rhcloud.com.",
+     "keywords": [
+      "Resolución interactiva de problemas",
+      "Informática Gráfica",
+      "3D",
+      "WebGL"
+     ],
+     "institutions": [
+      "Universidad de Jaén"
+     ],
+     "pages": [
+      303,
+      310
+     ]
     },
     {
      "id": "JENUI_2016_053",
@@ -34066,7 +34687,22 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_053.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "This contributions introduces a teaching resource to automate online educational activities that involve remote computational labs. Student-professor interaction is specially necessary in such activities, as is the case of asynchronous online courses and subjects with non-mandatory attendance. The web panel allows: i) to periodically send personalised e-mail messages; ii) the centralised management of student credentials for the remote labs; iii) a dashboard with the lifecycle of students (concurrent students, time left, etc.). The tool has been employed on a worldwide asynchronous online course together with a non-mandatory attendance subject. The web panel, created with Google Spreadsheets and released under a Creative Commons License has enabled to manage more than 350 students, automate more than 1000 personalised messages and ease the credential management. It can be adapted to other educational similar activities.",
+     "abstract": "Esta contribución presenta un recurso docente para automatizar la gestión de actividades educativas no presenciales, que involucren laboratorios computacionales remotos de prácticas. La interacción profesoralumno es especialmente necesaria en actividades no presenciales, como es el caso de cursos online asíncronos y asignaturas con dispensa de asistencia. Por ello, el panel web permite: i) el envío periódico de mensajes de correo electrónico personalizados para los alumnos; ii) la gestión centralizada de las credenciales de alumnos para los laboratorios remotos; iii) disponer de una visión actualizada del ciclo de vida de los alumnos (alumnos concurrentes, tiempo restante, etc.). Se describe el uso de la herramienta en el contexto de un curso online asíncrono que opera a escala mundial así como su extensión a asignaturas con dispensa de asistencia. El panel web, creado con Google Spreadsheets y liberado bajo licencia Creative Commons, ha permitido la gestión de más de 350 alumnos, automatizar el envío de más de 1000 mensajes personalizados y facilitar las labores de gestión de credenciales de dichas actividades educativas, pudiendo ser fácilmente adaptado a otras actividades educativas aﬁnes.",
+     "keywords": [
+      "Mensajería",
+      "Automatización",
+      "Educación",
+      "Cloud Computing"
+     ],
+     "institutions": [
+      "Instituto de Instrumentación para Imagen Molecular"
+     ],
+     "pages": [
+      311,
+      318
+     ]
     },
     {
      "id": "JENUI_2016_054",
@@ -34089,7 +34725,22 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_054.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "This paper introduces a novel tool for the design and coordination of courses and curricula visually. The tool follows a model-driven development approach, where contents and activities are managed in a way that can be converted automatically into formats available in popular e-learning tools, such as Moodle (with SCORM) or HTML-based ones. It is worth noting that the tool is able to share course contents in a way that other courses can beneﬁt from existing concepts and activities, which improves the overall coordination between them.",
+     "abstract": "En este artículo se presenta una herramienta para el diseño de asignaturas que permite la creación visual de conceptos a impartir, la relación entre ellos y las actividades propuestas para evaluar su comprensión. Cada asignatura puede ser compartida, de forma que aparecerá disponible para que otras asignaturas puedan relacionar sus propios contenidos con los ya existentes en ella. Al utilizar un desarrollo dirigido por modelos en la aplicación, la forma en la que se representa cada asignatura permite la creación rápida de nuevas herramientas: desde las que facilitan la presentación de la información en formatos compatibles para campus virtuales, SCORM, HTML, etc., como las orientadas a la gestión y coordinación de contenidos y evaluaciones en un mismo curso y titulación.",
+     "keywords": [
+      "Diseño de cursos",
+      "herramienta visual",
+      "coordinación",
+      "mapa conceptual"
+     ],
+     "institutions": [
+      "Universidad de Málaga"
+     ],
+     "pages": [
+      319,
+      326
+     ]
     },
     {
      "id": "JENUI_2016_055",
@@ -34112,7 +34763,22 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_055.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "A subject that is usually found in the studies of Computer Science is the Theory of Automata and Formal Languages. Students usually have some problems when facing this subject, as they find it very abstract and distant from other subjects they study at the same time. In order to make easier the preparation of the subject, the SELFA-Pro tool was developed. This tool allows students solving problems of most themes in the subject. In this paper we show some recent experiences of use of this tool in real studies. We include both statistics of use with their possible relationship with academic results and subjective opinion of the students that work with the tool.",
+     "abstract": "Una materia habitual en los planes de estudios de Ingeniería Informática es la Teoría de Autómatas y Lenguajes Formales. Los alumnos suelen tener problemas a la hora de afrontar la preparación de esta materia, ya que la encuentran muy abstracta y apartada de otras materias que estudian en paralelo. Para facilitar la preparación de esta materia, se desarrolló la herramienta SELFA-Pro, que permite resolver ejercicios de la mayor parte del temario de la materia. En este artículo se presenta la experiencia reciente de uso de la herramienta en un entorno real, tanto en cuanto a estadísticas y su relación con los resultados académicos, como en cuanto a opinión subjetiva de los alumnos.",
+     "keywords": [
+      "Teoría de Autómatas y Lenguajes Formales",
+      "Herramienta on-line",
+      "Experiencias de uso"
+     ],
+     "institutions": [
+      "Universidad de Zaragoza",
+      "Universidad de Castilla-La Mancha"
+     ],
+     "pages": [
+      327,
+      334
+     ]
     },
     {
      "id": "JENUI_2016_056",
@@ -34135,7 +34801,23 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_056.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "This paper describes DSBOX, a graphical tool for the design and simulation of small computer networks, employing virtualization software. We describe the context where this tool was created and its architecture and the optimizations that have been made in order to provide our students with a tool giving support to teaching activities in computer security and systems management. Finally, a repository with practical exercises using this tool is also described.",
+     "abstract": "En este trabajo se describe DSBOX, una herramienta gráﬁca para el diseño y simulación empleando virtualización de pequeñas redes de computadores. Se describe el contexto que ha dado origen a esta herramienta y se detalla su arquitectura y las optimizaciones que se han realizado con el ﬁn de dotar a los alumnos de una herramienta operativa que les facilite la realización de prácticas relacionadas con la seguridad informática y la administración de sistemas. Se presenta también un repositorio de actividades prácticas que hacen uso de la herramienta desarrollada.",
+     "keywords": [
+      "virtualización",
+      "recurso docente",
+      "simulación de redes",
+      "seguridad",
+      "administración de sistemas"
+     ],
+     "institutions": [
+      "Universidade de Vigo"
+     ],
+     "pages": [
+      335,
+      342
+     ]
     },
     {
      "id": "JENUI_2016_057",
@@ -34186,7 +34868,16 @@
       }
      ],
      "pdf": "pdf/JENUI_2016_057.pdf",
-     "has_landing": true
+     "has_landing": true,
+     "abstract_en": "Computer Science is advancing rapidly and it is necessary to keep the educational resources up to date in order to keep the interest of students. Nowadays, there is a wide variety of low-cost computing platforms that are used as educational resources in the Computer Science degree. Raspberry Pi and some models of Arduino (such as Arduino Due), which are both based on ARM processors, are representative examples of this kind of platforms. ARM architectures are instances of RISC processors which nowadays have reached an important popularity due to their good relation between performance, consumption and cost. In fact, they constitute the core of numerous current mobile phones and embedded systems. Considering their proximity to the students, the use of this kind of resources in the classroom is an opportunity to: (1) encourage the high schools pupils to study the Computer Science degree and (2) to increase the interest of the students for the Computer Engineering. There are several consolidated informational events of great social outreach in which different examples of application of this kind of platforms are shown. In this work, the set of interactive systems designed to be used in this kind of events is described. According to our experience, we think that",
+     "abstract": "La Informática evoluciona a gran velocidad y es necesario actualizar con frecuencia los recursos de aprendizaje para mantener el interés de los estudiantes. En la actualidad, hay una gran diversidad de plataformas de cómputo de bajo coste que son utilizadas como recursos en los estudios de Informática. Raspberry Pi y algunos modelos de Arduino (como Arduino Due), ambas basadas en procesadores ARM, son ejemplos representativos de este tipo de plataformas. Las arquitecturas ARM son ejemplos de procesadores RISC que actualmente gozan de gran popularidad por su buena relación entre potencia computacional, consumo y coste. De hecho, constituyen el núcleo de muchos de los teléfonos móviles y sistemas empotrados actuales. Al estar tan cerca de los estudiantes, el uso de este tipo de recursos en el aula representa una oportunidad para: (1) motivar a los alumnos de Bachillerato y Educación Secundaria para estudiar el Grado de Informática y (2) potenciar el interés de los alumnos de Grado de Informática por la Ingeniería de Computadores. Existe una serie de eventos consolidados que tienen una gran difusión social. En ellos, se muestran vistosos ejemplos de aplicación y funcionamiento de este tipo de plataformas. En este trabajo se describen el conjunto de sistemas interactivos y basados en plataformas computacionales de bajo coste que se han desarrollado para ser utilizadas en este tipo de eventos. De acuerdo con nuestra experiencia de participación, creemos que están sirviendo para despertar el interés del alumno de secundaria por la Informática en general, y más especíﬁcamente por la Ingeniería de Computadores. Por otra parte, un porcentaje de los alumnos que cursan el Grado de Ingeniería Informática no está interesado en el análisis de los componentes hardware y de su organización para construir un computador moderno. Piensan que la asignatura de Arquitectura de Computadores del Grado en Ingeniería Informática está lejos de su futura actividad profesional. En este contexto, nos planteamos seleccionar ARM como arquitectura de referencia para desarrollar los contenidos de la asignatura de Arquitectura de Computadores. Creemos que esta decisión mejora el interés del alumno por dos motivos: (1) el objeto de estudio se usa en multitud de plataformas muy cotidianas para el alumno y (2) es posible diseñar las actividades prácticas de las asignaturas basadas en elementos reales y no únicamente virtuales. Este trabajo muestra las distintas actividades tanto a nivel teórico como práctico que se plantean al alumno en el marco de la asignatura Arquitectura de Computadores.",
+     "institutions": [
+      "Universidad de Almería"
+     ],
+     "pages": [
+      343,
+      349
+     ]
     }
    ]
   },
@@ -39726,6 +40417,14 @@
       "Principios educativos",
       "Transformación educativa",
       "Competencias de la ingeniería informática"
+     ],
+     "abstract_en": "The ACM and IEEE Computer Curricula 2020 has been recently published. This document will become a referent in designing future Computing Degree curricula, and may cause Computing Schools to rethink (in whole or in part) the current curricula. This paper presents a very personal view of the author about strengths and weaknesses of current curricula. Here, the reader can find a reflection about the profession in the 21st century and on the philosophical changes we should work in order to offer the most appropriate learning environment for students, teachers and the society.",
+     "institutions": [
+      "Universitat Politècnica de Catalunya"
+     ],
+     "pages": [
+      1,
+      20
      ]
     },
     {
@@ -39747,6 +40446,14 @@
       "Investigación-acción",
       "innovación docente",
       "investigación educativa"
+     ],
+     "abstract_en": "Ten years after presenting at the 2011 JENUI the paper entitled \"Practical research in education: action research\", I still see teacher training in this methodology as fundamental. It is an approach that helps us to plan and introduce innovations in our teaching in a systematic way, which provides more guarantees of success. Teachers do not always make their pedagogical decisions based on scientiﬁc criteria and this can have negative consequences on student learning. In order to insist on the convenience of using action research, I have started a research project that aims to ﬁnd out to what extent the processes of educational innovation by university lecturers in the areas of computer science improve when they adopt a reﬂective practice stance incorporating action research processes. This article presents results from the ﬁrst stages of the project.",
+     "institutions": [
+      "Universitat Jaume I"
+     ],
+     "pages": [
+      21,
+      26
      ]
     },
     {
@@ -39779,6 +40486,14 @@
       "analítica de software",
       "buenas prácticas de software",
       "docencia"
+     ],
+     "abstract_en": "The Bachelor's Degree in Data Science and Engineering (GCED) at UPC-BarcelonaTech trains its students in data analysis and engineering with a mathematical basis and engineering skills that allow them to model and solve complex problems. In the last year, students have not yet analyzed data sets that help improving software quality, nor have they exploited good software engineering practices in data science projects. In the 2020/2021 academic year, the subject Advanced Topics in Data Engineering 2 (TAED2) is taken at the GCED for the first time. This teaching experience shows the introduction of project-based learning in the subject laboratory, where students applied data science and good software engineering practices to analyze and detect improvements in software quality. We carried out a case study in seven laboratory sessions with 33 GCED students. The students found the execution of the project positive for their learning. In the project, they highlighted the utility of using a CRISP-DM data mining process and good software engineering practice: a software project structure convention applied to a data science project.",
+     "institutions": [
+      "Universitat Politècnica de Catalunya"
+     ],
+     "pages": [
+      27,
+      34
      ]
     },
     {
@@ -39812,6 +40527,14 @@
       "Ingeniería de requisitos",
       "herramientas",
       "OCL"
+     ],
+     "abstract_en": "In many Computer Engineering courses, students are asked to program on paper. Among its advantages, this allows students to focus on functionality avoiding the distractions caused by syntax and without limiting their thinking to a speciﬁc programming language or paradigm. Still, students complain about not being able to test their code, preventing them from discovering bugs. While the state of the art has studied this problem for general-purpose languages like Java and with students of initial courses, we focus on standard languages for contraint deﬁnition like OCL, which are taught in advanced courses. In this article, we present our experience after introducing a modeling tool for the deﬁnition of OCL constraints in the Requirements Engineering course. This course is optional and is offered in the third and fourth years of the Computer Engineering degree. The study we have carried out covers two academic years, 2019 and 2020, in which there were 136 and 161 students enrolled, respectively. We present the details of our study, the results obtained from the empirical study carried out and our conclusions, which support the suitability of the use of tools.",
+     "institutions": [
+      "Universitat Oberta de Catalunya"
+     ],
+     "pages": [
+      35,
+      42
      ]
     },
     {
@@ -39846,6 +40569,14 @@
       "inteligencia artificial",
       "algoritmos evolutivos",
       "sesgos de evaluación"
+     ],
+     "abstract_en": "We propose the use of artiﬁcial intelligence (AI) models to help evaluate complex projects in computer science courses that involve technical and creative components. The goal is to provide a methodology to analyze the main variables that describe the evaluation, to discover possible biases and discrepancies, and to generate appropriate rubrics that avoid them. The proposed methodology has been applied to a ﬁrst-year introductory course on computer science, which is taught in both computer science and mathematics degrees. In that course, the students must develop a web page according to some technical requirements (compatibility with standards, number of HTML and CSS ﬁles, etc.), but it also possesses a creative component (layout, appearance, etc.). Optimized AI models have been developed using evolutionary algorithms to identify the most important variables that took part in the evaluation of these projects during ﬁve courses. The results obtained allow us to draw conclusions about the evaluation process, possible improvements in the impartiality of the evaluation, and the possibility of generating suitable rubrics for grading assignments. The methodology is applicable to projects in other subjects since this technical-creative typology is frequent in university tasks.",
+     "institutions": [
+      "Universidad de La Rioja"
+     ],
+     "pages": [
+      43,
+      50
      ]
     },
     {
@@ -39872,6 +40603,14 @@
       "aprendizaje",
       "percepción del alumnado",
       "investigación educativa"
+     ],
+     "abstract_en": "Flipped classroom is one of the most popular teaching models in recent years. Most studies indicate that it improves student’s learning and satisfaction. However, there are teachers who have tried to use this model unsuccessfully, and there is no agreement on what factors contribute to its success. In this paper we study our students’ opinion in the last ﬁve years in which we have ﬂipped the classroom. Speciﬁcally, we study the reasons they give for considering it is better than the traditional lecture class, and we study whether the time commited to it is detrimental to other subjects. The opinions we collected from our students conﬁrm that for the ﬂipped classroom to be effective it has to be designed and implemented appropriately, i.e. by providing good course materials (books, videos, etc.), providing well-designed out-of-class activities, and planning the class so that students have feedback, can ask doubts, and also work on deepening what they learnt before the class. In addition, students indicate that they can carry out the required activities without affecting other subjects. Finally, the opinions obtained during the last academic year 19/20 show that this methodology is robust and easily adaptable to online teaching.",
+     "institutions": [
+      "Universitat Jaume I"
+     ],
+     "pages": [
+      51,
+      58
      ]
     },
     {
@@ -39907,6 +40646,14 @@
       "análisis del rendimiento",
       "diseño de un cuestionario",
       "abandono temprano"
+     ],
+     "abstract_en": "Learning to code is not easy and a high percentage of students fail on their ﬁrst attempt. In fact, in introductory programming courses there are many students who are repeating the course. The experience of “Programming Foundations” shows that there are two types of students repeating the course: those who do nothing or almost nothing and drop out, and those who try but fail. In this paper we present an analysis of the results of the repeating students repeating and their participation in the proposed activities, with the ultimate objective of designing an intervention that provides them with a learning itinerary adapted to their situation and needs, taking into account their previous achievements. Based on the literature and the analysis carried out, we enumerate the factors that explain students’ failure in their ﬁrst attempt.",
+     "institutions": [
+      "Universitat Oberta de Catalunya"
+     ],
+     "pages": [
+      59,
+      66
      ]
     },
     {
@@ -39936,6 +40683,14 @@
       "Sistemas digitales",
       "revisión sistemática",
       "Grado en Ingeniería Informática"
+     ],
+     "abstract_en": "This article presents a review of the contents related to Digital Systems in the Degree in Computer Engineering in the Spanish universities that belong to the Conferencia de Directores y Decanos de Ingeniería Informática. For this, the competences, contents, planning and resources used for the subjects, directly related to the teaching of this ﬁeld, have been analyzed. Finally, an analysis of the results obtained is presented, giving a global vision, and carrying out a clustering of universities based on the contents of the subjects. These results are of interest to teachers involved in these subjects and to know the standardization ofthe knowledge area, i.e., whether or not the curricular design is homogeneous.",
+     "institutions": [
+      "Universitat de les Illes Balears"
+     ],
+     "pages": [
+      67,
+      74
      ]
     },
     {
@@ -39973,6 +40728,14 @@
       "bases de datos",
       "Agile",
       "Scrum"
+     ],
+     "abstract_en": "Agile education brings agile practices into educative environments to consolidate methodologies more oriented towards lifelong learning. This paper describes our implementation of UVAGILE to consolidate the agile classroom for “Database Systems”, including the training activities and the evaluation and feedback procedures we have used. The experience has been successful: the students have rated UVAGILE positively, their academic performance has improved signiﬁcatly, and they have highlighted the acquisition of soft skills that are in high demand in the labour market.",
+     "institutions": [
+      "Universidad de Valladolid"
+     ],
+     "pages": [
+      75,
+      82
      ]
     },
     {
@@ -40007,6 +40770,15 @@
       "learning analytics",
       "planificación de actividades",
       "online education"
+     ],
+     "abstract_en": "The aim of this project is to prove if the planification changes done in the continuous evaluation for the programming course is the key factor that explains the increase in the student’s results. The continuous evaluation of this introductory programming course went from having three deliveries in the semester in the past to distribute the same contents and tasks in ten weekly deliveries. Although the descriptive analysis of the data shows a significant improvement in the performance rate after the change, the students in each semester could have different profiles that also influenced the results. The quasi-experimental analysis technique Propensity Score Matching has been applied to be able to compare the results in these potentially different populations and check if the improvement is due to the new planning of activities. In addition, some logistic regression models have been analysed to explain the influence in the planification changes and its relationship with the results improvement. According to the obtained results, it is concluded that the weekly timing of the activities has led to a positive result in the students’ performance.",
+     "institutions": [
+      "Universidad de Extremadura",
+      "Universitat Oberta de Catalunya"
+     ],
+     "pages": [
+      83,
+      90
      ]
     },
     {
@@ -40034,6 +40806,15 @@
       "autonomía",
       "cuaderno virtual",
       "universidad"
+     ],
+     "abstract_en": "Active methodologies are student-centered and allow students to play a key role in their learning process through active participation. These methodologies have been shown to reduce failure rates and increase student performance. Active learning methodologies need appropriate learning environments for their development. Moreover, if we add the factor of online teaching, the use of technological tools becomes a fundamental element. In this article, we present an online active learning methodology for the subject of Multiagent Systems with the help of virtual notebooks that are available through the Moodle platform. In the ﬁrst stage, students are presented with two real problems in the contexts of health and the Internet of Things (IoT) in which Multiagent Systems can be applied as a solution. Students are grouped in \"learning cells\"where they discuss possible solutions and reach an agreement on a possible design. At the same time, the teacher provides information about similar problems and their solutions through a virtual notebook. Using these notebooks, students can see in a practical way how similar problems have been solved and acquire the theoretical knowledge needed to solve the proposed problem. Once this knowledge is acquired, in a second stage, each “learning cell” reviews the design of its initial solution and can test it through another notebook. To work with these virtual notebooks and the virtual platform, students will need an Internet connection and a web browser. With this active online learning methodology, it is expected to promote the usefulness of multi-agent systems in real problems and to improve the motivation and quality of learning in online subjects.",
+     "institutions": [
+      "Universidad de Zaragoza",
+      "Universitat Politècnica de València"
+     ],
+     "pages": [
+      91,
+      98
      ]
     },
     {
@@ -40063,6 +40844,11 @@
       "Aprendizaje basado en proyectos",
       "diseño y desarrollo ágil",
       "desarrollo dirigido por pruebas de aceptación"
+     ],
+     "abstract_en": "This paper presents a project-based learning experience resulting from the coordination between two subjects of the Degree in Computer Engineering at the Universitat Jaume I, with the main objective of improving practical skills in the use of agile software development methodologies, which are very difficult to acquire in isolated subjects. The proposal consists in a shared project between the subjects Software Design and Software Paradigms, which are taught in the same semester of the fourth year within the Software Engineering intensification. The first subject introduces software design fundamentals, while the second one studies the agile methodology Acceptance Test Driven Development (ATDD). The project was conceived to promote top-down evolutionary design strategies focused on the efficient management of dependencies, driven by user needs formulated in terms of executable acceptance tests written before designing the target code. The specification included the use of web development technologies, mobile applications and cloud services, a context in which rich dependency management scenarios were generated from the dual perspective of software design and validation. In addition to promoting agile culture values, the proposal was aimed to eliminate redundant tasks (present in different projects) and to offer an experience closer to the development of professional solutions. The results of a survey revealed students motivated with a realistic project, as well as a widespread perception of having experienced key principles of agile design and development under conditions of uncertainty.",
+     "pages": [
+      99,
+      106
      ]
     },
     {
@@ -40089,6 +40875,14 @@
       "co-evaluación",
       "Sistemas Operativos",
       "estudio empírico"
+     ],
+     "abstract_en": "In this paper, we present a protocol developed as part of some educational innovation initiatives in Operating Systems subject. The protocol’s goal is incorporating self-evaluation as a formative evaluation mechanism in Operating Systems that fosters in university students of computer science the skills of critical analysis, detection of possible improvements and awareness of their own learning process, all of them of special relevance in the design and implementation of functionalities of Operating Systems. For that purpose, a self-evaluation and co-evaluation protocol was designed for the practical exercises corresponding to three thematic areas in Operating Systems: file systems, memory management, and process management and scheduling. In order to facilitate the coexistence of both evaluation systems, the protocol was applied to part of the students, maintaining the traditional evaluation by the teaching staff in parallel with all the students. Subsequently, an empirical study of precision in self-evaluation and coevaluation of the students was carried out, analyzing the correlation with the traditional evaluation, and the implications of the designed protocol in the final grades obtained. The results allow not only to initially evaluate the designed protocol, but also to know the starting point in self-evaluation and co-evaluation capacities of the students in Operating Systems areas.",
+     "institutions": [
+      "University of A Coruña"
+     ],
+     "pages": [
+      107,
+      114
      ]
     },
     {
@@ -40126,6 +40920,14 @@
       "Colaboración internacional",
       "Recuperación de información",
       "Credibilidad de la información"
+     ],
+     "abstract_en": "In this teaching experience, we present an international collaboration between researchers from a German university and a Spanish university, in which students participate in two Information Science courses. An approach is proposed in which students build their own understanding of technologies by posing a problem in the context of a research project. The area of interest in which the challenge is proposed is oriented towards how to help end-users of information technologies to establish the credibility of information. To this end, work has been done with online content related to the COVID-19 pandemic.",
+     "institutions": [
+      "Universidade de Santiago de Compostela"
+     ],
+     "pages": [
+      115,
+      122
      ]
     },
     {
@@ -40150,6 +40952,14 @@
       "ANECA",
       "SIC",
       "Euro-Inf"
+     ],
+     "abstract_en": "Euro-Inf is a quality label granted by the european agency EQANIE, through the spanish ANECA agency, to university degrees in computer science in the EHEA. To earn it, it is necessary to demonstrate that certain requirements of quality, relevance, transparency and mobility are reached by degree’s students. A complex process requiring a large amount of resources is required in order to grant the Euro-Inf. It is necessary to analyze 29 learning outcomes, to select the subjects covering these results, to prepare a report where these decisions are justiﬁed based on evidences where all the involved agents (students, professor, administrative stuff, employers, etc.) must participate, and to prepare the visit of an expert panel review. This work collects the experience gathered by the ﬁrst center in Spain to obtain the Euro-Inf label (recently renewed). The aim is to help other centers to understand how the certiﬁcation process works, and to share an experience that can be useful to apply for accreditations of this type. It details the process followed to cover the learning outcomes with speciﬁc subjects, as well as the procedure to prepare a report agreed between all parties together with the required evidences, how the Euro-Inf learning outcomes have been addressed, and some ﬁnal recommendations.",
+     "institutions": [
+      "Universidad de Murcia"
+     ],
+     "pages": [
+      123,
+      130
      ]
     },
     {
@@ -40176,6 +40986,14 @@
       "tamaño grupo alumnos",
       "evaluación docente",
       "adaptación de metodologías"
+     ],
+     "abstract_en": "The state of alarm caused by COVID-19 has led to an unprecedented situation in the university environment that has affected all levels. From the teaching point of view, the suspension of face-to-face activities and the immediate change to the virtual modality caused a hasty adaptation of the teaching materials to adjust to the new scenario; it was also necessary to rethink the evaluation system. The disparity in the number of students enrolled in the different university degrees conditions the design and application of methodologies and their corresponding evaluation process. In this work, the academic results of two degrees in the technological -with important differences in the number of students enrolled- area are exposed . These results show that both degrees experienced notable variations in the number of passed compared to previous courses. A subject of each degree related to programming learning is analyzed to see what strategies the teaching staff have applied in such a situation and what differences were observed in the academic results.",
+     "institutions": [
+      "Universidad de A Coruña"
+     ],
+     "pages": [
+      131,
+      138
      ]
     },
     {
@@ -40209,6 +41027,14 @@
       "Interacción persona-ordenador",
       "usabilidad",
       "diseño de interfaces"
+     ],
+     "abstract_en": "In most of the Computer Engineering Degrees there is at least one subject about Human-Computer Interaction. The concept of usability is the central axis to design interfaces that satisfy users’ needs. Although concepts like User Experience are raising in the industry, it is hard to see usability as a relevant topic. As in industry, students do not appreciate the importance of usable interface designs. The contribution of this article is the description of a methodology based on a project learning process conducted in the Universitat de València within the User Environments course to motivate the learning of how to evaluate usability. In groups of 5 to 8 people, the students work to apply one of the usability evaluation techniques on a real web site. At the end of the activity, each group explains to the rest the details of the technique, the results, and its advantages and disadvantages. The data obtained through student surveys and the analysis of the qualifications show that motivation is higher than in other activities, and that the objectives and competencies have been achieved.",
+     "institutions": [
+      "Universitat de València"
+     ],
+     "pages": [
+      139,
+      146
      ]
     },
     {
@@ -40243,6 +41069,15 @@
       "andamiaje",
       "plantillas",
       "google apps script"
+     ],
+     "abstract_en": "In computer science studies, it is common to write collaborative reports as the culmination of practical works. This activity requires more than just using a good editor in the cloud, as students' difficulties in writing, both individually and in teams, are well known. Document templates are widely used, both in the industry and in university practical works. They make it easier to understand the scope and size of the task to be performed. In addition, they provide a very interesting scaffolding that helps to structure complex documents, making the results more comprehensible. Thus, they facilitate individual and collaborative writing. The templates can be complemented with relevant examples made by students or reviewed by teachers. To promote real collaborative writing we provide clones, or copies, of templates in the cloud to our student teams. If we need to handle many clones manually the associated task may discourage us. In the case of Google Drive documents, simple functions can be programmed in Google Apps Script to automate clone management tasks. In addition, thanks to the version history, we can know how much and when the writers of a document have contributed.",
+     "institutions": [
+      "Universidad de La Rioja",
+      "Universidad del País Vasco/Euskal Herriko Unibertsitatea"
+     ],
+     "pages": [
+      147,
+      154
      ]
     },
     {
@@ -40277,6 +41112,14 @@
       "prácticas externas",
       "relación universidad-empresa",
       "entorno virtual"
+     ],
+     "abstract_en": "The Bachelor’s Degree in Computer Engineering of Universitat Jaume I integrates the external internships and the Final Degree Project in a single subject, in which students develop a project during their internship in a company. In order to improve the information that the students receive related to the available projects, a ‘Presentation Day of Collaborating Companies’ has been organized, which consisted on a short presentation of each company. With the increment of participating companies, it was necessary to change the format of the conference to a fair. This format has shown to be more agile and to facilitate communication between professionals and students. In the 2020/2021 academic year, due to the health emergency, the fair was held online. This paper explains the process to organize both face-to-face and virtual fairs, the encountered difﬁculties and the results of both experiences. The analysis of the data collected shows a high degree of satisfaction of the attendees with the event in general and with the fair format in particular.",
+     "institutions": [
+      "Instituto de Nuevas Tecnologías de la Imagen"
+     ],
+     "pages": [
+      155,
+      162
      ]
     },
     {
@@ -40313,6 +41156,14 @@
       "autómatas finitos",
       "expresiones regulares",
       "algoritmos genéticos"
+     ],
+     "abstract_en": "Moodle questionnaires are a convenient way to face the online assessment, so relevant in these pandemic times. Unfortunately, their preparation is slow, cumbersome, and prone to mistakes. In addition to designing the question, then it has to be introduced in Moodle. If the question has images, it is necessary to create and upload them to Moodle. It is also necessary to conﬁgure the grades associated with the correct answer and the incorrect alternative options. If this process has to be repeated with many questions, the time required ends up being prohibitive. In this work, a tool is presented that solves all these problems, allowing the automatic and massive generation of questions for the evaluation of algorithms for obtaining ﬁnite automata from regular expressions. The evaluation of these algorithms is relevant in both formal languages and compiler design subjects. With a genetic algorithm, exercises of conﬁgurable complexity are searched, after which the text, tables and associated images are generated for the massive loading of all the questions generated. The main impact of the use of this tool is in the enormous reduction of the time in the preparation of questions, replacing hundreds or thousands of interactions with Moodle forms, for a few steps.",
+     "institutions": [
+      "Universidad de Burgos"
+     ],
+     "pages": [
+      163,
+      170
      ]
     },
     {
@@ -40338,6 +41189,14 @@
       "Visualización del software",
       "procesadores de lenguajes traductores dirigidos por la sintaxis",
       "enseñanza de la informática"
+     ],
+     "abstract_en": "In this work, we present a visualization tool aimed at supporting students’ comprehension of syntax directed translators concepts by providing graphical representations of such abstract concepts. The tool is made up of two parts: a visualization interface and an API. The visualization interface provide teachers and students with a graphical representation of the execution process of the syntax directed translator. This representation provide a detailed view of the executed semantic actions and the values of the symbol attributes. The API allows the user to annotate the speciﬁcation of the syntax directed translator. Thus, its execution generates a trace that will be used by the interface to produce the visualization. This division between the interface and the API supports the independence between the visualizations and the parser generator tool, avoiding some of the limitations identiﬁed in other existing tools.",
+     "institutions": [
+      "Universidad Rey Juan Carlos"
+     ],
+     "pages": [
+      171,
+      178
      ]
     },
     {
@@ -40377,6 +41236,14 @@
       "búsqueda heurística",
       "inteligencia artiﬁcial",
       "ingeniería informática. 1"
+     ],
+     "abstract_en": "Heuristic Search (HS) is one of the classical and most studied ﬁelds in Artiﬁcial Intelligence, and a core subject of the degree in Computer Science. HS consists of ﬁnding the optimal path to a target state, given some initial conditions, and using a heuristic function that guides the search trough the space of possible states. Usually, this is a computationally hard problem, and thus of great interest for both academical and industrial purposes. In this work, it is described a new methodology to learn heuristic search based on gamiﬁcation. In particular, this strategy uses GVG-AI, a video games controller development framework, and it has been applied in the degrees of Computer Science of the University of Granada (Spain) during the years 2018-19, 2019-20, and 2020-21. This methodology, based on the individual work and the learning through the game, has allowed to adapt the teaching of this subject to online courses with minimal changes in the teaching organization. Moreover, there is no signiﬁcant differences in the grades of both teaching methods, suggesting the robustness of the proposed methodology in extraordinary scenarios of online teaching.",
+     "institutions": [
+      "Universidad de Granada"
+     ],
+     "pages": [
+      179,
+      186
      ]
     },
     {
@@ -40424,6 +41291,14 @@
       "learning by doing",
       "didáctica de la informática",
       "motivación del alumnado"
+     ],
+     "abstract_en": "The academic plan in the first year of many bachelor degrees normally includes a course that covers the basics of informatics. In the nautical studies there are students that perceive the course of informatics unconnected to the envisioned career, resulting in low motivation. With the goal of boosting motivation and contextualize to the center of interest, we implemented a project-based learning methodology. The methodology proposes projects performed in small groups, with the objective to create a functional computer program that solves a problem in the nautical field. The students are required to elaborate a reflective learning diary to consolidate and extend learning through reflection and to be aware of the learned skills. At the end of the course, the projects are presented in front of the class. The satisfaction of the students and their perception of the learned material was measured using questionnaires and was compared to the control group, which followed an expository methodology. The results show that the projectbased methodology yields greater satisfaction of the students and perception of deeper acquired knowledge. The proposed methodology can be easily adapted to other degrees with moderate presence of information and communication technologies, being necessary to adapt the center of interest. To ease this task, we make the resources publicly available.",
+     "institutions": [
+      "Universitat Politècnica de Catalunya"
+     ],
+     "pages": [
+      187,
+      194
      ]
     },
     {
@@ -40449,6 +41324,14 @@
       "Segregación",
       "género",
       "techo de cristal"
+     ],
+     "abstract_en": "In the academia, the presence of women decreases as the academic rank increases. Everything points to a vertical gender segregation –glass ceiling– in the research career and horizontal segregation in certain scientiﬁc and technological areas. There is signiﬁcant evidence of gender imbalances among students, but also among teaching and research staff, especially in certain areas of knowledge such as science and technology. In this contribution, the ofﬁcial data of the University of A Coruña are analyzed to know the evolution of the research staff, attending mainly to proportion, rank and associated center. Likewise, we will look for possible matches with the number of students (men and women) enrolled in such centers to analyze the effect of the lack of references. The results of the study reinforce the evidence of a still existing imbalance in the scientiﬁc and technological ﬁeld, with special incidence in some areas, among them Computer Science. The results show the lack of female vocations in scientiﬁc and technological studies, as well as the long-term career they face until they successfully practice a profession in this ﬁeld.",
+     "institutions": [
+      "Universidade da Coruña"
+     ],
+     "pages": [
+      195,
+      201
      ]
     },
     {
@@ -40484,6 +41367,14 @@
       "trabajo en equipo",
       "aprendizaje significativo",
       "evaluación holística"
+     ],
+     "abstract_en": "Currently there are many methodological proposals in the design of activities and assessment tests. Nevertheless, designing assessment tests in a correct and proper way, is and it has been quite a challenge for teachers. This paper presents a practical case in which the students’ assessment was ﬁrstly carried out by means of a real problem solving test for each student.Afterwards, the students had to work in pairs and ﬁnally in groups to get to the solution of the given problem. The development of this experience has been qualitatively satisfactory for both students and teachers, as it proves the advantage of using individual technical skills and cross curricular competencies for groups thanks to this learning and assessing methodology.",
+     "institutions": [
+      "Universidad de Castilla-La Mancha"
+     ],
+     "pages": [
+      203,
+      210
      ]
     },
     {
@@ -40508,6 +41399,14 @@
       "aprendizaje cooperativo",
       "enseñanza virtual",
       "innovación docente"
+     ],
+     "abstract_en": "A new teaching experience is presented about a subject of Mobile Devices Programming in a Non- Informatics environment of Engineering Degrees in the 2020/21 academic year. The design, implementation, and assessment of an elective course are shown. Students who have previously taken only a 6-credit course in Fundamentals of Programming undertook the teaching. The experience was an important challenge as most students had no other previous programming experience than this compulsory subject, which is insufficient to take on the development of a complete programming project. In addition, confinement measures due to the Covid- 19 epidemic have made it extremely difficult to conduct face-to-face classes, leading to virtual teaching for a part of the term. The course is based on the techniques of Project-Based Learning (PBL) and Cooperative Learning (CL), in addition to digitizing all content and activities in the virtual classroom environment. The results obtained are very positive, both in academic performance and in students’ satisfaction. As part of their training, students worked on a Covid-19 simulation app that reproduces some of the epidemic spread models which was rated very positively.",
+     "institutions": [
+      "Universitat Politècnica de Catalunya"
+     ],
+     "pages": [
+      211,
+      218
      ]
     },
     {
@@ -40562,6 +41461,14 @@
       "emociones",
       "educación secundaria",
       "educación primaria"
+     ],
+     "abstract_en": "This paper presents a study of the emotions that are produced in pre-university students when performing Computational Thinking activities. Two strategies are compared in which the guided and discovery methodologies are interspersed. It is concluded that positive and ambiguous emotions are mainly produced, while negative ones have relatively low intensity. It is also observed in relation to the modalities, that in secondary, girls seem to show less intensity in positive and ambiguous emotions and a slight increase in negative ones. Regarding the two strategies used, no signiﬁcant differences were observed at any time above the mean.",
+     "institutions": [
+      "Universidad de La Laguna"
+     ],
+     "pages": [
+      219,
+      226
      ]
     },
     {
@@ -40584,6 +41491,14 @@
       "aprendizaje profundo",
       "prácticas",
       "experiencia docente"
+     ],
+     "abstract_en": "Due to the impact of Deep Learning both in industry and academia, there is a growing demand of graduates with skills in this ﬁeld, and Universities are starting to offer courses that include Deep Learning subjects. Hands-on assignments that teach students how to tackle Deep Learning tasks are an instrumental part of those courses. However, most Deep Learning assignments have two main drawbacks. First, they use either toy datasets that are useful to teach concepts but whose solutions do not generalise to real problems, or employ datasets that require specialised knowledge to fully understand the problem. Secondly, most Deep Learning assignments are focused on training a model, and do not take into account other stages of the Deep Learning pipeline, such as data cleaning or model deployment. In this work, we present an experience in an Artiﬁcial Intelligence course where we have tackled the aforementioned drawbacks by using datasets from the regional council where our University is located. Namely, the students of the course have developed several computer vision and natural language processing projects; for instance, a news classiﬁer or an application to colourise historical images. We share the workﬂow followed to organise this experience, several lessons that we have learned, and challenges that can be faced by other instructors that try to conduct a similar initiative.",
+     "institutions": [
+      "Universidad de La Rioja"
+     ],
+     "pages": [
+      227,
+      234
      ]
     },
     {
@@ -40623,6 +41538,14 @@
       "APIs REST",
       "desarrollo web",
       "framework"
+     ],
+     "abstract_en": "Web development is currently one of the most prominent ﬁelds in the computing industry, both local and international. Database management and usage stands out as a highly related ﬁeld, though it is often taught independently. In this work we introduce Silence, a framework whose goal is to allow for a joint teaching of databases and web development. Silence provides a uniﬁed environment for developing relational databases to store an application’s data, and web applications that use such databases through a modern RESTful API. Silence greatly simpliﬁes the process of deploying RESTful endpoints to interact with a database, resulting in a more agile web development learning process and in a very clear distinction between back-end and front-end. Furthermore, Silence is oriented towards project-based learning, offering self-contained projects that are easy to develop, deploy and evaluate. Our framework is currently actively used by more than 500 students in three different degrees, and it is freely available as open source software.",
+     "institutions": [
+      "Universidad de Sevilla"
+     ],
+     "pages": [
+      235,
+      242
      ]
     },
     {
@@ -40644,6 +41567,14 @@
       "Sistemas interactivos de respuesta",
       "estrategias pedagógicas",
       "gamificación"
+     ],
+     "abstract_en": "Interactive response systems are very popular learning tools at all educational levels. From their original versions, based on the use of speciﬁc devices called ’clickers’, to the current platforms that make use of mobile devices, they have been a widely adopted technology in higher education. Potentially, there are different strategies to employ these tools for pedagogical purposes, and these different methodologies sometimes pursue very different objectives. However, many of the existing commercial solutions tend to advertise only gamiﬁcation-based competitive dynamics in the form of quizzes, and the data collected in this paper from a multidisciplinary group of faculty also show that this is clearly the predominant use. This paper highlights the beneﬁts that can be obtained by applying additional methodologies, showing that there are other valid possibilities beyond quizzes, such as their integration with explanations, the possibilities to launch group discussions or their suitability for just in time teaching. Finally, the paper also provides a quick guide for using these strategies with interactive response systems.",
+     "institutions": [
+      "Universidad de Murcia"
+     ],
+     "pages": [
+      243,
+      250
      ]
     },
     {
@@ -40682,6 +41613,15 @@
       "Agenda 2030",
       "Gestión de proyectos",
       "Responsabilidad ética y profesional"
+     ],
+     "abstract_en": "Many universities have included the goals associated with the UN 2030 Agenda in their strategic thinking. Some of them have explicitly stated their desire to promote and encourage the inclusion of specific aspects of the Sustainable Development Goals (SDGs) in their curricula. In the case of the Degree in Computer Science, where the vast majority of the subjects are oriented to the development of technical and transversal competences included in their respective curricula, it is not easy to find space to add new objectives or contents. For this reason, a teaching experience has been conceived, designed and deployed in the Project Management subject that brings students of the Degree in Computer Science at the Universities of the Basque Country and La Rioja closer to the SDGs. This work presents the development of a subject in which students have a contact with the SDGs while they manage and develop a sequence of projects in which they will build a website aimed at raising awareness among their peers. The experience has a multi-year perspective, so that students of successive academic years build on the work carried out by their predecessors in previous courses.",
+     "institutions": [
+      "Universidad del País Vasco/Euskal Herriko Unibertsitatea",
+      "Universidad de La Rioja"
+     ],
+     "pages": [
+      251,
+      258
      ]
     },
     {
@@ -40716,6 +41656,14 @@
       "fiabilidad",
       "auto-percepción",
       "motivación"
+     ],
+     "abstract_en": "There are many studies that evaluate the difﬁculty of computer programming courses for students, at all levels. We have observed that, in our university, dropout in the introductory computer programming subject tends to be greater in those students less related to computing or telecommunications engineering. Serveral studies establish a correlation between students learning performance and their personal perception of comptence in programming. In order to be able to act appropriately and try to prevent failure, it is essential to make a good prior diagnosis of the students. There are serveral surveys to assess the attitude of students to programming, however, most of these surveys are either not available or are surveys in English. In any case, before being able to use any of them, it is necessary to validate them for our cultural context. In this paper we present the adaptation and validation of the Computer Programming Attitude Scale (CPAS) instrument for university students. After performing the exploratory factor analysis, we can conclude that it presents adequate psychometric properties to be used in the Spanish university population.",
+     "institutions": [
+      "Universitat Rovira i Virgili"
+     ],
+     "pages": [
+      259,
+      266
      ]
     },
     {
@@ -40758,6 +41706,14 @@
       "Aprendizaje Basado en Proyectos",
       "educación asíncrona",
       "herramientas de gestión de proyectos"
+     ],
+     "abstract_en": "During the second semester of the 2019-20 academic year, the COVID-19 pandemic led to the conﬁnement of society, including university students. This situation forced degree courses to quickly adapt their methodological model to a virtual environment. The virtualisation of subjects could entail a series of additional obstacles for students: greater complexity in managing teamwork, difﬁculties in synchronous monitoring of sessions, problems in adapting to the change of medium or the risk of increasing the workload, among others. This paper presents the adaptation made by the subject of Object Oriented Design and Programming in which Project-Based Learning is the backbone. The changes applied were both technological, to facilitate the management of online projects and synchronous and asynchronous communication with students, and methodological, introducing strategies of online educational models, such as asynchronous work with synchronous meetings, monitoring with feedback or evaluation through interviews. The academic results obtained by the students show an improvement that satisﬁes the teachers, and the student satisfaction surveys reﬂect a positive assessment of the changes implemented.",
+     "institutions": [
+      "Universitat Ramon Llull"
+     ],
+     "pages": [
+      267,
+      274
      ]
     },
     {
@@ -40796,6 +41752,14 @@
       "Ingeniería de la Salud",
       "dinámica en sesiones prácticas",
       "trabajo en grupo"
+     ],
+     "abstract_en": "The recently created Degree in Health Engineering was originated from the idea of covering the need of knowledge related to Computer Engineering within the healthcare industry. In this degree, last-year students can take an optional subject titled Rehabilitation and Disabity aid systems, which has a fundamental role for the design of systems focused on both rehabilitation and providing support and aiding patients with certain difﬁculties. This paper describes the methodology of this subject’s lab classes, which are based on the concept of project-based learning methodology. The different laboratory sessions are divided into two blocks, differentiating between introductory sessions to fundamental contents and hardware devices, and a block where students develop a group project related to rehabilitation or disability aid with the concepts and knowledge acquired in the introductory session plus other literature research conducted by them, which is later documented using an IEEE manuscript template. This teaching approach has been very well received and has increased the motivation of the students, leading many of them to continue working in the same topic for their Final Degree Project. The proposed approach plays a key role in future Health Engineers both in terms of education and as a future ﬁeld of employment.",
+     "institutions": [
+      "Universidad de Sevilla"
+     ],
+     "pages": [
+      275,
+      278
      ]
     },
     {
@@ -40822,6 +41786,14 @@
       "Prácticas",
       "Sistemas de tipo",
       "API de desarrollo"
+     ],
+     "abstract_en": "The teaching of compilers must face different difﬁculties, among them the level of abstraction of the concepts that are handled and the development effort on the part of the students when working on the projects proposed in this type of subjects. This paper presents an API dedicated to the development of type systems. It does not prevent students from facing the complexity of developing a type system, but it does facilitate the task by offering a basic infrastructure for manipulating type expressions by contemplating various programming paradigms. Although this work is still in progress, a preliminary evaluation with an analytical approach has been carried out and has given promising results.",
+     "institutions": [
+      "Universidad Rey Juan Carlos"
+     ],
+     "pages": [
+      279,
+      282
      ]
     },
     {
@@ -40859,6 +41831,14 @@
       "Aprendizaje basado en proyectos",
       "Sistemas ciberfísicos",
       "Informática industrial"
+     ],
+     "abstract_en": "The study of cyber-physical systems within the framework of the Industrial Computer Science subject is not particularly appealing to students of the computer engineering degree. This aspect is reﬂected in the satisfaction surveys that students ﬁll out each year. Other subjects such as web programming, artiﬁcial intelligence or security are more attractive a priori for students. With the aim of improving student motivation and involvement, the simulation tool MATLAB and Simulink has been incorporated in academic years 19- 20 and 20-21 to develop part of the skills. The positive results obtained indicate that this is the way forward. Furthermore, it is expected that complementing the simulation tool with mockups (based on Arduino hardware) that allow students to experience the physical part, will result in a more complete and attractive learning experience for students. The article presents two relevant contributions for the community. Firstly, it presents the methodology followed to establish a collaboration framework between the university and leading companies in the cyber-physical systems sector. Secondly, it presents the methodology used to incorporate new technologies, align them with learning objectives and adapt evaluation criteria, in order to improve the learning experience of students.",
+     "institutions": [
+      "Mondragon Unibertsitatea"
+     ],
+     "pages": [
+      283,
+      286
      ]
     },
     {
@@ -40918,6 +41898,15 @@
       "vídeos interactivos",
       "informática",
       "multimedia"
+     ],
+     "abstract_en": "Over the last few years, especially in 2020 and 2021, where COVID-19 has forced us to move to a blended or online teaching methodology, we have been able to see how multimedia resources have played a key factor in transmitting knowledge and assisting in training processes. If we add to these multimedia resources the characteristic of interactivity, we can improve the students’ attention, favor active learning, promote the mechanisms of regulation of autonomous learning and work on the students’ metacognition. This work presents an experience where the active participation of university students in the evaluation process itself is addressed, as a means to develop their capacity for lifelong learning. For this purpose, an online assessment strategy based on learning has been designed and developed. It is based on the use of interactive multimedia objects and ensures sustainability over time through the reuse of materials.",
+     "institutions": [
+      "Universitat de València",
+      "Universitat Jaume I"
+     ],
+     "pages": [
+      287,
+      290
      ]
     },
     {
@@ -40955,6 +41944,14 @@
       "Clase invertida",
       "metodologías activas",
       "grado informática. 1"
+     ],
+     "abstract_en": "As information consumption habits change, higher education is facing the challenge of transforming the teaching experience in order to maximize student involvement and motivation. This transformation, based on multimedia content and the continuous control of knowledge acquisition by students, has been accelerated by the forced digitalisation caused by the Covid19 pandemic. Among the different paradigms, the inverted class is one of the most studied and relevant transformation alternatives. This work presents the preliminary results of a case study of an implementation at scale of the inverted classroom -in twelve subjects from different academic courses- in a computer engineering degree during the 2020/21 academic year. The main motivation behind the transformation is presented, how the resources and training of the teaching staff have been enabled, the teaching methodology applied (focused on multimedia content and control of the concepts acquired) and the evaluation of the obtained results. For the evaluation, surveys speciﬁcally designed for the involved teaching staff and students have been carried out.",
+     "institutions": [
+      "Mondragon Unibertsitatea"
+     ],
+     "pages": [
+      291,
+      294
      ]
     },
     {
@@ -40980,6 +41977,14 @@
       "SQL",
       "gamificación",
       "aprendizaje activo"
+     ],
+     "abstract_en": "Freewheeling Travelers is a gamiﬁed learning activity that aims to help students to practice SQL in an interactive and entertaining manner. FWT turns students into tourists and offers them everyday situations of a traveller, which they will experience through SQL. This paper describes the ﬁrst experience of using FWT, reporting improved academic performance and motivation of students in a Database Systems subject.",
+     "institutions": [
+      "Universidad de Valladolid"
+     ],
+     "pages": [
+      295,
+      298
      ]
     },
     {
@@ -41046,6 +42051,14 @@
       "motivación alumnado",
       "Mlearning",
       "Kahoot"
+     ],
+     "abstract_en": "Due to the rise of remote university training, it is common for theoretical lectures to result in a monologue by the professor with low student participation. There is little use of the tools available to participate in the class: instant messaging, microphone or ’raise your hand’ functions. This situation is even worse when the ratio of students is high and, therefore, it is more complicated to communicate with all of them, as well as to know if they are assimilating the concepts. This paper describes the teaching experience in the Computer Architecture course of incorporating a mobile e-learning tool (M-learning), speciﬁcally, Kahoot. This tool allows the teacher to propose participatory activities in the classroom to reinforce learning and increase student participation. A study has been carried out to determine whether the use of Kahoot has stimulated the learning of the Computer Architecture subject and whether it has improved the students’ ﬁnal overall grade.",
+     "institutions": [
+      "Universidad de Almería"
+     ],
+     "pages": [
+      299,
+      302
      ]
     },
     {
@@ -41090,6 +42103,14 @@
       "sistema en tiempo real",
       "red inalámbrica",
       "XBee"
+     ],
+     "abstract_en": "This article presents a laboratory practice taught by project-based learning methodology whose main objective is to acquire the ability to program microcontrollers for the design and implementation of a low-power wireless communication network in the field of industrial communications. This project is developed during the practical sessions of the Industrial Communications subject of the Máster Universitario en Sistemas Inteligentes en Energía y Transporte, whose skills include the ability to plan the communication network installation in industrial environments, as well as the application of the knowledge acquired in the resolution of multidisciplinary problems. The laboratory project exposed in this work covers both skills because it proposes to establish a hierarchical control network in industrial communications through the programming microcontrollers, addressing the development of embedded real time systems. The devices used to establish the sensor network are XBee modules connected to a UART of an ARM Cortex-M0 microcontroller to establish asynchronous serial communication between the XBee module and the microcontroller. The network’s architecture is based on a star-shaped topology. The central XBee module is connected through a Virtual COM port to a PC. A user interface is executed on the PC; it is developed in C# language using the Visual Studio environment based on a graphical interface Windows Forms.",
+     "institutions": [
+      "Universidad de Sevilla"
+     ],
+     "pages": [
+      303,
+      306
      ]
     },
     {
@@ -41128,6 +42149,14 @@
       "semipresencialidad",
       "Fundamentos de Informática",
       "dinámica de aprendizaje"
+     ],
+     "abstract_en": "The world has changed due to the emergence of the new virus from the coronavirus family (COVID- 19), which was declared as a pandemic a few months after its appearance. COVID-19 has had a high impact in every single ﬁeld, including education and teaching. The safety measures and prevention protocol against COVID-19 has involved an adaptation process in the education, particularly in the university. This article is focused on how the pandemic has affected the Computer Science subject in the ﬁeld of the Industrial Chemical Engineering Degree at the University of Seville. In this subject, students are introduced to the basic concepts of computer science, including operating systems, databases and computer networks, as well as a set of laboratory sessions dedicated to programming in C language. The current situation has led to a blended learning in the subject during the 2020/2021 academic year, affecting both the methodology and theoretical-practical contents. The present paper describes the changes performed as a consequence to adapt the subject content to blendedness, reporting results in terms of evaluation marks and also at students’ motivation level.",
+     "institutions": [
+      "Universidad de Sevilla"
+     ],
+     "pages": [
+      307,
+      310
      ]
     },
     {
@@ -41196,6 +42225,14 @@
       "TFM",
       "TIC",
       "videoarte"
+     ],
+     "abstract_en": "With the aim of achieving a tolerant and egalitarian society, which respects basic human rights and especially the right of equality between men and women, is essential an effective involvement of the university community, as a whole, in critical reﬂection and by developing speciﬁc actions. Aligned with this challenge, a teaching innovation project, named «Voces y letras contra la violencia: imaginarios literarios y creación en videoarte», is committed to the application of service-learning methodology in Digital Humanities to strengthen the students commitment to respect, nonviolence, equality and solidarity as fundamental principles in coexistence. This paper describes the results of a master’s thesis under which a distributed digital platform has been developed to link video art and literature related to the project.",
+     "institutions": [
+      "Universitat de València"
+     ],
+     "pages": [
+      315,
+      318
      ]
     },
     {
@@ -41229,6 +42266,14 @@
       "Capstone Project",
       "assessment",
       "computer science"
+     ],
+     "abstract_en": "A capstone project is an extensive learning experience traditionally developed during a student’s final academic year. Assessing such a complex assignment involves several challenges and is usually based upon the evaluations of at least two different people: the capstone project advisor, and one or more other assessors. Quantitative studies comparing only different assessors' grades and qualitative studies investigating the origin of possible discrepancies have been conducted. In both cases, contradictory conclusions were reached. The objective of this study is to analyze the factors that are given consideration by assessors of engineering capstone projects and the influence of these factors on the discrepancies between different assessors’ opinions of the same project. This study quantitatively examined 162 computer science engineering capstone projects developed by one student and supervised by one advisor. Each project was assessed by the project advisor and a committee. For each project, the advisor and the committee were asked to complete an additional questionnaire on product characteristics, student competences, and project supervision. Competences demonstrated by the student were found to be the most relevant element when a capstone project was evaluated by the advisor and the committee; product characteristics were found to be second in influence. Furthermore, advisors grant minor significance to the advisor-involvement component. Discrepancies between grades seem to be associated with those aspects to which one assessor has access, while the other does not, such as student skills demonstrated during project development or their performance in the oral defense. Both the advisor’s and the committee’s perspectives are important in the assessment of this complex task and they complement one another.",
+     "institutions": [
+      "Universidad de La Rioja"
+     ],
+     "pages": [
+      319,
+      319
      ]
     },
     {
@@ -41295,6 +42340,14 @@
       "ICT",
       "Gender diversity",
       "Self-efficacy in STEM"
+     ],
+     "abstract_en": "Science, Technology, Engineering, and Mathematics (STEM) are key disciplines towards tackling the challenges related to the Sustainable Development Goals. However, evidence shows that women are enrolling in these disciplines in a smaller percentage than men, especially in Engineering related fields. As stated by the United Nations Women section, increasing the number of women studying and working in STEM fields is fundamental towards achieving better solutions to the global challenges, since the potential for innovation is larger. In this paper, we present the Girls4STEM project, which started in 2019 at the Escola Tècnica Superior d’Enginyeria de la Universitat de València, Spain. This project works towards breaking the stereotypes linked to STEM fields, addressing both boys and girls aged from 6 to 18, but especially trying to open the range of career options for young girls through interaction with female STEM experts. The goal is to spark girls’ interest in STEM disciplines from childhood, so that they become more self-confident in these areas. To achieve this goal, the project is built over three main actions: the Girls4STEM Family Talks, where students, families, and teachers participate; the Girls4STEM Professional Talks, where the target is a general audience; and the Initial Training Seminars for teachers. Short-term results are here presented, showing that aspects related to self-perception and perception from others (family, teachers) play a significant role. Moreover, these results also indicate that there may not be a general understanding of which disciplines are included in STEM.",
+     "institutions": [
+      "Universitat de València"
+     ],
+     "pages": [
+      321,
+      321
      ]
     },
     {
@@ -41323,6 +42376,14 @@
      "keywords": [
       "learning analytics",
       "cloud computing"
+     ],
+     "abstract_en": "Cloud computing instruction requires hands-on experience with a myriad of distributed computing services from a public cloud provider. Tracking the progress of the students, especially for online courses, requires one to automatically gather evidence and produce learning analytics in order to further determine the behavior and performance of students. With this aim, this paper describes the experience from an online course in cloud computing with Amazon Web Services on the creation of an open-source data processing tool to systematically obtain learning analytics related to the hands-on activities carried out throughout the course. These data, combined with the data obtained from the learning management system, have allowed the better characterization of the behavior of students in the course. Insights from a population of more than 420 online students through three academic years have been assessed, the dataset has been released for increased reproducibility. The results corroborate that course length has an impact on online students dropout. In addition, a gender analysis pointed out that there are no statistically signiﬁcant differences in the ﬁnal marks between genders, but women show an increased degree of commitment with the activities planned in the course.",
+     "institutions": [
+      "Instituto de Instrumentación para Imagen Molecular"
+     ],
+     "pages": [
+      323,
+      323
      ]
     }
    ]
