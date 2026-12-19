@@ -52229,7 +52229,6 @@
       {
        "family": "Castaño Álvarez",
        "given": "Asunción",
-       "orcid": "0000-0002-4010-1813",
        "affiliation": "Universitat Jaume I"
       }
      ],
@@ -52311,7 +52310,8 @@
      "authors": [
       {
        "family": "Gómez Mancha",
-       "given": "Alberto"
+       "given": "Alberto",
+       "affiliation": "Universitat Oberta de Catalunya"
       },
       {
        "family": "Marco Galindo",
@@ -52755,26 +52755,32 @@
       {
        "family": "Castaño",
        "given": "M. Asunción",
-       "affiliation": "Universitat Jaume"
+       "orcid": "0000-0002-4010-1813",
+       "affiliation": "Universitat Jaume I"
       },
       {
        "family": "Grangel",
        "given": "Reyes",
-       "affiliation": "Universitat Jaume"
+       "orcid": "0000-0002-4049-3888",
+       "affiliation": "Universitat Jaume I"
       },
       {
        "family": "López",
        "given": "Ángeles",
-       "affiliation": "Universitat Jaume"
+       "orcid": "0000-0002-6433-0565",
+       "affiliation": "Universitat Jaume I"
       },
       {
        "family": "Museros",
-       "given": "Lledó"
+       "given": "Lledó",
+       "orcid": "0000-0001-5521-2666",
+       "affiliation": "Universitat Jaume I"
       },
       {
        "family": "Sanz",
        "given": "Ismael",
-       "affiliation": "Universitat Jaume"
+       "orcid": "0000-0001-9670-5627",
+       "affiliation": "Universitat Jaume I"
       }
      ],
      "pdf": "pdf/JENUI_2025_013.pdf",
@@ -52806,21 +52812,26 @@
       {
        "family": "Martínez Monés",
        "given": "Alejandra",
+       "orcid": "0000-0003-3201-0345",
        "affiliation": "Universidad de Valladolid"
       },
       {
        "family": "Alonso Prieto",
        "given": "Víctor",
+       "orcid": "0000-0001-9647-5286",
        "affiliation": "Universidad de Valladolid"
       },
       {
        "family": "Dimitriadis",
        "given": "Yannis",
+       "orcid": "0000-0001-7275-2242",
        "affiliation": "Universidad de Valladolid"
       },
       {
        "family": "Villagrá Sobrino",
-       "given": "Sara"
+       "given": "Sara",
+       "orcid": "0000-0003-2516-0492",
+       "affiliation": "Universidad de Valladolid"
       },
       {
        "family": "Zurita",
@@ -53172,23 +53183,28 @@
      "authors": [
       {
        "family": "Blesa",
-       "given": "Maria J."
+       "given": "Maria J.",
+       "orcid": "0000-0001-8246-9926"
       },
       {
        "family": "Duch",
-       "given": "Amalia"
+       "given": "Amalia",
+       "orcid": "0000-0003-4371-1286"
       },
       {
        "family": "Marco",
-       "given": "Santiago"
+       "given": "Santiago",
+       "orcid": "0000-0001-7951-3914"
       },
       {
        "family": "Martínez",
-       "given": "Conrado"
+       "given": "Conrado",
+       "orcid": "0000-0003-1302-9067"
       },
       {
        "family": "Serna",
-       "given": "Maria"
+       "given": "Maria",
+       "orcid": "0000-0001-9729-8648"
       }
      ],
      "pdf": "pdf/JENUI_2025_021.pdf",
@@ -53219,6 +53235,7 @@
       {
        "family": "Castaño",
        "given": "M. Asunción",
+       "orcid": "0000-0002-4010-1813",
        "affiliation": "Universitat Jaume I"
       },
       {
@@ -53230,20 +53247,25 @@
       {
        "family": "Castellet",
        "given": "Jorge Vicente",
+       "orcid": "0009-0004-5578-2107",
        "affiliation": "Universitat Jaume I"
       },
       {
        "family": "López",
        "given": "Vicente",
+       "orcid": "0009-0003-2141-7016",
        "affiliation": "Universitat Jaume I"
       },
       {
        "family": "Martín Álvarez",
-       "given": "Iker"
+       "given": "Iker",
+       "orcid": "0000-0002-3337-3298",
+       "affiliation": "Universitat Jaume I"
       },
       {
        "family": "Tauste",
        "given": "Lorenzo Javier",
+       "orcid": "0009-0009-2475-6332",
        "affiliation": "Universitat Jaume I"
       }
      ],
@@ -53349,7 +53371,8 @@
      "authors": [
       {
        "family": "Cachero Castro",
-       "given": "Cristina"
+       "given": "Cristina",
+       "affiliation": "Universidad de Alicante"
       },
       {
        "family": "Conejero",
@@ -53625,7 +53648,9 @@
      "authors": [
       {
        "family": "López Sánchez",
-       "given": "Raúl"
+       "given": "Raúl",
+       "orcid": "0000-0002-5175-4596",
+       "affiliation": "Instituto de Ciencias de la Educación"
       },
       {
        "family": "Fernández Ruzafa",
@@ -53635,7 +53660,9 @@
       },
       {
        "family": "Lopez",
-       "given": "David"
+       "given": "David",
+       "orcid": "0000-0002-7993-3799",
+       "affiliation": "Universitat Politècnica de Catalunya"
       }
      ],
      "pdf": "pdf/JENUI_2025_031.pdf",
@@ -53739,7 +53766,6 @@
       {
        "family": "Carratalá Sánchez",
        "given": "Rocío",
-       "orcid": "0000-0001-8409-2421",
        "affiliation": "Universitat de València"
       },
       {
@@ -53781,11 +53807,15 @@
       },
       {
        "family": "Fernández Edreira",
-       "given": "Diego"
+       "given": "Diego",
+       "orcid": "0000-0001-6906-3374",
+       "affiliation": "Universidade da Coruña"
       },
       {
        "family": "Fernandez Lozano",
-       "given": "Carlos"
+       "given": "Carlos",
+       "orcid": "0000-0003-0413-5677",
+       "affiliation": "Universidade da Coruña"
       }
      ],
      "pdf": "pdf/JENUI_2025_035.pdf",
@@ -53862,7 +53892,8 @@
       },
       {
        "family": "Vázquez Araújo",
-       "given": "Francisco J."
+       "given": "Francisco J.",
+       "affiliation": "Universidade da Coruña"
       },
       {
        "family": "Castro",
@@ -53985,16 +54016,21 @@
      "authors": [
       {
        "family": "López Sánchez",
-       "given": "Raúl"
+       "given": "Raúl",
+       "orcid": "0000-0002-5175-4596",
+       "affiliation": "Instituto de Ciencias de la Educación"
       },
       {
        "family": "Fernández Ruzafa",
        "given": "Josep",
-       "orcid": "0000-0001-9318-3317"
+       "orcid": "0000-0001-9318-3317",
+       "affiliation": "Universitat Politècnica de Catalunya"
       },
       {
        "family": "Lopez",
-       "given": "David"
+       "given": "David",
+       "orcid": "0000-0002-7993-3799",
+       "affiliation": "Universitat Politècnica de Catalunya"
       }
      ],
      "pdf": "pdf/JENUI_2025_040.pdf",
@@ -54160,7 +54196,8 @@
       },
       {
        "family": "Vega",
-       "given": "María Victoria"
+       "given": "María Victoria",
+       "affiliation": "Universidad de Valladolid"
       },
       {
        "family": "Gallego",
@@ -54204,21 +54241,26 @@
       {
        "family": "Lara Bercial",
        "given": "Pedro",
+       "orcid": "0000-0001-8070-3010",
        "affiliation": "Universidad Europea de Madrid"
       },
       {
        "family": "Gaya López",
        "given": "María Cruz",
+       "orcid": "0000-0003-4441-8890",
        "affiliation": "Universidad Europea de Madrid"
       },
       {
        "family": "Martinez Orozco",
        "given": "Juan Miguel",
+       "orcid": "0009-0009-5093-9415",
        "affiliation": "Universidad Europea de Madrid"
       },
       {
        "family": "Lavado Anguera",
-       "given": "Silvia"
+       "given": "Silvia",
+       "orcid": "0009-0009-5030-4524",
+       "affiliation": "Universidad Europea de Madrid"
       }
      ],
      "pdf": "pdf/JENUI_2025_044.pdf",
@@ -54842,7 +54884,6 @@
       {
        "family": "Dapena Janeiro",
        "given": "Adriana",
-       "orcid": "0000-0001-7362-6854",
        "affiliation": "Universidade da Coruña"
       }
      ],
@@ -54930,7 +54971,8 @@
       },
       {
        "family": "Catalán",
-       "given": "Carlos"
+       "given": "Carlos",
+       "affiliation": "Universidad de Zaragoza"
       }
      ],
      "pdf": "pdf/JENUI_2026_013.pdf",
@@ -55074,25 +55116,31 @@
      "authors": [
       {
        "family": "Canovas",
-       "given": "Oscar"
+       "given": "Oscar",
+       "orcid": "0000-0002-6268-6306",
+       "affiliation": "Universidad de Murcia"
       },
       {
        "family": "Dapena Janeiro",
-       "given": "Adriana"
+       "given": "Adriana",
+       "affiliation": "Universidade da Coruña"
       },
       {
        "family": "Escribano Otero",
        "given": "Juan José",
+       "orcid": "0000-0002-6701-6715",
        "affiliation": "Universidad Francisco de Vitoria"
       },
       {
        "family": "Gallego Durán",
        "given": "Francisco J.",
+       "orcid": "0000-0002-6711-8666",
        "affiliation": "Universidad de Alicante"
       },
       {
        "family": "Markiegi",
        "given": "Urtzi",
+       "orcid": "0000-0003-0897-6190",
        "affiliation": "Mondragon Unibertsitatea"
       }
      ],
@@ -55194,7 +55242,8 @@
       },
       {
        "family": "Albusac Jiménez",
-       "given": "Javier Alonso"
+       "given": "Javier Alonso",
+       "affiliation": "Universidad de Castilla-La Mancha"
       }
      ],
      "pdf": "pdf/JENUI_2026_019.pdf",
@@ -55389,7 +55438,8 @@
       },
       {
        "family": "Markiegi",
-       "given": "Urtzi"
+       "given": "Urtzi",
+       "affiliation": "Mondragon Unibertsitatea"
       }
      ],
      "pdf": "pdf/JENUI_2026_023.pdf",
@@ -55441,7 +55491,8 @@
       },
       {
        "family": "Fonollosa",
-       "given": "Jordi"
+       "given": "Jordi",
+       "affiliation": "Universitat Politècnica de Catalunya"
       }
      ],
      "pdf": "pdf/JENUI_2026_024.pdf",
@@ -55601,7 +55652,9 @@
      "authors": [
       {
        "family": "López Sánchez",
-       "given": "Raúl"
+       "given": "Raúl",
+       "orcid": "0000-0002-5175-4596",
+       "affiliation": "Instituto de Ciencias de la Educación"
       },
       {
        "family": "López Álvarez",
@@ -55796,31 +55849,39 @@
      "authors": [
       {
        "family": "Pastor Vargas",
-       "given": "Rafael"
+       "given": "Rafael",
+       "orcid": "0000-0002-4089-9538",
+       "affiliation": "Universidad Nacional de Educación a Distancia"
       },
       {
        "family": "Vilhelm Rios",
-       "given": "Mónica"
+       "given": "Mónica",
+       "orcid": "0000-0002-1430-2291",
+       "affiliation": "Universidad Nacional de Educación a Distancia"
       },
       {
        "family": "Tobarra Abad",
-       "given": "Llanos"
+       "given": "Llanos",
+       "orcid": "0000-0003-2779-4042",
+       "affiliation": "Universidad Nacional de Educación a Distancia"
       },
       {
-       "family": "Sanchez",
-       "given": "Ángeles"
-      },
-      {
-       "family": "Paniagua",
-       "given": "Elvira"
+       "family": "Sanchez-Elvira Paniagua",
+       "given": "Ángeles",
+       "orcid": "0000-0002-3007-3935",
+       "affiliation": "Universidad Nacional de Educación a Distancia"
       },
       {
        "family": "Castrillo de Larreta Azelain",
-       "given": "Maria Dolores"
+       "given": "Maria Dolores",
+       "orcid": "0000-0002-0713-2351",
+       "affiliation": "Universidad Nacional de Educación a Distancia"
       },
       {
        "family": "Rodrigo San Juan",
-       "given": "Covadonga"
+       "given": "Covadonga",
+       "orcid": "0000-0001-8135-3163",
+       "affiliation": "Universidad Nacional de Educación a Distancia"
       }
      ],
      "pdf": "pdf/JENUI_2026_033.pdf",
@@ -55911,7 +55972,8 @@
      "authors": [
       {
        "family": "Dapena Janeiro",
-       "given": "Adriana"
+       "given": "Adriana",
+       "affiliation": "Universidade da Coruña"
       },
       {
        "family": "Escudero",
@@ -55920,7 +55982,8 @@
       },
       {
        "family": "Castro",
-       "given": "Paula M."
+       "given": "Paula M.",
+       "affiliation": "Universidade da Coruña"
       },
       {
        "family": "Iglesia",
@@ -56311,7 +56374,6 @@
       {
        "family": "Rodrigo San Juan",
        "given": "Covadonga",
-       "orcid": "0000-0001-8135-3163",
        "affiliation": "Universidad Nacional de Educación a Distancia"
       }
      ],
@@ -56345,7 +56407,7 @@
       {
        "family": "Farreras",
        "given": "Montse",
-       "affiliation": "Universitat Politècnica de Catalunya"
+       "affiliation": "Universidad Politécnica de Cataluña"
       },
       {
        "family": "Romá",
@@ -56649,7 +56711,8 @@
      "authors": [
       {
        "family": "López Malo",
-       "given": "M. Ángeles"
+       "given": "M. Ángeles",
+       "affiliation": "Universitat Jaume I"
       },
       {
        "family": "Castaño",
@@ -56745,15 +56808,18 @@
       },
       {
        "family": "Pérez Valle",
-       "given": "Beatriz"
+       "given": "Beatriz",
+       "affiliation": "Universidad de La Rioja"
       },
       {
        "family": "Rubio García",
-       "given": "Ángel Luis"
+       "given": "Ángel Luis",
+       "affiliation": "Universidad de La Rioja"
       },
       {
        "family": "Zapata Abad",
-       "given": "María Antonia"
+       "given": "María Antonia",
+       "affiliation": "Universidad de Zaragoza"
       }
      ],
      "pdf": "pdf/JENUI_2026_054.pdf",
