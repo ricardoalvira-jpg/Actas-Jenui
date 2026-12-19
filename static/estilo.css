@@ -116,3 +116,7 @@ pre { background: var(--papel); border: 1px solid var(--linea); padding: .75rem;
   .ficha-revista { grid-template-columns: 1fr; }
   .paginacion { flex-direction: column; gap: .5rem; }
 }
+.aviso-demo { background: #fff4d6; border-bottom: 1px solid #e0c46c; color: #3d2f00; font-size: .9rem; padding: .5rem 0; }
+.aviso-demo a { color: #3d2f00; text-decoration: underline; }
+.letras a { display: inline-block; min-width: 1.75rem; min-height: 1.75rem; line-height: 1.75rem; text-align: center; }
+.descargas-cita { font-size: .95rem; }

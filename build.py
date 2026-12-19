@@ -10,6 +10,7 @@ Lee config.json y data/articulos.json y escribe la web en ./site:
 
 Solo usa la biblioteca estándar de Python 3.9+.  Uso:  python3 build.py
 """
+import urllib.parse
 import datetime
 import html
 import json
@@ -232,7 +233,7 @@ def page(path, title, body, head_extra="", description=None, canonical_es=False)
 {head_extra}</head>
 <body>
 <a class="saltar" href="#contenido">{L('Saltar al contenido', 'Skip to content')}</a>
-<header class="cabecera">
+{DEMO_BANNER() if NOINDEX else ''}<header class="cabecera">
   <div class="marco cabecera-fila">
     <div>
       <p class="editor"><a href="{CFG['publisher_url']}">{E(CFG['publisher'])}</a></p>
@@ -253,7 +254,7 @@ def page(path, title, body, head_extra="", description=None, canonical_es=False)
   <div class="marco">
     <p><strong>{E(CFG['title'])}</strong> · e-ISSN {CFG['issn_online']} · {L('Editada por', 'Published by')} <a href="{CFG['publisher_url']}">{E(CFG['publisher'])}</a>, {E(C('country'))}.</p>
     <p>{L('Salvo indicación en contrario, los contenidos se publican bajo licencia', 'Unless otherwise stated, content is published under a')} <a rel="license" href="{lic['url']}">{E(lic['name'])}</a>{L('', ' licence')}. {E(C('apc'))}</p>
-    <p><a href="{root}politicas.html">{L('Políticas editoriales', 'Editorial policies')}</a> · <a href="{static}oai/static.xml">OAI-PMH</a> · <a href="{static}atom.xml">Atom</a> · <a href="{static}sitemap.xml">{L('Mapa del sitio', 'Sitemap')}</a> · <a href="{root}contacto.html">{L('Contacto', 'Contact')}</a></p>
+    <p><a href="{root}politicas.html">{L('Políticas editoriales', 'Editorial policies')}</a> · <a href="{static}oai/static.xml">OAI-PMH ({L('repositorio estático', 'static repository')})</a> · <a href="{static}atom.xml">Atom</a> · <a href="{static}sitemap.xml">{L('Mapa del sitio', 'Sitemap')}</a> · <a href="{root}contacto.html">{L('Contacto', 'Contact')}</a></p>
   </div>
 </footer>
 {MENU_JS}
@@ -261,6 +262,13 @@ def page(path, title, body, head_extra="", description=None, canonical_es=False)
 </html>
 """
     write(out_path, doc)
+
+
+def DEMO_BANNER():
+    return ('<div class="aviso-demo" role="note"><div class="marco">'
+            + L('<strong>Propuesta de renovación de la web de Actas de las JENUI.</strong> Versión de demostración no oficial, pendiente de validación por AENUI. La web oficial está en <a href="https://aenui.org/actas/">aenui.org/actas</a>.',
+                '<strong>Proposal for a new website for Actas de las JENUI.</strong> Unofficial demonstration version, pending validation by AENUI. The official website is at <a href="https://aenui.org/actas/">aenui.org/actas</a>.')
+            + '</div></div>\n')
 
 
 def write(path, content):
@@ -310,7 +318,8 @@ def bibtex(ed, a):
             f"  year      = {{{ed['year']}}},\n"
             + (f"  pages     = {{{a['pages'][0]}--{a['pages'][1]}}},\n" if a.get("pages") else "")
             + f"  publisher = {{{CFG['publisher']}}},\n"
-            f"  url       = {{{BASE}fichas/{a['id']}.html}}\n}}")
+            + (f"  doi       = {{{a['doi']}}},\n" if a.get("doi") else "")
+            + f"  url       = {{{BASE}fichas/{a['id']}.html}}\n}}")
 
 
 def ris(ed, a):
@@ -322,14 +331,17 @@ def ris(ed, a):
     else:
         lines += [f"T2  - {ed_long(ed)}", f"CY  - {ed['place']}"]
     lines += [f"PB  - {CFG['publisher']}", f"UR  - {BASE}fichas/{a['id']}.html"]
+    if a.get("doi"):
+        lines.append(f"DO  - {a['doi']}")
     if a.get("pdf"):
         lines.append(f"L1  - {PDF_BASE}{a['pdf']}")
     if a.get("pages"):
         lines += [f"SP  - {a['pages'][0]}", f"EP  - {a['pages'][1]}"]
+    lines.append("LA  - es")
     for k in a.get("keywords", []):
         lines.append(f"KW  - {k}")
     if a.get("abstract"):
-        lines.append(f"AB  - {a['abstract']}")
+        lines.append("AB  - " + " ".join(a['abstract'].split()))
     lines.append("ER  - ")
     return "\n".join(lines)
 
@@ -342,6 +354,9 @@ def article_page(ed, a):
     url = BASE + path
     pdf_url = PDF_BASE + a["pdf"] if a["pdf"] else None
     lic = CFG["license"]
+    if LANG == "es":
+        write(f"cita/{a['id']}.bib", bibtex(ed, a) + "\n")
+        write(f"cita/{a['id']}.ris", ris(ed, a) + "\n")
     m = []  # metaetiquetas Highwire Press (Google Scholar) y Dublin Core
     m.append(("citation_title", a["title"]))
     for x in a["authors"]:
@@ -356,6 +371,8 @@ def article_page(ed, a):
           ("citation_abstract_html_url", url)]
     if pdf_url:
         m.append(("citation_pdf_url", pdf_url))
+    if a.get("doi"):   # cuando AENUI asigne DOI (Crossref), basta con añadir "doi" al artículo en data/articulos.json
+        m.append(("citation_doi", a["doi"]))
     if a.get("pages"):
         m += [("citation_firstpage", str(a["pages"][0])), ("citation_lastpage", str(a["pages"][1]))]
     if a.get("keywords"):
@@ -452,6 +469,7 @@ def article_page(ed, a):
   {abstracts}
   <h2>{L('Cómo citar', 'How to cite')}</h2>
   <p class="cita">{cite_apa(ed, a)}</p>
+  <p class="descargas-cita">{L('Descargar la referencia', 'Download the reference')}: <a href="{static}cita/{a['id']}.bib" download>BibTeX (.bib)</a> · <a href="{static}cita/{a['id']}.ris" download>RIS (.ris)</a></p>
   <details><summary>BibTeX</summary><pre>{E(bibtex(ed, a))}</pre></details>
   <details><summary>RIS (Zotero, Mendeley, EndNote)</summary><pre>{E(ris(ed, a))}</pre></details>
   <h2>{L('Licencia', 'Licence')}</h2>
@@ -496,6 +514,9 @@ def volume_page(ed):
         ld["volumeNumber"] = str(ed["volume"])
         ld["isPartOf"] = {"@type": "Periodical", "name": CFG["title"], "issn": CFG["issn_online"]}
     head = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n" if LANG == "es" else ""
+    if LANG == "es":
+        write(f"cita/JENUI_{ed['year']}.bib", "\n\n".join(bibtex(ed, a) for a in ed["articles"]) + "\n")
+        write(f"cita/JENUI_{ed['year']}.ris", "\n".join(ris(ed, a) for a in ed["articles"]) + "\n")
     count = len(ed["articles"])
     noun = L("artículos" if is_journal(ed) else "trabajos", "articles" if is_journal(ed) else "papers")
     info = ed_info_html(ed)
@@ -504,7 +525,7 @@ def volume_page(ed):
 <p class="seccion">{kind}</p>
 <h1>{E(ed_title(ed))}</h1>
 <p class="subtitulo"><span lang="es">{E(ed_long(ed))}</span><br>{E(place_dates(ed))}{'<br>' + info if info else ''}</p>
-<p class="nota">{count} {noun}.</p>
+<p class="nota">{count} {noun}. {L('Referencias de todo el volumen', 'References for the whole volume')}: <a href="{static}cita/JENUI_{ed['year']}.bib" download>BibTeX</a> · <a href="{static}cita/JENUI_{ed['year']}.ris" download>RIS</a></p>
 {full}
 {''.join(parts)}
 <nav class="paginacion" aria-label="{L('Volúmenes', 'Volumes')}">{prev} {nxt}</nav>
@@ -632,7 +653,7 @@ def acerca():
 </dl>
 <h2 id="indexacion">{L('Indexación y difusión', 'Indexing and dissemination')}</h2>
 <ul>{idx}</ul>
-<p>{L('Los metadatos de todos los artículos están disponibles mediante', 'Metadata for all articles are available via')} <a href="{s}oai/static.xml">OAI-PMH</a>, {L('en', 'in')} <a href="{s}atom.xml">Atom</a> {L('y en el', 'and in the')} <a href="{s}sitemap.xml">{L('mapa del sitio', 'sitemap')}</a>, {L('y cada ficha incluye metadatos Dublin Core, Highwire Press (Google Scholar) y schema.org.', 'and each article page includes Dublin Core, Highwire Press (Google Scholar) and schema.org metadata.')}</p>
+<p>{L('Los metadatos de todos los artículos están disponibles mediante', 'Metadata for all articles are available via')} <a href="{s}oai/static.xml">OAI-PMH</a> ({L('repositorio estático, que requiere una pasarela OAI para responder a peticiones del protocolo', 'static repository, which needs an OAI gateway to answer protocol requests')}), {L('en', 'in')} <a href="{s}atom.xml">Atom</a> {L('y en el', 'and in the')} <a href="{s}sitemap.xml">{L('mapa del sitio', 'sitemap')}</a>, {L('y cada ficha incluye metadatos Dublin Core, Highwire Press (Google Scholar) y schema.org.', 'and each article page includes Dublin Core, Highwire Press (Google Scholar) and schema.org metadata.')}</p>
 """
     page("acerca.html", f"{L('Sobre la revista', 'About the journal')} | {CFG['short_title']}", body)
 
@@ -990,6 +1011,16 @@ def sitemap():
     body = "".join(f"<url><loc>{xesc(BASE + u)}</loc></url>\n" for u in urls)
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n")
+    # Antiguas páginas de aenui.org/actas/: redirección en el servidor (Apache) y, por si no se usa, páginas puente
+    OLD = {"indice_e.html": "archivo.html", "indice_i.html": "buscar.html", "pax/about.html": "acerca.html"}
+    write(".htaccess", "# Redirecciones permanentes desde la web anterior (Apache, mod_alias)\n"
+          + "".join(f"Redirect 301 {urllib.parse.urlparse(BASE).path}{o} {BASE}{n}\n" for o, n in OLD.items()))
+    for o, n in OLD.items():
+        target = up(o) + n
+        write(o, f'<!DOCTYPE html>\n<html lang="es"><head><meta charset="utf-8"><title>{E(CFG["title"])}</title>'
+                 f'<meta name="robots" content="noindex"><link rel="canonical" href="{BASE}{n}">'
+                 f'<meta http-equiv="refresh" content="0; url={target}"></head>'
+                 f'<body><p>Esta página se ha trasladado a <a href="{target}">{BASE}{n}</a>.</p></body></html>\n')
     write("robots.txt", "User-agent: *\nDisallow: /\n" if NOINDEX
           else f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
 
@@ -1039,10 +1070,7 @@ def oai_static():
         dc += [f"<dc:source>{xesc(src)}</dc:source>", "<dc:language>spa</dc:language>",
                f"<dc:rights>{xesc(CFG['license']['url'])}</dc:rights>",
                "<dc:rights>info:eu-repo/semantics/openAccess</dc:rights>"]
-        setspec = f"vol:{ed['year']}"
-        recs.append(f"""<oai:record><oai:header><oai:identifier>oai:{host}:{a['id']}</oai:identifier><oai:datestamp>{TODAY}</oai:datestamp><oai:setSpec>{setspec}</oai:setSpec></oai:header><oai:metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">{''.join(dc)}</oai_dc:dc></oai:metadata></oai:record>""")
-    sets = "".join(f"<oai:set><oai:setSpec>vol:{e['year']}</oai:setSpec><oai:setName>{xesc(ed_title(e))}</oai:setName></oai:set>"
-                   for e in EDITIONS)
+        recs.append(f"""<oai:record><oai:header><oai:identifier>oai:{host}:{a['id']}</oai:identifier><oai:datestamp>{TODAY}</oai:datestamp></oai:header><oai:metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">{''.join(dc)}</oai_dc:dc></oai:metadata></oai:record>""")
     xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <Repository xmlns="http://www.openarchives.org/OAI/2.0/static-repository" xmlns:oai="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/static-repository http://www.openarchives.org/OAI/2.0/static-repository.xsd">
 <Identify><oai:repositoryName>{xesc(CFG['title'])}</oai:repositoryName><oai:baseURL>{BASE}oai/static.xml</oai:baseURL><oai:protocolVersion>2.0</oai:protocolVersion><oai:adminEmail>{xesc(CFG['contact_email'] if not pending(CFG['contact_email']) else 'pendiente@example.org')}</oai:adminEmail><oai:earliestDatestamp>{TODAY}</oai:earliestDatestamp><oai:deletedRecord>no</oai:deletedRecord><oai:granularity>YYYY-MM-DD</oai:granularity></Identify>
@@ -1054,7 +1082,6 @@ def oai_static():
 """
     # Los conjuntos no forman parte del esquema estático; se documentan aparte.
     write("oai/static.xml", xml)
-    write("oai/sets.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<ListSets xmlns:oai="http://www.openarchives.org/OAI/2.0/">{sets}</ListSets>\n')
 
 
 def doaj_xml():
