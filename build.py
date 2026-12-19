@@ -888,6 +888,7 @@ def envios():
   <li>Original, unpublished article, not submitted elsewhere at the same time.</li>
   <li>Official template based on the IEEE conference template, which sets the length and format of each article type.</li>
   <li>Abstract and keywords in Spanish, and an abstract in English as well. <mark class="pendiente">PENDING: proposal to also require keywords in English (<i>Keywords</i>), which indexing databases use; to be approved by AENUI and added to the template.</mark></li>
+  <li>Name, affiliation and email of each author. <mark class="pendiente">PENDING: proposal to also require each author’s ORCID in the article header, stating which author each identifier belongs to; to be approved by AENUI and added to the template.</mark></li>
   <li>For each author: full name, department, university or organisation, city, country and ORCID or email.</li>
   <li>References in IEEE style (the one in the template), with DOI or URL where available.</li>
   <li>The version submitted for review must be anonymised: it must not identify the authors.</li>
@@ -915,6 +916,7 @@ def envios():
   <li>Artículo original e inédito, no enviado a la vez a otro medio.</li>
   <li>Plantilla oficial basada en la de los congresos IEEE, que fija la extensión y el formato de cada tipo de artículo.</li>
   <li>Resumen y palabras clave en español, y resumen (<i>Abstract</i>) también en inglés. <mark class="pendiente">PENDIENTE: propuesta de exigir también palabras clave en inglés (<i>Keywords</i>), que usan las bases de indexación; debe aprobarla AENUI e incorporarse a la plantilla.</mark></li>
+  <li>Nombre, filiación y correo de cada autor. <mark class="pendiente">PENDIENTE: propuesta de exigir también el ORCID de cada autor en la cabecera del artículo, indicando a qué autor corresponde cada identificador; debe aprobarla AENUI e incorporarse a la plantilla.</mark></li>
   <li>Para cada autor: nombre completo, departamento, universidad u organización, ciudad, país y ORCID o correo.</li>
   <li>Referencias en estilo IEEE (el de la plantilla), con DOI o URL cuando existan.</li>
   <li>La versión enviada a revisión debe estar anonimizada: no puede identificar a los autores.</li>
