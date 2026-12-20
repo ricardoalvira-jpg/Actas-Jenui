@@ -144,7 +144,24 @@ SECTIONS_EN = {
 }
 
 
-def section_name(s):
+# En la etapa de revista (desde 2016) lo que se publica son artículos, aunque en las Jornadas se presenten
+# como ponencia o como póster; las ediciones anteriores son libros de actas y conservan su nombre.
+SECTIONS_JOURNAL = {
+    "Ponencias": ("Artículos", "Articles"), "Ponencia": ("Artículos", "Articles"),
+    "Pósteres": ("Artículos breves (pósteres)", "Short articles (posters)"),
+    "Póster": ("Artículos breves (pósteres)", "Short articles (posters)"),
+    "Candidatos a mejor ponencia": ("Candidatos a mejor artículo", "Best article candidates"),
+    "Candidatos a mejores trabajos": ("Candidatos a mejor artículo", "Best article candidates"),
+}
+
+
+def best_label(ed):
+    return L("Mejor artículo", "Best article") if is_journal(ed) else L("Mejor ponencia", "Best paper")
+
+
+def section_name(s, ed=None):
+    if ed is not None and is_journal(ed) and s in SECTIONS_JOURNAL:
+        return L(*SECTIONS_JOURNAL[s])
     return SECTIONS_EN.get(s, s) if LANG == "en" else s
 
 
@@ -199,7 +216,7 @@ NAV = [
     ("politicas.html", "Políticas", "Policies"),
     ("envios.html", "Envíos", "Submissions"),
     ("archivo.html", "Archivo", "Archive"),
-    ("mejores.html", "Mejores ponencias", "Best papers"),
+    ("mejores.html", "Mejores artículos", "Best articles"),
     ("autores.html", "Índice de autores", "Author index"),
     ("buscar.html", "Buscar", "Search"),
     ("contacto.html", "Contacto", "Contact"),
@@ -313,7 +330,7 @@ def article_line(ed, a, root, pdf_root=None):
     pdf = (f' <a class="pdf" href="{pdf_href(pdf_root, a["pdf"])}" aria-label="PDF {L("de", "of")} «{E(a["title"])}»">PDF</a>'
            if a["pdf"] else "")
     au = f'<p class="autores">{E(authors)}</p>' if authors else ""
-    star = (f' <a class="distintivo" href="{root}mejores.html#a{AWARDED[a["id"]]}">★ {L("Mejor ponencia", "Best paper")}</a>'
+    star = (f' <a class="distintivo" href="{root}mejores.html#a{AWARDED[a["id"]]}">★ {best_label(ed)}</a>'
             if a["id"] in AWARDED else "")
     return f'<li class="articulo"><p class="titulo">{title}{pdf}{star}</p>{au}</li>'
 
@@ -494,15 +511,15 @@ def article_page(ed, a):
     pdf_btn = (f'<p><a class="boton" href="{pdf_href(static, a["pdf"])}">{L("Texto completo (PDF)", "Full text (PDF, Spanish)")}</a></p>'
                if a["pdf"] else "")
     award = (f'<p class="distintivo"><a href="{root}mejores.html#a{AWARDED[a["id"]]}">★ '
-             f'{L("Mejor ponencia JENUI", "Best paper, JENUI")} {AWARDED[a["id"]]}</a></p>' if a["id"] in AWARDED else "")
+             f'{best_label(ed)}, JENUI {AWARDED[a["id"]]}</a></p>' if a["id"] in AWARDED else "")
     inst = ('<p class="instituciones">' + E("; ".join(a["institutions"])) + "</p>"
             if a.get("institutions") and not all(x.get("affiliation") for x in a["authors"]) else "")
     pd = pub_date(ed)
     pub = f'<p class="fecha-pub">{L("Fecha de publicación", "Publication date")}: <time datetime="{pd}">{date_text(pd)}</time></p>' if pd else ""
     body = f"""
-<nav class="migas" aria-label="{L('Ruta', 'Breadcrumb')}"><a href="{root}archivo.html">{L('Archivo', 'Archive')}</a> › <a href="{root}volumenes/{ed['year']}.html">{E(ed_title(ed))}</a> › {E(section_name(a['section']) or L('Artículo', 'Article'))}</nav>
+<nav class="migas" aria-label="{L('Ruta', 'Breadcrumb')}"><a href="{root}archivo.html">{L('Archivo', 'Archive')}</a> › <a href="{root}volumenes/{ed['year']}.html">{E(ed_title(ed))}</a> › {E(section_name(a['section'], ed) or L('Artículo', 'Article'))}</nav>
 <article class="ficha">
-  <p class="seccion">{E(section_name(a['section']))}</p>
+  <p class="seccion">{E(section_name(a['section'], ed))}</p>
   {award}
   <h1 lang="es">{E(a['title'])}</h1>
   <ul class="lista-autores">{authors}</ul>
@@ -541,7 +558,7 @@ def volume_page(ed):
         cur[1].append(a)
     parts = []
     for name, arts in sections:
-        h = f'<h2 id="{slug(name) or "articulos"}">{E(section_name(name) or L("Artículos", "Articles"))}</h2>'
+        h = f'<h2 id="{slug(name) or "articulos"}">{E(section_name(name, ed) or L("Artículos", "Articles"))}</h2>'
         parts.append(h + '<ol class="sumario">' + "".join(article_line(ed, a, root, static) for a in arts) + "</ol>")
     full = "".join(f'<li><a href="{pdf_href(static, v["pdf"])}">{E(vol_label(v["label"]))}</a></li>' for v in ed["full_volume"])
     full = f'<ul class="volumen-completo">{full}</ul>' if full else ""
@@ -640,8 +657,8 @@ def acerca():
 <p>Its audience is university lecturers in computer science and related disciplines, researchers in engineering education and those responsible for academic management.</p>
 <h2 id="tipos">Article types</h2>
 <ul>
-  <li><b>Papers</b>: full articles on research or on evaluated teaching experience.</li>
-  <li><b>Posters</b>: short articles with preliminary results or focused experiences.</li>
+  <li><b>Articles</b>: full works on research or on evaluated teaching experience, presented orally at the conference.</li>
+  <li><b>Short articles (posters)</b>: preliminary results or focused experiences, presented at the conference as posters.</li>
   <li><b>Teaching resources</b>: reusable materials and tools, with their evaluation.</li>
   <li><b>Relevant articles</b> (previously published in leading journals) and invited talks.</li>
 </ul>
@@ -669,8 +686,8 @@ def acerca():
 <p>Se dirige al profesorado universitario de informática y de disciplinas afines, a investigadores en educación en ingeniería y a responsables de la gestión académica.</p>
 <h2 id="tipos">Tipos de artículo</h2>
 <ul>
-  <li><b>Ponencias</b>: artículos completos de investigación o de experiencia docente evaluada.</li>
-  <li><b>Pósteres</b>: artículos breves con resultados preliminares o experiencias acotadas.</li>
+  <li><b>Artículos</b>: trabajos completos de investigación o de experiencia docente evaluada, que se presentan oralmente en las Jornadas.</li>
+  <li><b>Artículos breves (pósteres)</b>: resultados preliminares o experiencias acotadas, que se presentan en las Jornadas en formato póster.</li>
   <li><b>Recursos docentes</b>: materiales y herramientas reutilizables, con su evaluación.</li>
   <li><b>Artículos relevantes</b> y conferencias invitadas.</li>
 </ul>
@@ -875,13 +892,13 @@ def envios():
 <h2>{L('Plantillas', 'Templates')}</h2>
 <p>{L('Toda contribución debe seguir rigurosamente el formato de estas plantillas; las que no lo cumplan no se aceptan.', 'Every contribution must strictly follow the format of these templates; submissions that do not are not accepted.')}</p>
 <ul>
-  <li>{L('Ponencias y pósteres', 'Papers and posters')}: <a href="{A}2025/11/2026_EstiloJenuiPonenciaPosterLatex.zip">LaTeX</a> · <a href="{A}2026/11/EstiloJenuiPonenciaPosterWord_2027.zip">Microsoft Word</a></li>
+  <li>{L('Artículos y artículos breves (ponencia y póster)', 'Articles and short articles (talk and poster)')}: <a href="{A}2025/11/2026_EstiloJenuiPonenciaPosterLatex.zip">LaTeX</a> · <a href="{A}2026/11/EstiloJenuiPonenciaPosterWord_2027.zip">Microsoft Word</a></li>
   <li>{L('Artículos de especial relevancia', 'Relevant articles')}: <a href="{A}2024/11/EstiloJenuiRelevanteLatex.zip">LaTeX</a> · <a href="{A}2024/11/EstiloJenuiRelevanteWord.zip">Microsoft Word</a></li>
 </ul>"""
     if LANG == "en":
         body = f"""
 <h1>Submissions and author guidelines</h1>
-<p>Submissions are made through the annual call for papers of the JENUI conference, published every November on the website of the corresponding edition and on <a href="https://aenui.org/jenui/#informacion-para-autores-y-revisores">aenui.org</a>. Papers and posters are accepted in four categories: teaching experiences, educational resources, research in education, and reflections. Relevant articles already published in leading conferences or journals are also accepted; the proceedings include a summary of them. Articles are written in Spanish.</p>
+<p>Submissions are made through the annual call for papers of the JENUI conference, published every November on the website of the corresponding edition and on <a href="https://aenui.org/jenui/#informacion-para-autores-y-revisores">aenui.org</a>. Articles are accepted, to be presented at the conference as a talk or a poster, in four categories: teaching experiences, educational resources, research in education, and reflections. Relevant articles already published in leading conferences or journals are also accepted; the proceedings include a summary of them. Articles are written in Spanish.</p>
 {links}
 <h2>Manuscript requirements</h2>
 <ul>
@@ -909,7 +926,7 @@ def envios():
     else:
         body = f"""
 <h1>Envíos y normas para autores</h1>
-<p>Los envíos se hacen en la convocatoria anual de las Jornadas JENUI, que se publica cada noviembre en la web de la edición correspondiente y en <a href="https://aenui.org/jenui/#informacion-para-autores-y-revisores">aenui.org</a>. Se aceptan ponencias y pósteres en cuatro categorías: experiencias docentes, recursos educativos, investigación en educación y reflexiones. También se aceptan artículos de especial relevancia ya publicados en congresos o revistas de referencia, de los que las actas recogen un resumen.</p>
+<p>Los envíos se hacen en la convocatoria anual de las Jornadas JENUI, que se publica cada noviembre en la web de la edición correspondiente y en <a href="https://aenui.org/jenui/#informacion-para-autores-y-revisores">aenui.org</a>. Se aceptan artículos, que se presentan en las Jornadas como ponencia o como póster, en cuatro categorías: experiencias docentes, recursos educativos, investigación en educación y reflexiones. También se aceptan artículos de especial relevancia ya publicados en congresos o revistas de referencia, de los que las actas recogen un resumen.</p>
 {links}
 <h2>Requisitos del manuscrito</h2>
 <ul>
@@ -966,14 +983,16 @@ def mejores():
             else:
                 lis.append(f'<li class="articulo"><p class="titulo">{E(x.get("title", ""))}</p></li>')
         parts.append(f'<h2 id="a{y}">JENUI {y}</h2><ol class="sumario">{"".join(lis)}</ol>')
-    intro = L("Desde la edición de 2003, en cada edición de las Jornadas se eligen dos de las ponencias presentadas como mejores ponencias (en 2020, celebrada en formato virtual, fueron cuatro).",
-              "Since 2003, two of the papers presented at each edition of the conference are chosen as best papers (four in 2020, when the conference was held online).")
+    intro = L("<p>Desde 2003, durante cada edición de las Jornadas se eligen los dos mejores trabajos de entre los publicados en el volumen de ese año (en 2020, edición celebrada en formato virtual, fueron cuatro). La elección se hace tras su presentación en las Jornadas, entre los artículos candidatos que se indican en cada volumen.</p>"
+              "<p>Desde 2016, cuando las actas pasaron a publicarse como revista con ISSN, el premio distingue artículos de la revista. Los premios anteriores corresponden a ponencias de los libros de actas de cada edición.</p>",
+              "<p>Since 2003, at each edition of the conference the two best works are chosen from among those published in that year’s volume (four in 2020, when the conference was held online). The choice is made after they are presented at the conference, from the candidate articles indicated in each volume.</p>"
+              "<p>Since 2016, when the proceedings began to be published as a journal with an ISSN, the award recognises journal articles. Earlier awards correspond to papers in the proceedings book of each edition.</p>")
     body = f"""
-<h1>{L('Mejores ponencias', 'Best papers')}</h1>
-<p>{intro}</p>
+<h1>{L('Mejores artículos', 'Best articles')}</h1>
+{intro}
 {''.join(parts)}
 """
-    page("mejores.html", f"{L('Mejores ponencias', 'Best papers')} | {CFG['short_title']}", body)
+    page("mejores.html", f"{L('Mejores artículos', 'Best articles')} | {CFG['short_title']}", body)
 
 
 def archivo():
