@@ -129,3 +129,4 @@ pre { background: var(--papel); border: 1px solid var(--linea); padding: .75rem;
 .orcid { display: inline-block; min-width: 24px; min-height: 24px; line-height: 24px; text-align: center; font-size: .7rem; font-weight: 700; background: #a6ce39; color: #1d2a00; border-radius: 50%; text-decoration: none; vertical-align: middle; }
 .afiliacion { font-weight: 400; color: var(--suave, #5b6472); }
 .fecha-pub { margin-top: -.25rem; }
+.lista-autores { flex-direction: column; gap: .15rem; }
