@@ -1023,10 +1023,36 @@ def author_index():
     global _AUTHOR_INDEX
     if _AUTHOR_INDEX is None:
         idx = {}
+        # Con ORCID, la persona es el ORCID: todas sus firmas van a una entrada, con su nombre más completo.
+        by_orcid = {}
+        for ed, a in ARTICLES:
+            for x in a["authors"]:
+                if x.get("orcid"):
+                    raw = f"{x['family']}, {x['given'] or ''}"
+                    by_orcid.setdefault(x["orcid"], set()).add(SAME_AUTHOR.get(raw, raw).rstrip(", "))
+        name_orcids, orcid_affs = {}, {}
+        for ed, a in ARTICLES:
+            for x in a["authors"]:
+                if x.get("orcid"):
+                    raw = f"{x['family']}, {x['given'] or ''}"
+                    name_orcids.setdefault(SAME_AUTHOR.get(raw, raw).rstrip(", "), set()).add(x["orcid"])
+                    for i in ([x["affiliation"]] if x.get("affiliation") else a.get("institutions", [])):
+                        orcid_affs.setdefault(x["orcid"], set()).add(i)
+        orcid_name = {o: max(ns, key=lambda k: (len(k.split(",", 1)[-1].replace(" ", "")), len(k), sum(ord(c) > 127 for c in k)))
+                      for o, ns in by_orcid.items()}
         for ed, a in ARTICLES:
             for x in a["authors"]:
                 raw = f"{x['family']}, {x['given'] or ''}"
                 k = SAME_AUTHOR.get(raw, raw).rstrip(", ")
+                o = x.get("orcid")
+                if not o and len(name_orcids.get(k, ())) == 1:
+                    cand = next(iter(name_orcids[k]))
+                    affs = [x["affiliation"]] if x.get("affiliation") else a.get("institutions", [])
+                    # misma grafía sin ORCID: es esa persona salvo que la filiación lo contradiga
+                    if not affs or set(affs) & orcid_affs.get(cand, set()):
+                        o = cand
+                if o:
+                    k = orcid_name[o]
                 e = idx.setdefault(k, {"works": [], "forms": set(), "orcid": None})
                 if (ed, a) not in e["works"]:
                     e["works"].append((ed, a))
