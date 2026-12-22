@@ -130,3 +130,4 @@ pre { background: var(--papel); border: 1px solid var(--linea); padding: .75rem;
 .afiliacion { font-weight: 400; color: var(--suave, #5b6472); }
 .fecha-pub { margin-top: -.25rem; }
 .lista-autores { flex-direction: column; gap: .15rem; }
+.variantes { color: var(--suave); font-size: .85rem; }

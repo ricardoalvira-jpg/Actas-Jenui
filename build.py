@@ -100,6 +100,8 @@ def _load_optional(name, default):
 # Sede, universidad organizadora y web de cada edición; mejores ponencias por año.
 ED_INFO = _load_optional("ediciones.json", {"editions": {}})["editions"]
 AWARDS = _load_optional("mejores_ponencias.json", {"awards": []})["awards"]
+# Grafías distintas de una misma persona en el índice de autores (los artículos conservan el nombre impreso).
+SAME_AUTHOR = _load_optional("autores_unificados.json", {"map": {}})["map"]
 AWARDED = {x["id"]: x["year"] for x in AWARDS if x.get("id")}
 BY_ID = {a["id"]: (ed, a) for ed, a in ARTICLES}
 
@@ -1023,8 +1025,14 @@ def author_index():
         idx = {}
         for ed, a in ARTICLES:
             for x in a["authors"]:
-                k = author_inverted(x)
-                idx.setdefault(k, []).append((ed, a))
+                raw = f"{x['family']}, {x['given'] or ''}"
+                k = SAME_AUTHOR.get(raw, raw).rstrip(", ")
+                e = idx.setdefault(k, {"works": [], "forms": set(), "orcid": None})
+                if (ed, a) not in e["works"]:
+                    e["works"].append((ed, a))
+                if raw.rstrip(", ") != k:
+                    e["forms"].add(author_inverted(x))
+                e["orcid"] = e["orcid"] or x.get("orcid")
         _AUTHOR_INDEX = idx
     return _AUTHOR_INDEX
 
@@ -1043,8 +1051,13 @@ def autores():
             parts.append(f'<h2 id="l-{Lt}">{Lt}</h2><ul class="indice-autores">')
         works = ", ".join(
             (f'<a href="fichas/{a["id"]}.html" title="{E(a["title"])}">{ed["year"]}</a>' if a["has_landing"] else str(ed["year"]))
-            for ed, a in idx[k])
-        parts.append(f"<li>{E(k)} <span class=\"nota\">{works}</span></li>")
+            for ed, a in sorted(idx[k]["works"], key=lambda w: (w[0]["year"], w[1]["id"])))
+        orc = idx[k]["orcid"]
+        orc = (f' <a class="orcid" href="https://orcid.org/{orc}" title="ORCID {orc}"><span aria-hidden="true">iD</span>'
+               f'<span class="oculto">ORCID {orc}</span></a>') if orc else ""
+        forms = (f' <span class="variantes">({L("también", "also")}: {E("; ".join(sorted(idx[k]["forms"])))})</span>'
+                 if idx[k]["forms"] else "")
+        parts.append(f"<li>{E(k)}{orc}{forms} <span class=\"nota\">{works}</span></li>")
     parts.append("</ul>")
     nav = " ".join(f'<a href="#l-{x}">{x}</a>' for x in letters)
     body = f"""<h1>{L('Índice de autores', 'Author index')}</h1>
