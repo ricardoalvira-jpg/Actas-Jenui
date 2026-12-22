@@ -27,6 +27,25 @@ jobs:
           JENUI_PDF_BASE: https://aenui.org/actas/
           JENUI_NOINDEX: "1"
         run: python3 build.py
+      - name: Ocultar la web (mientras SITE_HIDDEN sea "1")
+        # Para volver a mostrarla: poner SITE_HIDDEN: "0" y hacer push.
+        env:
+          SITE_HIDDEN: "1"
+        if: env.SITE_HIDDEN == '1'
+        run: |
+          rm -rf site && mkdir site
+          cat > site/index.html <<'HTML'
+          <!DOCTYPE html>
+          <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+          <meta name="robots" content="noindex, nofollow"><title>Página no disponible</title></head>
+          <body style="font-family:system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1rem;line-height:1.5">
+          <h1>Página no disponible</h1>
+          <p>Esta versión de demostración no está disponible en este momento.</p>
+          <p>Las actas de JENUI están en <a href="https://aenui.org/actas/">aenui.org/actas</a>.</p>
+          </body></html>
+          HTML
+          cp site/index.html site/404.html
+          printf 'User-agent: *\nDisallow: /\n' > site/robots.txt
       - run: touch site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
